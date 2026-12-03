@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="abc_action_menu_overflow_description">Digər seçimlər</string>
+    <string name="abc_activity_chooser_view_see_all">Hamısına baxın</string>
+    <string name="abc_activitychooserview_choose_application">Tətbiq seçin</string>
+    <string name="abc_searchview_description_query">Axtarış sorğusu</string>
+    <string name="abc_shareactionprovider_share_with">Paylaşın</string>
+    <string name="abc_shareactionprovider_share_with_application">%s ilə paylaşın</string>
     <string name="accessibility_settings_activity_title">Keçərlik</string>
     <string name="add_fdn_contact">Sabit yığım nömrəsi əlavə edin</string>
     <string name="add_vm_number_str">Nömrə əlavə edin</string>
@@ -33,15 +39,12 @@
     <string name="audio_mode_wired_headset">Simli qulaqlıq</string>
     <string name="auto_retry_mode_summary">Avtomatik yenidən sınama rejimini aktivləşdirin</string>
     <string name="auto_retry_mode_title">Avtomatik yenidən sınama</string>
-    <string name="badPin">Daxil etdiyiniz köhnə PIN kod yanlışdır. Yenidən sınayın.</string>
-    <string name="badPin2">Köhnə PIN2 səhvdir. Yenidən cəhd edin.</string>
-    <string name="badPuk2">PUK2 səhvdir. Yenidən cəhd edin.</string>
     <string name="abc_action_bar_home_description">Əsas səhifəyə keçin</string>
     <string name="abc_action_bar_up_description">Yuxarı keçin</string>
-    <string name="abc_action_menu_overflow_description">Digər seçimlər</string>
+    <string name="badPin">Daxil etdiyiniz köhnə PIN kod yanlışdır. Yenidən sınayın.</string>
     <string name="abc_action_mode_done">Hazırdır</string>
-    <string name="abc_activity_chooser_view_see_all">Hamısına baxın</string>
-    <string name="abc_activitychooserview_choose_application">Tətbiq seçin</string>
+    <string name="badPin2">Köhnə PIN2 səhvdir. Yenidən cəhd edin.</string>
+    <string name="badPuk2">PUK2 səhvdir. Yenidən cəhd edin.</string>
     <string name="abc_capital_off">DEAKTİV</string>
     <string name="abc_capital_on">AKTİV</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
@@ -56,12 +59,9 @@
     <string name="abc_prepend_shortcut_label">Menyu+</string>
     <string name="abc_search_hint">Axtarış...</string>
     <string name="abc_searchview_description_clear">Sorğunu silin</string>
-    <string name="abc_searchview_description_query">Axtarış sorğusu</string>
     <string name="abc_searchview_description_search">Axtarın</string>
     <string name="abc_searchview_description_submit">Sorğunu göndərin</string>
     <string name="abc_searchview_description_voice">Səsli axtarış</string>
-    <string name="abc_shareactionprovider_share_with">Paylaşın</string>
-    <string name="abc_shareactionprovider_share_with_application">%s ilə paylaşın</string>
     <string name="abc_toolbar_collapse_description">Yığcamlaşdırın</string>
     <string name="band_mode_failed">Alınmadı</string>
     <string name="band_mode_loading">Diapazon Siyahısı Yüklənir…</string>
@@ -149,6 +149,13 @@
     <string name="call_category">Zəng edilir</string>
     <string name="call_forwarding_settings">Zəng yönləndirmə parametrləri</string>
     <string name="call_forwarding_settings_with_label">Zəngin yönləndirilməsi parametrləri (%s)</string>
+    <string name="call_notification_answer_action">Cavab verin</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">İmtina edin</string>
+    <string name="call_notification_hang_up_action">Dəstəyi asın</string>
+    <string name="call_notification_incoming_text">Gələn zəng</string>
+    <string name="call_notification_ongoing_text">Davam edən zəng</string>
+    <string name="call_notification_screening_text">Gələn zəng göstərilir</string>
     <string name="call_quality_notification_bluetooth_details">Bluetooth siqnalı zəifdir. Telefon spikerinə keçin.</string>
     <string name="call_quality_notification_name">Zəng keyfiyyəti bildirişi</string>
     <string name="call_settings">Zəng ayarları</string>
@@ -172,13 +179,6 @@
     <string name="cb_sms_settings">Hücrə Yayımı SMS ayarları</string>
     <string name="cbrs_data_switch_string">Cbrs Datası</string>
     <string name="cdma_activate_device">Cihazı aktivləşdirin</string>
-    <string name="call_notification_answer_action">Cavab verin</string>
-    <string name="call_notification_answer_video_action">Video</string>
-    <string name="call_notification_decline_action">İmtina edin</string>
-    <string name="call_notification_hang_up_action">Dəstəyi asın</string>
-    <string name="call_notification_incoming_text">Gələn zəng</string>
-    <string name="call_notification_ongoing_text">Davam edən zəng</string>
-    <string name="call_notification_screening_text">Gələn zəng göstərilir</string>
     <string name="cdma_call_waiting">Zəng gözlətmə aktiv edilsin?</string>
     <string name="cdma_call_waiting_in_ims_off">IMS ilə CDMA zəng gözlətməsi deaktivdir</string>
     <string name="cdma_call_waiting_in_ims_on">IMS ilə CDMA zəng gözlətməsi aktivdir</string>
@@ -291,10 +291,10 @@
     <string name="description_dialpad_overflow">Daha çox seçim</string>
     <string name="description_image_button_plus">plus</string>
     <string name="description_voicemail_button">Səsli məktub</string>
+    <string name="copy">Kopyalayın</string>
     <string name="dialFailed_low_battery">Batareya az olduğu üçün video zəng edə bilməzsiniz.</string>
     <string name="dial_emergency_calling_not_available">Təcili zəng əlçatan deyil</string>
     <string name="dial_emergency_empty_error">Zəng etmək mümkün deyil. Fövqəladə nömrəni yığ.</string>
-    <string name="copy">Kopyalayın</string>
     <string name="dial_emergency_error">Zəng etmək mümkün deyil. %s fövqəladə nömrə deyil.</string>
     <string name="dialerKeyboardHintText">Yığmaq üçün klaviatura istifadə edin</string>
     <string name="dialog_alert_title">Diqqət</string>
@@ -580,10 +580,10 @@ Hələ də təcili zənglər edə bilərsiniz."</string>
     <string name="onHold">Gözləmə mövqeyində</string>
     <string name="onscreenAddCallText">Zəng əlavə edin</string>
     <string name="onscreenAudioText">Audio</string>
+    <string name="not_set">Ayarlanmayıb</string>
     <string name="onscreenEndCallText">Son</string>
     <string name="onscreenHoldText">Saxlayın</string>
     <string name="onscreenManageCallsText">Zəngləri idarə edin</string>
-    <string name="not_set">Ayarlanmayıb</string>
     <string name="onscreenManageConferenceText">Konfransı idarə edin</string>
     <string name="onscreenMergeCallsText">Zəngləri birləşdirin</string>
     <string name="onscreenMuteText">Susdurun</string>
@@ -667,6 +667,7 @@ Sizin %d cəhdiniz qalıb."</string>
     <string name="playing_tone_for_outgoing_call_accepted_title">Qəbul edilmiş zəng üçün səslər</string>
     <string name="police_type_description">Polis</string>
     <string name="preference_category_ringtone">Zəng səsi &amp; Vibrasiya</string>
+    <string name="preference_copied">\"%1$s\" buferə kopyalandı.</string>
     <string name="preferred_network_mode_cdma_evdo_gsm_wcdma_summary">Tərcih edilmiş şəbəkə rejimi: CDMA/EvDo/GSM/WCDMA</string>
     <string name="preferred_network_mode_cdma_evdo_summary">Tərcih edilmiş şəbəkə rejimi: CDMA / EvDo</string>
     <string name="preferred_network_mode_cdma_only_summary">Tərcih edilmiş şəbəkə rejimi: CDMA only</string>
@@ -704,7 +705,6 @@ Sizin %d cəhdiniz qalıb."</string>
     <string name="preferred_network_mode_tdscdma_gsm_summary">Tərcih edilmiş şəbəkə rejimi: TDSCDMA / GSM</string>
     <string name="preferred_network_mode_tdscdma_gsm_wcdma_summary">Tərcih edilmiş şəbəkə rejimi: TDSCDMA/GSM/WCDMA</string>
     <string name="preferred_network_mode_tdscdma_summary">Tərcih edilmiş şəbəkə rejimi: TDSCDMA</string>
-    <string name="preference_copied">\"%1$s\" buferə kopyalandı.</string>
     <string name="preferred_network_mode_tdscdma_wcdma_summary">Tərcih edilmiş şəbəkə rejimi: TDSCDMA / WCDMA</string>
     <string name="preferred_network_mode_title">Şəbəkə növü</string>
     <string name="preferred_network_mode_wcdma_only_summary">Tərcih edilmiş şəbəkə rejimi: yalnız WCDMA</string>
@@ -857,6 +857,7 @@ UT İnterfeysi: %5$s"</string>
     <string name="satellite_setting_enabled_summary">Peyk vasitəsilə mətn mesajları göndərin və qəbul edin. Hesaba daxil edilib.</string>
     <string name="satellite_setting_title">Peyk vasitəsilə mesajlaşma</string>
     <string name="save">Yadda saxlayın</string>
+    <string name="search_menu_title">Axtarın</string>
     <string name="selectContact">kontakt seçin</string>
     <string name="select_automatically">Şəbəkə avtomatik seçilsin</string>
     <string name="send_button">Göndər</string>
@@ -864,7 +865,6 @@ UT İnterfeysi: %5$s"</string>
     <string name="send_from_work_profile_cancel">Ləğv edin</string>
     <string name="send_from_work_profile_description">Təşkilatınız yalnız iş tətbiqlərindən mesaj göndərməyə icazə verir</string>
     <string name="send_from_work_profile_title">Şəxsi tətbiqdən mesaj göndərmək mümkün deyil</string>
-    <string name="search_menu_title">Axtarın</string>
     <string name="settings_label">Şəbəkə ayarları</string>
     <string name="simContacts_airplaneMode">SIM kartdan kontaktları import etmək üçün təyyarə rejimini deaktiv edin.</string>
     <string name="simContacts_empty">SIM kartınızda kontakt yoxdur.</string>
@@ -891,6 +891,7 @@ Defolt zəng hesabı ayarınızı təsdiq edin."</string>
     <string name="smart_forwarding_settings_menu_summary">Nömrələrdən biri əlçatan olmadıqda zəngi digər nömrəyə yönləndirin</string>
     <string name="sports_news_settings">İdman Xəbərləri</string>
     <string name="starlink_satellite_band_string">Starlink_US</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
     <string name="status_hint_label_incoming_wifi_call">Wi-Fi zəngi</string>
     <string name="status_hint_label_wifi_call">Wi-Fi zəng</string>
     <string name="stk_cc_ss_to_dial_error">SS sorğusu adi zəngə dəyişdirildi</string>
@@ -925,7 +926,6 @@ Defolt zəng hesabı ayarınızı təsdiq edin."</string>
     <string name="sum_voicemail_choose_provider">Səsli poçt xidmətinizi seçin</string>
     <string name="supp_service_additional_call_forwarded">Əlavə zəng yönləndirildi.</string>
     <string name="supp_service_additional_ect_connected">Açıq zəng transferi tamamlandı.</string>
-    <string name="status_bar_notification_info_overflow">999+</string>
     <string name="supp_service_additional_ect_connecting">Açıq zəng transferi davam edir.</string>
     <string name="supp_service_call_forwarding_active">Zəng yönləndirmə aktivdir.</string>
     <string name="supp_service_call_on_hold">Zəng gözləmədədir.</string>
@@ -951,8 +951,8 @@ Defolt zəng hesabı ayarınızı təsdiq edin."</string>
     <string name="tab_title_ims">IMS</string>
     <string name="tab_title_satellite">PEYK</string>
     <string name="technology_news_disable">Texnologiya Xəbərləri deaktivdir</string>
-    <string name="technology_news_enable">Texnologiya Xəbərləri aktivdir</string>
     <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="technology_news_enable">Texnologiya Xəbərləri aktivdir</string>
     <string name="throttle_current_usage">İndi istifadə olunan data</string>
     <string name="throttle_data_rate_reduced_subtext">"%1$s maksimal aşılıb
 Data göstəricisi %2$d Kb/saniyəyə qədər azalıb"</string>
@@ -1004,10 +1004,10 @@ Bu problem davam edərsə, daşıyıcınız ilə əlaqə saxlayın."</string>
     <string name="voicemail_abbreviated">SP:</string>
     <string name="voicemail_change_pin_dialog_title">PIN kodu dəyişin</string>
     <string name="voicemail_default">Operatorunuz</string>
-    <string name="voicemail_notifications_preference_title">Bildirişlər</string>
-    <string name="voicemail_number_not_set">&lt;Ayarlanmayıb></string>
     <string name="v7_preference_off">DEAKTİV</string>
     <string name="v7_preference_on">AKTİV</string>
+    <string name="voicemail_notifications_preference_title">Bildirişlər</string>
+    <string name="voicemail_number_not_set">&lt;Ayarlanmayıb></string>
     <string name="voicemail_provider">Xidmət</string>
     <string name="voicemail_set_pin_dialog_title">PIN kodu ayarlayın</string>
     <string name="voicemail_settings">Quraşdırma</string>

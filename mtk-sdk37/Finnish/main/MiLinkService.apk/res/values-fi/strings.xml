@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Keskeytä</string>
     <string name="appcirculate_alert_busy_text">Näyttää siltä, että toinen laite siirtää tiedostoja nyt. Keskeytetäänkö siirto jatkaaksesi?</string>
     <string name="appcirculate_alert_busy_title">Keskeytä siirto</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Siirretään kohteita. Odota pari minuuttia ja yritä uudelleen.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Esikatselu: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Ota käyttöön</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Katso ohje</string>
@@ -117,6 +117,7 @@ laitteitasi?"</string>
     <string name="bottomsheet_action_expand_halfway">Laajenna puoliväliin</string>
     <string name="bottomsheet_drag_handle_clicked">Vetokahvaa kaksoisnapautettu</string>
     <string name="bottomsheet_drag_handle_content_description">Vetokahva</string>
+    <string name="btn_exit_send">Poistu</string>
     <string name="button_cancel">Peruuta</string>
     <string name="button_confirm">Valitse</string>
     <string name="calendar_date_picker_a11y_next_month">Vaihda seuraavaan kuukauteen</string>
@@ -197,7 +198,12 @@ laitteitasi?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">Ilmanvaihto</string>
     <string name="car_device_camera_name">%1$s -etukamera</string>
+    <string name="car_seat_adjust_position">Siirry eteen-/taaksepäin</string>
+    <string name="car_seat_adjust_recline">Kallista</string>
     <string name="car_seat_can_not_use">Ei saatavilla</string>
+    <string name="car_seat_control_unavailable">Istuinohjaimet eivät ole käytettävissä</string>
+    <string name="car_seat_tab_heating_vent">Ilmasto</string>
+    <string name="car_seat_tab_massage">Hieronta</string>
     <string name="cast_ad_label">Mainos</string>
     <string name="cast_auth_count_down">Aloita suoratoisto antamalla koodi kohteesta %1$s (%2$ds)</string>
     <string name="cast_auth_title">Syötä koodi</string>
@@ -272,6 +278,12 @@ laitteitasi?"</string>
     <string name="circulate_card_audio_change_phone_title">Vaihda puhelimen ääneen</string>
     <string name="circulate_card_audio_playing_pad_title">Tabletin äänen käyttö</string>
     <string name="circulate_card_audio_playing_phone_title">Puhelimen äänen käyttö</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Vahvista napauttamalla ohjausaluetta</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Säädä ylös, alas, vasemmalle tai oikealle pyyhkäisemällä</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Vahvista napauttamalla</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Vaihda pyyhkäisemällä ohjausaluetta</string>
     <string name="circulate_card_disconnect">Katkaise yhteys</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereojärjestelmä</string>
     <string name="circulate_card_loading_title_band">Ranneke</string>
@@ -309,6 +321,9 @@ peilataksesi tämän tabletin näytön"</string>
     <string name="circulate_card_sticker_control_contentDescription">Ohjauspaneeli. Voit poistua täältä.</string>
     <string name="circulate_card_sticker_dressing_equipment">Mukauta laite</string>
     <string name="circulate_card_sticker_expend_contentDescription">Näytä mukautetut laitteet</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Peruuta</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Synkronoi syöte</string>
     <string name="circulate_card_sticker_no">Ei tarroja</string>
     <string name="circulate_card_sticker_remote_control">Televisiokaukosäädin</string>
     <string name="circulate_card_sticker_remote_control_bottom">Alas</string>
@@ -336,6 +351,10 @@ peilataksesi tämän tabletin näytön"</string>
     <string name="circulate_card_tv_gesture_return">Takaisin</string>
     <string name="circulate_card_tv_gesture_slide">"Siirrä kohdistinta liu'uttamalla"</string>
     <string name="circulate_card_tv_gesture_slide_title">"Ohjaa liu'uttamalla"</string>
+    <string name="circulate_card_tv_keyboard_no_focus">TV ei ole siirtynyt hakutilaan</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Avaa hakukenttä television etusivulla ja yritä uudelleen.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Synkronoi syöte ei ole nyt käytettävissä</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Yritä myöhemmin uudelleen.</string>
     <string name="circulate_card_tv_my_app">Lisää sovelluksia</string>
     <string name="circulate_card_tv_notes_button_cancel">Peruuta</string>
     <string name="circulate_card_tv_notes_button_confirm">Lähetä</string>
@@ -381,7 +400,6 @@ peilataksesi tämän tabletin näytön"</string>
     <string name="circulate_cta_premission_storage_title">Käytä ja tallenna kohteita tallennustilaan</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Tiedonsiirtoon liitetyiden laitteiden välillä</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Kohteiden siirtämiseen ja laitteiden liittämiseen WLAN-verkon kautta</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Tietosuojalausunto</string>
     <string name="circulate_cta_user_agreement">Lue ja hyväksy meidän &lt;txt href=\"%1$s\">käyttäjäsopimus&lt;/txt> ja &lt;txt href=\"%2$s\">tietosuojakäytäntö&lt;/txt> ennen kuin jatkat.</string>
     <string name="circulate_device_control_button_description">Vaihda Xiaomi Smart Hubista laitteen hallintaan</string>
@@ -548,8 +566,7 @@ laitteitasi?"</string>
     <string name="circulate_ringfind_title">Toista ääni</string>
     <string name="circulate_ringfind_title_stop">Lopeta äänen toisto</string>
     <string name="circulate_sound_group_title">Kaiutinryhmä</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Laitteesta %1$s</string>
     <string name="circulate_sport_device_find_band">Etsi tämä ranneke</string>
     <string name="circulate_sport_device_find_start">Etsitään tätä laitetta…</string>
     <string name="circulate_sport_device_find_start_failed">Tätä laitetta ei voitu löytää. Yritä uudelleen.</string>
@@ -1394,6 +1411,9 @@ Huomautus: Saat rutiinijärjestelmän varoituksen, kun otat esteettömyysominais
     <string name="mtrl_picker_toggle_to_year_selection">Siirry vuosinäkymään napauttamalla</string>
     <string name="mtrl_timepicker_cancel">Peru</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">Ota käyttöön Jaa koskettamalla kohdassa Asetukset > Yhteenliitettävyys > Xiaomi Share ja yritä uudelleen.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Selvä</string>
+    <string name="near_share_cta_dialog_title">Yhteyttä ei voitu muodostaa</string>
     <string name="nearby_device">Käytettävissä olevat laitteet</string>
     <string name="nfc_connect_failed_toast">Ei voitu peilata. Yritä uudelleen.</string>
     <string name="night">Ilta</string>
@@ -1452,6 +1472,9 @@ Huomautus: Saat rutiinijärjestelmän varoituksen, kun otat esteettömyysominais
     <string name="notify_wifiap_dialog_negative">Selvä</string>
     <string name="notify_wifiap_dialog_title">Määritä verkko</string>
     <string name="ok_button">Selvä</string>
+    <string name="onehop_car_reject_tips">Et ole hyväksynyt ajoneuvon verkkojärjestelmän käyttöehtoja. Tee valtuutus päänäytössä ja yritä uudelleen.</string>
+    <string name="onehop_connected_fail">Yhteyttä ei voitu muodostaa</string>
+    <string name="onehop_connecting_tips">Muodostetaan yhteyttä ajoneuvon tukiasemaan…</string>
     <string name="onehop_mirror_guide_message_button">Selvä</string>
     <string name="onehop_mirror_guide_message_text_1">Peilaa puhelimesi näyttöä tietokoneellesi yhdellä napautuksella.</string>
     <string name="onehop_mirror_guide_message_text_2">Valitse valokuvat, videot ja muut tiedostot Galleriasta tai Tiedostonhallinnasta siirrettäväksi tietokoneellesi.</string>
@@ -1648,6 +1671,8 @@ Huomautus: Saat rutiinijärjestelmän varoituksen, kun otat esteettömyysominais
     <string name="permission_allowed">Myönnetty</string>
     <string name="permission_label_access_app_meta">Käytä sovellustietoja, kun käytät sovelluksia eri laitteissa</string>
     <string name="permission_uballowed">Ei myönnetty</string>
+    <string name="phone_car_upgrade_notification_content_system">Versio %1$s on nyt saatavilla</string>
+    <string name="phone_car_upgrade_notification_title">Päivityksiä saatavilla Xiaomi EV -yhteenliitettävyyssovelluksille</string>
     <string name="picker_view_description">Laitteiden välinen kamera. Voit napauttaa kortin sisäpuolta valitaksesi kamerat lähellä olevista laitteista.</string>
     <string name="picker_view_outside_description">Sulje tämä kortti napauttamalla.</string>
     <string name="pin_device_header">Kiinnitetyt laitteet</string>
@@ -1887,6 +1912,8 @@ Varmista, että olet ottanut Game Turbon käyttöön ennen pelien ruudunjakoa."<
     <string name="talkback_stream_resume">Jatka-painike</string>
     <string name="talkback_stream_stop">Lopeta-painike. Lopeta kuvaaminen napauttamalla.</string>
     <string name="talkback_stream_switch">Vaihda etu- ja takakameran välillä</string>
+    <string name="taptop_toast_not_support">Irrota ajoneuvosta ja yritä uudelleen</string>
+    <string name="taptop_toast_relayed">Ääni on siirretty ajoneuvoon</string>
     <string name="temperature_warning_dialog_message">Tämä laite on ylikuumentunut. Odota, että se jäähtyy ennen kuin jaat kamerasyötteen.</string>
     <string name="temperature_warning_dialog_positive_button">Selvä</string>
     <string name="temperature_warning_dialog_title">Laitteiden välistä kameraa ei voida käyttää</string>
@@ -1998,7 +2025,7 @@ Varmista, että olet ottanut Game Turbon käyttöön ennen pelien ruudunjakoa."<
     <string name="upgrade_error_no_enough_space_before_download">Tallennustila ei riitä. Vapauta tallennustilaa ja yritä uudelleen.</string>
     <string name="upgrade_help_menu">Tuki</string>
     <string name="upgrade_help_title">Apua päivitykseen</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Uutta</string>
     <string name="upgrade_login_dialog_message">Kirjaudu sisään Xiaomi-tilillesi, jotta voit tarkastella yhdistettyjä laitteitasi.</string>
     <string name="upgrade_login_dialog_sure">Kirjaudu sisään</string>
     <string name="upgrade_login_dialog_title">Kirjaudu Xiaomi-tilillesi</string>
@@ -2012,7 +2039,7 @@ Varmista, että olet ottanut Game Turbon käyttöön ennen pelien ruudunjakoa."<
     <string name="upgrade_start">Päivitä</string>
     <string name="upgrade_start_all">Päivitä</string>
     <string name="upgrade_title">Päivitä liitetyt laitteet</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Asennusta ei voi keskeyttää</string>
     <string name="upgrade_toast_login_error">Ota \"Aseta aikavyöhyke automaattisesti\" käyttöön asetuksista ja yritä uudelleen</string>
     <string name="upgrade_toast_no_wifi">Ei voitu yhdistää</string>
     <string name="upgrade_tv_device_tip">*Päivitykset tarjoaa Xiaomi TV</string>

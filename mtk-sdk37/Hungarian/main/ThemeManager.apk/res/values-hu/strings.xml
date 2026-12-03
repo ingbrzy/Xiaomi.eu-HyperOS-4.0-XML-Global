@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Gyenge</string>
+    <string name="UVI_level_0">Alacsony</string>
     <string name="UVI_level_1">Közepes</string>
-    <string name="UVI_level_2">Erős</string>
-    <string name="UVI_level_3">Nagyon erős</string>
-    <string name="UVI_level_4">Súlyos</string>
+    <string name="UVI_level_2">Magas</string>
+    <string name="UVI_level_3">Nagyon magas</string>
+    <string name="UVI_level_4">Extrém</string>
     <string name="abandon">Elvetés</string>
     <string name="abc_action_bar_home_description">Ugrás a főoldalra</string>
     <string name="abc_action_bar_up_description">Fel</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Ez az alkalmazás nem generálható</string>
     <string name="ai_apply_wallpaper">Alkalmaz</string>
     <string name="ai_cannot_scrolling_with_the_screen">Nem lehet bekapcsolni a görgetést ehhez a háttérképhez</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Összes album</string>
     <string name="ai_creativity_local_album_pictures">Kép a galériából</string>
     <string name="ai_creativity_my_doppelganger">Saját avatárok</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Nem sikerült létrehozni</string>
     <string name="ai_generate_forbid">Frissítjük ezt a funkciót. Maradjon velünk!</string>
     <string name="ai_generate_latter">Várjon egy-két percet, majd próbálja újra.</string>
-    <string name="ai_generate_loading">Dinamikus háttérképek generálása…</string>
+    <string name="ai_generate_loading">Háttérkép generálása AI-val…</string>
     <string name="ai_generate_message">Ha dinamikus háttérképet generál, a statikus háttérképen végrehajtott módosítások nem kerülnek mentésre. Most generálja?</string>
     <string name="ai_generate_text">Dinamikus háttérkép generálása</string>
     <string name="ai_generate_title">Dinamikus háttérkép generálása?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Háttérkép alkalmazása?</string>
     <string name="ai_is_calculating_segment">Mélységeffektus generálása AI-jal…</string>
     <string name="ai_moving_your_wallpaper">Nézze meg, hogyan kelti életre az AI a háttérképeket</string>
+    <string name="ai_phone_case_aspect_ratio_message">Válasszon ki olyan képet, amelynek képaránya 1:2,5 és 2,5:1 között van.</string>
+    <string name="ai_phone_case_generate_error">Sikertelen generálás</string>
+    <string name="ai_phone_case_notify_complete">Sikeresen generálva</string>
+    <string name="ai_phone_case_notify_title">AI telefontok</string>
     <string name="ai_select_again">Kiválaszt</string>
     <string name="ai_select_images_in_the_following_formats">Válasszon az alábbi támogatott fájlformátumok közül: JPG, JPEG, PNG, BMP, WEBP, HEIC, vagy HEIF.</string>
     <string name="ai_select_message">A kiválasztott fényképekhez nem sikerült dinamikus háttérképet generálni. A legjobb eredményért válasszon tiszta tájképeket, városokat, növényeket vagy autókat ábrázoló fotókat.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Szolgáltatás nem elérhető</string>
     <string name="ai_service_unavailable_content">Megsértette az irányelveinket, és a fiókját felfüggesztettük. Próbálkozzon újra később.</string>
     <string name="ai_waiting_in_line_please_wait">A szerver le van terhelve. Ez eltarthat egy percig.</string>
-    <string name="ai_wallpaper">AI dinamikus háttérképek</string>
+    <string name="ai_wallpaper">Dinamikus háttérkép generálása AI-val</string>
     <string name="ai_wallpaper_account_exception">Úgy tűnik, probléma van a fiókjával. Próbálja meg később újra, vagy váltson fiókot.</string>
     <string name="ai_wallpaper_cancel">Mégse</string>
     <string name="ai_wallpaper_click_to">Koppintson a megtekintéshez</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Nem tud háttérképet generálni ehhez a képhez</string>
     <string name="ai_wallpaper_notification_title">Témák</string>
     <string name="ai_wallpaper_retry">Újrapróbálkozás</string>
+    <string name="ai_wallpaper_select_generation_type">Képtípus</string>
     <string name="ai_wallpaper_select_picture">Fotók kiválasztása</string>
     <string name="ai_wallpaper_selection_prompt">Fénykép kiválasztása</string>
     <string name="ai_wallpaper_selection_prompt_message">A legjobb eredményért válasszon olyan tiszta fényképeket, amelyek a következő kategóriákba illeszkednek.</string>
@@ -592,7 +607,7 @@
     <string name="format_month_day_lunar_calendar_month_day_desc">%1$s %2$s, a hagyományos kínai naptár szerinti dátum: %3$s, ünnepnap: %4$s</string>
     <string name="format_month_day_style1">MMM. d.</string>
     <string name="format_month_day_style2">M. d.</string>
-    <string name="format_month_day_week">MMM dd. EEE</string>
+    <string name="format_month_day_week">MMM. d., EEE</string>
     <string name="format_month_day_week_desc">%1$s %2$s, %3$s</string>
     <string name="format_month_day_week_lunar_calendar_month_day_desc">%1$s %2$s, %3$s, a hagyományos kínai naptár szerinti dátum: %4$s</string>
     <string name="format_month_day_week_solar_desc">%1$s %2$s, %3$s, ünnepnap: %4$s</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Pén</string>
     <string name="function_introduction">Bemutató</string>
     <string name="gallery">Galéria</string>
+    <string name="generation_time">A folyamat körülbelül %d másodpercig tart</string>
     <string name="get_more_times">Szerezzen többet</string>
     <string name="get_points">Szerezzen %1$s pontot</string>
     <string name="go_login">Bejelentkezés</string>
     <string name="go_upgrade_push">Frissítés</string>
+    <string name="group_photo_all_images_invalid">A kiválasztott portré- és háttérképek nem felelnek meg a követelményeknek. Próbálkozzon más fényképekkel.</string>
+    <string name="group_photo_bg_image_invalid">Ez a fénykép sérti az irányelveinket. Próbálkozzon egy másikkal.</string>
+    <string name="group_photo_generation">AI-val generálás</string>
+    <string name="group_photo_history_entry">Csoportfénykép-előzmények</string>
+    <string name="group_photo_image_invalid">Ez a fénykép sérti az irányelveinket. Próbálkozzon egy másikkal.</string>
+    <string name="group_photo_image_review_failed">A képellenőrzés nem sikerült</string>
+    <string name="group_photo_image_verify_failed">A képellenőrzés nem sikerült</string>
+    <string name="group_photo_network_error">Ellenőrizze hálózati beállításait</string>
+    <string name="group_photo_optional">(Opcionális)</string>
+    <string name="group_photo_required">(Kötelező)</string>
+    <string name="group_photo_result_description">Fényképek feltöltése egyéni csoportkép létrehozásához AI-val</string>
+    <string name="group_photo_sensitive_content_detected">Érzékeny tartalom észlelhető a képen. Próbálkozzon másik fényképpel.</string>
+    <string name="group_photo_template_section">Csoportfénykép-sablonok</string>
+    <string name="group_photo_title">AI csoportkép</string>
     <string name="have_no_pay_method_toast">A fizetési mód nem található</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Kalória</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Ha most kilép, a fizetés nem történik meg. Biztosan kilép?</string>
     <string name="peyment_pay_now_btn">Fizetés</string>
     <string name="peyment_theme_detail_buy_btn">Vásárlás %1s</string>
+    <string name="phone_case_ensure_clear_case">Ügyeljen rá, hogy a kiválasztott képen jól látható legyen a telefontok.</string>
+    <string name="phone_case_select_from_album">Galéria</string>
+    <string name="phone_case_select_photo">Fénykép kiválasztása</string>
+    <string name="phone_case_take_photo">Kamera</string>
     <string name="phone_ringtone">Csengőhang</string>
     <string name="picker_more_theme">Képernyőzár feloldása a Témák megnyitásához</string>
     <string name="please_input_signature">Adja meg aláírását</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Kérdése van a pontjaival kapcsolatban?</string>
     <string name="points_detail_reward_download_desc">Jutalom egy alkalmazás letöltéséért</string>
     <string name="points_detail_reward_video_desc">Jutalom a videó megtekintéséért</string>
+    <string name="points_exchange_current_points_label">Jelenlegi pontszám: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">A mai napra minden feladatot elvégzett. Térjen vissza holnap!</string>
+    <string name="points_exchange_permanent_desc">Állandó</string>
+    <string name="points_exchange_shortage_desc">Még %1$s %2$d szükséges</string>
     <string name="points_insufficient">Nincs elég pont</string>
     <string name="points_mall_activity_rules">Részletek</string>
     <string name="points_mall_my_points_label">Pontjaim</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Fájlok elérése és mentése ezen az eszközön</string>
     <string name="read_write_file_a">A készüléken tárolt fájlok és fényképek elérése és mentése (a letöltött tartalmak tárolására)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Válasszon ki legfeljebb %d képet</string>
-    <string name="rear_ai_app_upper_limit_toast">Nem lehet több alkalmazást hozzáadni. Töröljön néhányat, és próbálkozzon újra.</string>
+    <string name="rear_ai_app_upper_limit_toast">Több alkalmazáskártya nem adható hozzá. Töröljön néhányat, majd próbálja újra.</string>
     <string name="rear_edit_abandon">Elveti a módosításokat?</string>
-    <string name="rear_screen_ai_app">Lite apps generálása AI segítségével</string>
+    <string name="rear_screen_ai_app">GenAI alkalmazások</string>
     <string name="rear_screen_ai_app_add_image">Kép hozzáadása</string>
     <string name="rear_screen_ai_app_added_list_title">Hozzáadva a hátsó kijelzőhöz</string>
     <string name="rear_screen_ai_app_added_to_screen">Hozzáadva a hátsó kijelzőhöz</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Törli a kiválasztott alkalmazásokat?</string>
     <string name="rear_screen_ai_app_delete_failed">Sikertelen törlés. Próbálja újra.</string>
     <string name="rear_screen_ai_app_deleted">Sikeresen törölve</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Adja meg az ötletét</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Írjon be kulcsszavakat, vagy írja le ötletét egy képpel, hogy gyorsan létrehozhasson egy alkalmazást</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Adja meg ötletét, majd csiszolja AI-vel a jobb eredményekért</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Írja le ötletét kulcsszavakkal egy alkalmazás gyors létrehozásához</string>
     <string name="rear_screen_ai_app_featured_title">Kiemelt</string>
     <string name="rear_screen_ai_app_generate">Generálás</string>
     <string name="rear_screen_ai_app_generate_failed">Sikertelen generálás</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Sikertelen generálás. Próbálja újra.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Az alkalmazáskártya generálása sikertelen. Várjon egy-két percet, majd próbálja újra.</string>
     <string name="rear_screen_ai_app_generating">"Generálás…
 Becsült idő: %1$d–%2$d perc"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Folyamatban lévő feladatokat nem lehet törölni</string>
     <string name="rear_screen_ai_app_my_gen_title">Általam létrehozott</string>
-    <string name="rear_screen_ai_app_notification_completed">A Lite app-ja készen áll</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Lite app a hátsó kijelzőre</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Lite app generálása (%1$d-%2$d perc)</string>
+    <string name="rear_screen_ai_app_notification_completed">Alkalmazáskártyája készen áll</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Alkalmazáskártya a hátsó kijelzőre</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Alkalmazáskártya generálása (%1$d–%2$d perc)</string>
     <string name="rear_screen_ai_app_polish">Csiszolás</string>
     <string name="rear_screen_ai_app_polishing">Csizsolás…</string>
     <string name="rear_screen_ai_app_re_edit">Szerkesztés újra</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Eltávolítja a kiválasztott alkalmazásokat a hátsó kijelzőről?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Eltávolítás</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Nem lehet az összes Lite appot egyszerre törölni</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Nem lehet az összes alkalmazáskártyát egyszerre törölni</string>
     <string name="rear_screen_ai_app_review_failed">Nem ment át a felülvizsgálaton</string>
     <string name="rear_screen_ai_app_review_failed_alert">Szerkessze, majd próbálja újra</string>
     <string name="rear_screen_ai_app_review_pending">Felülvizsgálat alatt</string>
@@ -1359,6 +1397,11 @@ Becsült idő: %1$d–%2$d perc"</string>
     <string name="rear_screen_aod_setting_title">Hátsó kijelző AOD</string>
     <string name="rear_screen_apply_fail">Nem sikerült alkalmazni</string>
     <string name="rear_screen_brightness_adjustment">Hátsó kijelző fényereje</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">%d alkalmat felhasznált ingyen. Ha törli ezt az elemet, nem lesz visszaállítva.</string>
+    <string name="rear_screen_delete_confirm_message">A törölt elemek eltávolításra kerülnek az összes készülékéről és a felhőből.</string>
+    <string name="rear_screen_delete_confirm_title">Törli a kiválasztott alkalmazásokat?</string>
+    <string name="rear_screen_demo_device_unsupported">Ez a funkció a demókészülékeken nem támogatott.</string>
+    <string name="rear_screen_device_untrusted">A funkció használatához hitelesítse ezt a készüléket</string>
     <string name="rear_screen_edit_color_hsl_title">Egyéni szín</string>
     <string name="rear_screen_edit_color_hue">Színárnyalat</string>
     <string name="rear_screen_edit_color_lightness">Világosság</string>
@@ -1366,21 +1409,27 @@ Becsült idő: %1$d–%2$d perc"</string>
     <string name="rear_screen_edit_title_color">Szín</string>
     <string name="rear_screen_edit_title_font_size">Betűméret</string>
     <string name="rear_screen_edit_title_font_thickness">Betűvastagság</string>
+    <string name="rear_screen_free_usage_limit_title">Már nem lehet többet generálni</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">%1$d. %2$d. napon ingyen generálhat.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">A következő hónap %d. napján ingyen generálhat.</string>
     <string name="rear_screen_list_title">Hátsó kijelző</string>
     <string name="rear_screen_more_suggestion">Továbbiak</string>
-    <string name="rear_screen_notice">Hátsó kijelző értesítése</string>
+    <string name="rear_screen_notice">Hátsó kijelző értesítései</string>
     <string name="rear_screen_pocket_musician">Zsebgitár</string>
     <string name="rear_screen_screenshot">Hátsó kijelző képernyőképe</string>
     <string name="rear_screen_service_assistant">Hátsó kijelző kezelése</string>
-    <string name="rear_screen_settings_entry_widget">Lite apps</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">AI-val generált</string>
-    <string name="rear_screen_settings_entry_widget_mine">Saját Lite apps</string>
-    <string name="rear_screen_settings_entry_widget_store">Lite app-áruház</string>
+    <string name="rear_screen_settings_entry_widget">Alkalmazáskártyák</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI alkalmazások</string>
+    <string name="rear_screen_settings_entry_widget_mine">Alkalmazáskártyáim</string>
+    <string name="rear_screen_settings_entry_widget_store">Alkalmazáskártya-tároló</string>
     <string name="rear_screen_smart_display_description">Az elülső kijelző használata közben a hátsó kijelző egy idő után automatikusan kikapcsol az akkumulátor kímélése érdekében</string>
     <string name="rear_screen_smart_display_title">Intelligens kijelző</string>
+    <string name="rear_screen_stop_generate_confirm_message">%d elemet ingyen generált. Ha most leáll, nem kerül visszaállításra.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Leállítja a generálást?</string>
     <string name="rear_screen_sunlight_mode">Napfény mód</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Fényerő igazítása az erős környezeti fényhez, hogy a képernyő ne legyen túl sötét</string>
     <string name="rear_screen_template_upper_limit">Nem lehet többet hozzáadni. Töröljön egyet a Beállítások > Hátsó kijelző menüben, és próbálja újra.</string>
+    <string name="rear_screen_unsupported_tip">Ez a funkció nem használható</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Galéria</string>
     <string name="rear_screen_wallpaper_empty">Egyik sem</string>
@@ -1683,13 +1732,15 @@ Becsült idő: %1$d–%2$d perc"</string>
     <string name="sim_two">%d SIM-kártya</string>
     <string name="similar_theme">Hasonló témák</string>
     <string name="skip_ad">Kihagyás</string>
-    <string name="somatosensory_temperature_format">Olyan, mintha %s°</string>
+    <string name="somatosensory_temperature_format">Hőérzet %s°</string>
     <string name="special_topic">Kategóriák</string>
     <string name="start_all">Összes folytatása</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="status_purchased">Megvásárolva</string>
     <string name="status_redeemed">Beváltva</string>
     <string name="still_apply">Alkalmaz</string>
+    <string name="stop">Leállítás</string>
+    <string name="stop_generation">Leállítás</string>
     <string name="storage_file">A letöltött elemek mentéséhez</string>
     <string name="submission_successfully">Sikeresen beküldve</string>
     <string name="subscription_service_shutdown_tip">Az előfizetett háttérképek már nem jelennek meg, mert más szolgáltatást használ. Újra alkalmazhat egy előfizetett háttérképet.</string>
@@ -1725,6 +1776,7 @@ Becsült idő: %1$d–%2$d perc"</string>
     <string name="tab">Lap</string>
     <string name="talkback_contact_preview_image">Névjegyek előnézete</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Kép</string>
     <string name="talkback_launcher_preview_image">Kezdőképernyő előnézete</string>
     <string name="talkback_live_preview_image">Élő előnézet</string>
     <string name="talkback_lockscreen_preview_image">Képernyőzár előnézete</string>

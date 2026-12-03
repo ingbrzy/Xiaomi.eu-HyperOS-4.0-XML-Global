@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Unterbrechen</string>
     <string name="appcirculate_alert_busy_text">Es scheint, als würde ein anderes Gerät gerade Dateien übertragen. Übertragung zum Fortfahren unterbrechen?</string>
     <string name="appcirculate_alert_busy_title">Übertragung unterbrechen</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Elemente werden übertragen. Ein bis zwei Minuten warten und erneut versuchen.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Vorschau: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Einschalten</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Hilfe anzeigen</string>
@@ -117,6 +117,7 @@ konnten nicht gefunden werden?"</string>
     <string name="bottomsheet_action_expand_halfway">Zur Hälfte maximieren</string>
     <string name="bottomsheet_drag_handle_clicked">Auf Ziehpunkt doppelt getippt</string>
     <string name="bottomsheet_drag_handle_content_description">Ziehpunkt</string>
+    <string name="btn_exit_send">Verlassen</string>
     <string name="button_cancel">Abbrechen</string>
     <string name="button_confirm">Auswählen</string>
     <string name="calendar_date_picker_a11y_next_month">Zum nächsten Monat wechseln</string>
@@ -197,7 +198,12 @@ konnten nicht gefunden werden?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">Klimaanlage</string>
     <string name="car_device_camera_name">%1$s-Frontkamera</string>
+    <string name="car_seat_adjust_position">Nach vorne/hinten verschieben</string>
+    <string name="car_seat_adjust_recline">Zurücklehnen</string>
     <string name="car_seat_can_not_use">Nicht verfügbar</string>
+    <string name="car_seat_control_unavailable">Sitzverstellung nicht verfügbar</string>
+    <string name="car_seat_tab_heating_vent">Klima</string>
+    <string name="car_seat_tab_massage">Massage</string>
     <string name="cast_ad_label">Werbeanzeige</string>
     <string name="cast_auth_count_down">Gib den Code von „%1$s“ ein, um mit der Übertragung zu beginnen (%2$d Sek.).</string>
     <string name="cast_auth_title">Code eingeben</string>
@@ -272,6 +278,12 @@ konnten nicht gefunden werden?"</string>
     <string name="circulate_card_audio_change_phone_title">Zu Telefonaudio wechseln</string>
     <string name="circulate_card_audio_playing_pad_title">Tabletaudio wird verwendet</string>
     <string name="circulate_card_audio_playing_phone_title">Telefonaudio wird verwendet</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Tippe zum Bestätigen auf den Steuerbereich</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Wischen zum Steuern nach oben, unten, links oder rechts</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Zur Bestätigen tippen</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Wische zum Wechseln den Steuerbereich</string>
     <string name="circulate_card_disconnect">Trennen</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereo-System</string>
     <string name="circulate_card_loading_title_band">Band</string>
@@ -309,6 +321,9 @@ um den Bildschirm dieses Tablets zu zu spiegeln"</string>
     <string name="circulate_card_sticker_control_contentDescription">Bedienfeld. Du kannst es von hier aus verlassen.</string>
     <string name="circulate_card_sticker_dressing_equipment">Gerät anpassen</string>
     <string name="circulate_card_sticker_expend_contentDescription">Angepasste Geräte anzeigen</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Abbrechen</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Synchronisationseingabe</string>
     <string name="circulate_card_sticker_no">Keine Aufkleber</string>
     <string name="circulate_card_sticker_remote_control">TV-Fernbedienung</string>
     <string name="circulate_card_sticker_remote_control_bottom">Runter</string>
@@ -336,6 +351,10 @@ um den Bildschirm dieses Tablets zu zu spiegeln"</string>
     <string name="circulate_card_tv_gesture_return">Zurück</string>
     <string name="circulate_card_tv_gesture_slide">Schieben, um den Cursor zu bewegen</string>
     <string name="circulate_card_tv_gesture_slide_title">Zum Steuern verschieben</string>
+    <string name="circulate_card_tv_keyboard_no_focus">Der Fernseher ist nicht in den Suchmodus gewechselt</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Bitte öffne das Suchfeld auf der Startseite des Fernsehers und versuche es dann erneut.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Synchronisationseingabe ist jetzt nicht verfügbar</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Bitte versuche es später erneut.</string>
     <string name="circulate_card_tv_my_app">Mehr Apps</string>
     <string name="circulate_card_tv_notes_button_cancel">Abbrechen</string>
     <string name="circulate_card_tv_notes_button_confirm">Senden</string>
@@ -381,7 +400,6 @@ um den Bildschirm dieses Tablets zu zu spiegeln"</string>
     <string name="circulate_cta_premission_storage_title">Zugriff auf und Speichern von Elementen</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Zur Übertragung von Daten zwischen verbundenen Geräten</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Zur Übertragung von Elementen und Verbindung von Geräten über WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Datenschutzerklärung</string>
     <string name="circulate_cta_user_agreement">Lese dir unsere &lt;txt href=\"%1$s\">Nutzervereinbarung&lt;/txt> und &lt;txt href=\"%2$s\">Datenschutzerklärung&lt;/txt> durch, bevor du fortfährst.</string>
     <string name="circulate_device_control_button_description">Wechsle von Xiaomi Smart Hub zu Gerätekontrollen</string>
@@ -548,8 +566,7 @@ konnten nicht gefunden werden?"</string>
     <string name="circulate_ringfind_title">Ton abspielen</string>
     <string name="circulate_ringfind_title_stop">Tonwiedergabe stoppen</string>
     <string name="circulate_sound_group_title">Lautsprechergruppe</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Von %1$s</string>
     <string name="circulate_sport_device_find_band">Dieses Band finden</string>
     <string name="circulate_sport_device_find_start">Suche nach dem Gerät…</string>
     <string name="circulate_sport_device_find_start_failed">Dieses Gerät konnte nicht gefunden werden. Erneut versuchen.</string>
@@ -1394,6 +1411,9 @@ Hinweis: Du erhältst eine routinemäßige Systemwarnung, wenn du die Barrierefr
     <string name="mtrl_picker_toggle_to_year_selection">Tippen, um zur Jahresansicht zu wechseln</string>
     <string name="mtrl_timepicker_cancel">Abbrechen</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">Schalte „Zum Teilen berühren“ unter Einstellungen > Interkonnektivität > Xiaomi Share ein und versuche es erneut.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Verstanden</string>
+    <string name="near_share_cta_dialog_title">Verbinden fehlgeschlagen</string>
     <string name="nearby_device">Verfügbare Geräte</string>
     <string name="nfc_connect_failed_toast">Übertragen war nicht möglich. Versuche es erneut.</string>
     <string name="night">Abend</string>
@@ -1452,6 +1472,9 @@ Hinweis: Du erhältst eine routinemäßige Systemwarnung, wenn du die Barrierefr
     <string name="notify_wifiap_dialog_negative">Verstanden</string>
     <string name="notify_wifiap_dialog_title">Netzwerk konfigurieren</string>
     <string name="ok_button">Verstanden</string>
+    <string name="onehop_car_reject_tips">Du hast den Nutzungsbedingungen für das Fahrzeugnetzwerksystem noch nicht zugestimmt. Schließe die Autorisierung auf dem Hauptdisplay ab und versuche es erneut.</string>
+    <string name="onehop_connected_fail">Verbinden fehlgeschlagen</string>
+    <string name="onehop_connecting_tips">Verbindung zum Fahrzeug-Hotspot wird hergestellt…</string>
     <string name="onehop_mirror_guide_message_button">Verstanden</string>
     <string name="onehop_mirror_guide_message_text_1">Übertrage dein Telefondisplay mit einem Tippen auf deinen Computer.</string>
     <string name="onehop_mirror_guide_message_text_2">Wähle Fotos, Videos und andere Dateien von der Galerie oder dem Dateimanager aus, um sie auf deinen Computer zu übertragen.</string>
@@ -1648,6 +1671,8 @@ Hinweis: Du erhältst eine routinemäßige Systemwarnung, wenn du die Barrierefr
     <string name="permission_allowed">Erteilt</string>
     <string name="permission_label_access_app_meta">Zugriff auf App-Informationen, wenn Apps geräteübergreifend verwendet werden</string>
     <string name="permission_uballowed">Nicht erteilt</string>
+    <string name="phone_car_upgrade_notification_content_system">Version %1$s ist jetzt verfügbar</string>
+    <string name="phone_car_upgrade_notification_title">Updates für Xiaomi-EV-Interkonnektivitäts-Apps verfügbar</string>
     <string name="picker_view_description">Geräteübergreifende Kamera. Du kannst innerhalb der Karte tippen, um Kameras auf Geräten in der Nähe auszuwählen.</string>
     <string name="picker_view_outside_description">Tippe, um diese Karte zu schließen.</string>
     <string name="pin_device_header">Angeheftete Geräte</string>
@@ -1887,6 +1912,8 @@ Stelle vor der Übertragung von Spielen sicher, dass Spiel-Turbo eingeschaltet i
     <string name="talkback_stream_resume">Fortsetzen-Taste</string>
     <string name="talkback_stream_stop">Stopp-Taste. Tippe, um das Filmen zu beenden.</string>
     <string name="talkback_stream_switch">Zwischen Front- und Hauptkamera wechseln</string>
+    <string name="taptop_toast_not_support">Vom Fahrzeug trennen und erneut versuchen</string>
+    <string name="taptop_toast_relayed">Audio wurde auf das Fahrzeug übertragen</string>
     <string name="temperature_warning_dialog_message">Dieses Gerät ist überhitzt. Warte, bis es abgekühlt ist, bevor du den Kamerafeed teilst.</string>
     <string name="temperature_warning_dialog_positive_button">Verstanden</string>
     <string name="temperature_warning_dialog_title">Geräteübergreifende Kamera kann nicht verwendet werden</string>
@@ -1998,7 +2025,7 @@ Stelle vor der Übertragung von Spielen sicher, dass Spiel-Turbo eingeschaltet i
     <string name="upgrade_error_no_enough_space_before_download">Unzureichender Speicherplatz. Gib Speicherplatz frei und versuche es erneut.</string>
     <string name="upgrade_help_menu">Hilfe</string>
     <string name="upgrade_help_title">Hilfe beim Aktualisieren</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">"Was gibt's Neues"</string>
     <string name="upgrade_login_dialog_message">Melden Sie sich bei Ihrem Xiaomi-Konto an, um Ihre verbundenen Geräte zu sehen.</string>
     <string name="upgrade_login_dialog_sure">Anmelden</string>
     <string name="upgrade_login_dialog_title">Anmeldung beim Xiaomi-Konto</string>
@@ -2012,7 +2039,7 @@ Stelle vor der Übertragung von Spielen sicher, dass Spiel-Turbo eingeschaltet i
     <string name="upgrade_start">Aktualisierung</string>
     <string name="upgrade_start_all">Aktualisierung</string>
     <string name="upgrade_title">Verbundene Geräte aktualisieren</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Installation kann nicht unterbrochen werden</string>
     <string name="upgrade_toast_login_error">Schalte „Zeitzone automatisch festlegen“ in den Einstellungen ein und versuche es erneut</string>
     <string name="upgrade_toast_no_wifi">Verbindung fehlgeschlagen</string>
     <string name="upgrade_tv_device_tip">*Aktualisierungen werden von Xiaomi TV bereitgestellt</string>

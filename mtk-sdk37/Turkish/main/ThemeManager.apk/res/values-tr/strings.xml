@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Zayıf</string>
+    <string name="UVI_level_0">Düşük</string>
     <string name="UVI_level_1">Orta</string>
-    <string name="UVI_level_2">Güçlü</string>
-    <string name="UVI_level_3">Çok güçlü</string>
-    <string name="UVI_level_4">Şiddetli</string>
+    <string name="UVI_level_2">Yüksek</string>
+    <string name="UVI_level_3">Çok yüksek</string>
+    <string name="UVI_level_4">Aşırı</string>
     <string name="abandon">Yok say</string>
     <string name="abc_action_bar_home_description">Eve gidiş yolunu göster</string>
     <string name="abc_action_bar_up_description">Yukarı git</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Bu uygulama oluşturulamıyor</string>
     <string name="ai_apply_wallpaper">Uygula</string>
     <string name="ai_cannot_scrolling_with_the_screen">Bu duvar kağıdı için kaydırma açılamıyor</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Tüm albümler</string>
     <string name="ai_creativity_local_album_pictures">Galeriden resim</string>
     <string name="ai_creativity_my_doppelganger">Avatarlarım</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Oluşturulamadı</string>
     <string name="ai_generate_forbid">Bu özelliği güncelliyoruz. Takipte kalın!</string>
     <string name="ai_generate_latter">Bir veya iki dakika bekleyin ve yeniden deneyin.</string>
-    <string name="ai_generate_loading">Dinamik duvar kağıdı oluşturuluyor…</string>
+    <string name="ai_generate_loading">AI ile duvar kağıdı oluşturuluyor…</string>
     <string name="ai_generate_message">Dinamik duvar kağıdı oluşturursanız statik duvar kağıdında yaptığınız değişiklikler kaydedilmeyecek. Şimdi oluşturulsun mu?</string>
     <string name="ai_generate_text">Dinamik duvar kağıdı oluştur</string>
     <string name="ai_generate_title">Dinamik duvar kağıdı oluşturulsun mu?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Duvar kağıdını uygula?</string>
     <string name="ai_is_calculating_segment">AI ile derinlik efekti oluşturuluyor…</string>
     <string name="ai_moving_your_wallpaper">"AI'ın duvar kağıtlarınızı nasıl canlandırabileceğini görün"</string>
+    <string name="ai_phone_case_aspect_ratio_message">1:2.5 ve 2.5:1 arasında en boy oranı olan bir görüntü seçin.</string>
+    <string name="ai_phone_case_generate_error">Oluşturulamadı</string>
+    <string name="ai_phone_case_notify_complete">Başarıyla oluşturuldu</string>
+    <string name="ai_phone_case_notify_title">AI Telefon Kılıfı</string>
     <string name="ai_select_again">Seç</string>
     <string name="ai_select_images_in_the_following_formats">Aşağıdaki desteklenen dosya biçimlerinden birini seçin: JPG, JPEG, PNG, BMP, WEBP, HEIC, or HEIF.</string>
     <string name="ai_select_message">Seçtiğiniz fotoğraflar için dinamik duvar kağıdı oluşturulamadı. En iyi sonuçlar için manzaraların, şehirlerin, bitkilerin veya araçların net fotoğraflarını seçin.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Servis kullanılamıyor</string>
     <string name="ai_service_unavailable_content">Kurallarımızı ihlâl ettiniz ve hesabınız askıya alındı. Daha sonra tekrar deneyin.</string>
     <string name="ai_waiting_in_line_please_wait">Sunucu meşgul. Bu, bir dakika sürebilir.</string>
-    <string name="ai_wallpaper">AI Dinamik Duvar Kağıtları</string>
+    <string name="ai_wallpaper">AI ile dinamik duvar kağıdı oluştur</string>
     <string name="ai_wallpaper_account_exception">Hesabınızla ilgili bir sorun var gibi görünüyor. Daha sonra tekrar deneyin veya hesap değiştirin.</string>
     <string name="ai_wallpaper_cancel"> İptal</string>
     <string name="ai_wallpaper_click_to">Görüntülemek için dokunun</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Bu görüntü için duvar kağıdı oluşturulamıyor</string>
     <string name="ai_wallpaper_notification_title">Temalar</string>
     <string name="ai_wallpaper_retry">Tekrar dene</string>
+    <string name="ai_wallpaper_select_generation_type">Görüntü türü</string>
     <string name="ai_wallpaper_select_picture">Fotoğraf seç</string>
     <string name="ai_wallpaper_selection_prompt">Fotoğraf seç</string>
     <string name="ai_wallpaper_selection_prompt_message">En iyi sonuçlar için aşağıdaki kategorilere uyan net fotoğrafları seçin.</string>
@@ -273,7 +288,7 @@
     <string name="choose_pay_method">Ödeme yöntemini seçin</string>
     <string name="choose_video_dialog_invalid_default_message">Bu video desteklenmiyor.</string>
     <string name="choose_video_dialog_invalid_direction_title">Yatay videolar desteklenmiyor.</string>
-    <string name="choose_video_dialog_invalid_format_message">Yalnızca HDR *.mp4 ve *.mov olmayan dosyalar deteklenir.</string>
+    <string name="choose_video_dialog_invalid_format_message">Yalnızca HDR *.mp4 ve *.mov olmayan dosyalar desteklenir.</string>
     <string name="choose_video_dialog_invalid_format_title">Desteklenmeyen biçim</string>
     <string name="claim_points_text">Talep edildi</string>
     <string name="classic_calendar_day_of_week_format">EE</string>
@@ -609,10 +624,25 @@
     <string name="friday_shortest">Cum</string>
     <string name="function_introduction">Tanıtım</string>
     <string name="gallery">Galeri</string>
+    <string name="generation_time">Bu yaklaşık %d saniye sürecek</string>
     <string name="get_more_times">Daha fazla al</string>
     <string name="get_points">%1$s puan al</string>
     <string name="go_login">Oturum aç</string>
     <string name="go_upgrade_push">Güncelle</string>
+    <string name="group_photo_all_images_invalid">Seçili portre ve arka plan görüntüleri gereklilikleri karşılamıyor. Farklı fıotoğraflar deneyin.</string>
+    <string name="group_photo_bg_image_invalid">Bu fotoğraf kurallarımızı ihlal ediyor. Başka bir tane deneyin.</string>
+    <string name="group_photo_generation">AI ile oluştur</string>
+    <string name="group_photo_history_entry">Grup fotoğrafı geçmişi</string>
+    <string name="group_photo_image_invalid">Bu fotoğraf kurallarımızı ihlal ediyor. Başka bir tane deneyin.</string>
+    <string name="group_photo_image_review_failed">Görüntü incelemeyi geçemedi</string>
+    <string name="group_photo_image_verify_failed">Görüntü doğrulaması geçemedi</string>
+    <string name="group_photo_network_error">Ağ ayarlarınızı kontrol edin</string>
+    <string name="group_photo_optional">(İsteğe bağlı)</string>
+    <string name="group_photo_required">(Gerekli)</string>
+    <string name="group_photo_result_description">AI ile özel bir grup fotoğrafı oluşturmak için fotoğraflar yükleyin</string>
+    <string name="group_photo_sensitive_content_detected">Görüntüde hassas içerik algılandı. Farklı bir fotoğraf deneyin.</string>
+    <string name="group_photo_template_section">Grup fotoğrafı şablonları</string>
+    <string name="group_photo_title">AI Grup Fotoğrafı</string>
     <string name="have_no_pay_method_toast">Ödeme yöntemi bulunamadı</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Kalori</string>
@@ -1245,6 +1275,10 @@ mm"</string>
     <string name="pet_waive_payment">Şimdi çıkış yaparsanız ödemeniz tamamlanmayacak. Yine de çıkış yapılsın mı?</string>
     <string name="peyment_pay_now_btn">Öde</string>
     <string name="peyment_theme_detail_buy_btn">%1s satın al</string>
+    <string name="phone_case_ensure_clear_case">Seçili görüntünün telefon kılıfını net bir şekilde gösterdiğinden emin olun.</string>
+    <string name="phone_case_select_from_album">Galeri</string>
+    <string name="phone_case_select_photo">Fotoğraf seç</string>
+    <string name="phone_case_take_photo">Kamera</string>
     <string name="phone_ringtone">Zil sesi</string>
     <string name="picker_more_theme">Temaları açmak için Kilit ekranının kilidini açın</string>
     <string name="please_input_signature">İmza girin</string>
@@ -1254,6 +1288,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Puanlarınız konusunda sorunuz var mı?</string>
     <string name="points_detail_reward_download_desc">Bir uygulama indirme ödülü</string>
     <string name="points_detail_reward_video_desc">Bir video izleme ödülü</string>
+    <string name="points_exchange_current_points_label">Mevcut puan: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Bugünkü tüm görevler tamamlandı. Yarın geri gelin!</string>
+    <string name="points_exchange_permanent_desc">Kalıcı</string>
+    <string name="points_exchange_shortage_desc">%1$s %2$d daha gerekli</string>
     <string name="points_insufficient">Yeterli puan yok</string>
     <string name="points_mall_activity_rules">Ayrıntılar</string>
     <string name="points_mall_my_points_label">Puanlarım</string>
@@ -1294,7 +1332,7 @@ mm"</string>
     <string name="provision_loading_tips">Yalnızca bir sn.…</string>
     <string name="provision_second_title">Varsayılan birkaç tema içerisinden birini seçin</string>
     <string name="provision_title">Bir tema seçin</string>
-    <string name="purchased_account_changed_dialog">Oturum açma durumunuz değişmiş gibi görünüyorr. Devam etmek içi ana sayfayı yenileyin.</string>
+    <string name="purchased_account_changed_dialog">Oturum açma durumunuz değişmiş gibi görünüyor. Devam etmek içi ana sayfayı yenileyin.</string>
     <string name="purchased_authorizing_dialog_title">Ögeleriniz hazırlanıyor</string>
     <string name="purchased_failed_dialog_content">Ödeme tamamlanamadı. Tekrar deneyin.</string>
     <string name="purchased_failed_dialog_retry">Tekrar dene</string>
@@ -1319,9 +1357,9 @@ mm"</string>
     <string name="read_write_file">Bu cihazdaki dosyalara erişin ve kaydedin</string>
     <string name="read_write_file_a">Cihazınızda depolanan dosyalara ve fotoğraflara erişmek ve onları kaydetmek (indirilen içeriği depolamak için)</string>
     <string name="rear_ai_app_pic_count_limit_toast">En fazla %d görüntü seçin</string>
-    <string name="rear_ai_app_upper_limit_toast">Daha fazla uygulama eklenemiyor. Bazılarını silin ve tekrar deneyin.</string>
+    <string name="rear_ai_app_upper_limit_toast">Daha fazla uygulama kartı eklenemiyor. Bazılarını silin ve tekrar deneyin.</string>
     <string name="rear_edit_abandon">Değişiklikler yok sayılsın mı?</string>
-    <string name="rear_screen_ai_app">Hafif uygulamaları AI ile oluştur</string>
+    <string name="rear_screen_ai_app">GenAI uygulamalar</string>
     <string name="rear_screen_ai_app_add_image">Görsel ekle</string>
     <string name="rear_screen_ai_app_added_list_title">Arka ekrana eklendi</string>
     <string name="rear_screen_ai_app_added_to_screen">Arka ekrana eklendi</string>
@@ -1330,25 +1368,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Seçili uygulamalar silinsin mi?</string>
     <string name="rear_screen_ai_app_delete_failed">Silinemedi. Tekrar deneyin.</string>
     <string name="rear_screen_ai_app_deleted">Başarıyla silindi</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Fikrinizi girin</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Anahtar kelimeler girin veya fikrinizi bir görselle açıklayarak hızlıca bir uygulama oluşturun</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Fikrinizi girin ve daha iyi sonuçlar için AI ile parlatın</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Hızlıca bir video oluşturmak için anahtar kelimelerle fikrinizi açıklayın</string>
     <string name="rear_screen_ai_app_featured_title">Öne çıkan</string>
     <string name="rear_screen_ai_app_generate">Oluştur</string>
     <string name="rear_screen_ai_app_generate_failed">Oluşturulamadı</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Oluşturulamadı. Tekrar deneyin.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Uygulama kartı oluşturulamadı. Bir veya iki dakika bekleyin ve tekrar deneyin.</string>
     <string name="rear_screen_ai_app_generating">"Oluşturuluyor…
 Tahmini süre: %1$d–%2$d dk."</string>
     <string name="rear_screen_ai_app_item_not_deletable">Devam eden görevler silinemiyor</string>
     <string name="rear_screen_ai_app_my_gen_title">Benim tarafımdan oluşturuldu</string>
-    <string name="rear_screen_ai_app_notification_completed">Hafif uygulamalarınız hazır</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Arka ekran için hafif uygulama</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Hafif uygulama oluşturuluyor (%1$d-%2$d dk.)</string>
+    <string name="rear_screen_ai_app_notification_completed">Uygulama kartınız hazır</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Arka ekran için uygulama kartı</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Uygulama kartı oluşturuluyor (%1$d-%2$d dk.)</string>
     <string name="rear_screen_ai_app_polish">Parlat</string>
     <string name="rear_screen_ai_app_polishing">Parlatılıyor…</string>
     <string name="rear_screen_ai_app_re_edit">Tekrar düzenle</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Seçili uygulamalar arka ekrandan kaldırılsın mı?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Kaldır</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Tüm hafif uygulamalar tek seferde silinemiyor</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Tüm uygulama kartları tek seferde silinemiyor</string>
     <string name="rear_screen_ai_app_review_failed">Değerlendirmeden geçemedi</string>
     <string name="rear_screen_ai_app_review_failed_alert">Düzenleyin ve sonra tekrar deneyin</string>
     <string name="rear_screen_ai_app_review_pending">Değerlendirmede</string>
@@ -1363,6 +1401,11 @@ Tahmini süre: %1$d–%2$d dk."</string>
     <string name="rear_screen_aod_setting_title">Arka ekran AOD</string>
     <string name="rear_screen_apply_fail">Uygulanamadı</string>
     <string name="rear_screen_brightness_adjustment">Arka ekran parlaklığı</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">%d ögeyi ücretsiz kullandınız. Bu ögeyi silerseniz geri yüklenmeycek.</string>
+    <string name="rear_screen_delete_confirm_message">"Silinen ögeler tüm cihazlarınızdan ve cloud'tan kaldırılacak."</string>
+    <string name="rear_screen_delete_confirm_title">Seçili uygulamalar silinsin mi?</string>
+    <string name="rear_screen_demo_device_unsupported">Bu özellik demo cihazlarda desteklenmiyor.</string>
+    <string name="rear_screen_device_untrusted">Bu özelliği kullanabilmek için bu cihazı doğrulayın</string>
     <string name="rear_screen_edit_color_hsl_title">Özel renk</string>
     <string name="rear_screen_edit_color_hue">Renk tonu</string>
     <string name="rear_screen_edit_color_lightness">Açıklık</string>
@@ -1370,21 +1413,27 @@ Tahmini süre: %1$d–%2$d dk."</string>
     <string name="rear_screen_edit_title_color">Renk</string>
     <string name="rear_screen_edit_title_font_size">Yazı tipi boyutu</string>
     <string name="rear_screen_edit_title_font_thickness">Yazı tipi ağırlığı</string>
+    <string name="rear_screen_free_usage_limit_title">Daha fazla oluşturulamıyor</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">%2$d/%1$d tarihinde ücretsiz oluşturabilirsiniz.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Gelecek ay/%d tarihinde ücretsiz oluşturabilirsiniz.</string>
     <string name="rear_screen_list_title">Arka ekran</string>
     <string name="rear_screen_more_suggestion">Daha</string>
     <string name="rear_screen_notice">Arka ekran bildirimleri</string>
     <string name="rear_screen_pocket_musician">Cep çalgıcısı</string>
     <string name="rear_screen_screenshot">Arka ekran ekran görüntüsü</string>
     <string name="rear_screen_service_assistant">Arka ekranı yönet</string>
-    <string name="rear_screen_settings_entry_widget">Hafif uygulamalar</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">AI ile oluşturuldu</string>
-    <string name="rear_screen_settings_entry_widget_mine">Hafif uygulamalarım</string>
-    <string name="rear_screen_settings_entry_widget_store">Hafif uygulama mağazası</string>
+    <string name="rear_screen_settings_entry_widget">Uygulama kartları</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI uygulamalar</string>
+    <string name="rear_screen_settings_entry_widget_mine">Uygulama kartlarım</string>
+    <string name="rear_screen_settings_entry_widget_store">Uygulama kartı mağazası</string>
     <string name="rear_screen_smart_display_description">Ön ekran kullanımdayken pil tasarrufu yapmak için arka ekran bir süre sonra otomatik olarak kapanacak</string>
     <string name="rear_screen_smart_display_title">Akıllı ekran</string>
+    <string name="rear_screen_stop_generate_confirm_message">%d ögeyi ücretsiz oluşturdunuz. Şimdi durdurursanız geri yüklenmeycek.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Oluşturma durdurulsun mu?</string>
     <string name="rear_screen_sunlight_mode">Güneş ışığı modu</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Ekranın çok karanlık olmasını engellemek için güçlü ortam ışığında parlaklığı ayarlayın</string>
     <string name="rear_screen_template_upper_limit">Daha fazla eklenmiyor. Ayarlar > Arka ekran menüsünde birini silin ve tekrar deneyin.</string>
+    <string name="rear_screen_unsupported_tip">Bu özellik kullanılamıyor</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Galeri</string>
     <string name="rear_screen_wallpaper_empty">Hiçbiri</string>
@@ -1694,6 +1743,8 @@ Tahmini süre: %1$d–%2$d dk."</string>
     <string name="status_purchased">Satın alındı</string>
     <string name="status_redeemed">Kullanıldı</string>
     <string name="still_apply">Uygula</string>
+    <string name="stop">Durdur</string>
+    <string name="stop_generation">Durdur</string>
     <string name="storage_file">İndirilen ögeleri kaydetmek için</string>
     <string name="submission_successfully">Başarıyla gönderildi</string>
     <string name="subscription_service_shutdown_tip">Abone olunan duvar kağıtları artık başka bir hizmeti kullandığınız için gösterilmeyecek. Tekrar abone olunan bir duvar kağıdını uygulayabilirsiniz.</string>
@@ -1729,6 +1780,7 @@ Tahmini süre: %1$d–%2$d dk."</string>
     <string name="tab">Sekme</string>
     <string name="talkback_contact_preview_image">Kişiler önizlemesi</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Görüntü</string>
     <string name="talkback_launcher_preview_image">Ana ekran önizlemesi</string>
     <string name="talkback_live_preview_image">Canlı önizleme</string>
     <string name="talkback_lockscreen_preview_image">Kilit ekranı önizlemesi</string>
@@ -1923,7 +1975,7 @@ Tahmini süre: %1$d–%2$d dk."</string>
     <string name="title_home_miwallpaper_home_screen_effects">Ana sayfa efektleri</string>
     <string name="title_my_audio_resource">Zil seslerim</string>
     <string name="title_my_miwallpaper_resource">Canlı duvar kağıtlarım</string>
-    <string name="title_my_wallpaper_resource">Duvarkağıtlarım</string>
+    <string name="title_my_wallpaper_resource">Duvar kağıtlarım</string>
     <string name="title_system_audio_alarm_resource">Alarmlar</string>
     <string name="title_system_audio_notification_resource">Bildirimler</string>
     <string name="title_system_audio_resource">Sistem zil sesleri</string>

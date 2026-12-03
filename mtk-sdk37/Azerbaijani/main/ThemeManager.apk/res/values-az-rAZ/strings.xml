@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Zəif</string>
+    <string name="UVI_level_0">Aşağı</string>
     <string name="UVI_level_1">Orta</string>
-    <string name="UVI_level_2">Güclü</string>
-    <string name="UVI_level_3">Çox güclü</string>
-    <string name="UVI_level_4">Şiddətli</string>
+    <string name="UVI_level_2">Yüksək</string>
+    <string name="UVI_level_3">Çox yüksək</string>
+    <string name="UVI_level_4">Ekstremal</string>
     <string name="abandon">İmtina et</string>
     <string name="about_ai_wallpaper">Haqqında</string>
     <string name="accessibility_sliding_button_state_description_off">Söndürüldü</string>
@@ -34,6 +34,16 @@
     <string name="ai_app_unsupported_type_generation">Bu tətbiqi yaratmaq mümkün deyil</string>
     <string name="ai_apply_wallpaper">Tətbiq et</string>
     <string name="ai_cannot_scrolling_with_the_screen">Bu divar kağızı üçün sürüşməni aktiv etmək mümkün deyil</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Bütün albomlar</string>
     <string name="ai_creativity_local_album_pictures">Qalereyadan şəkil</string>
     <string name="ai_creativity_my_doppelganger">Mənim avatarlarım</string>
@@ -54,7 +64,7 @@
     <string name="ai_generate_fail">Yaradıla bilmədi</string>
     <string name="ai_generate_forbid">Bu funksiyanı təkmilləşdiririk. Bizimlə qalın!</string>
     <string name="ai_generate_latter">Bir və ya iki dəqiqə gözləyin və yenidən cəhd edin.</string>
-    <string name="ai_generate_loading">Dinamik divar kağızı yaradılır…</string>
+    <string name="ai_generate_loading">AI ilə divar kağızı yaradılır…</string>
     <string name="ai_generate_message">Dinamik divar kağızı yaratsan, sabit divar kağızına etdiyin dəyişikliklər yaddaşda qalmayacaq. İndi yaradılsın?</string>
     <string name="ai_generate_text">Dinamik divar kağızı yarat</string>
     <string name="ai_generate_title">Dinamik divar kağızı yaradılsın?</string>
@@ -74,6 +84,10 @@
     <string name="ai_inquire_apply_wallpaper">Divar kağızı tətbiq et?</string>
     <string name="ai_is_calculating_segment">AI ilə dərinlik effekti yaradılır…</string>
     <string name="ai_moving_your_wallpaper">Sİ-in divar kağızlarını necə canlandırdığını gör</string>
+    <string name="ai_phone_case_aspect_ratio_message">Tərəflərin nisbəti 1:2.5 ilə 2.5:1 arasında olan şəkil seçin.</string>
+    <string name="ai_phone_case_generate_error">Yaradıla bilmədi</string>
+    <string name="ai_phone_case_notify_complete">Uğurla yaradıldı</string>
+    <string name="ai_phone_case_notify_title">AI Telefon Qabı</string>
     <string name="ai_select_again">Seç</string>
     <string name="ai_select_images_in_the_following_formats">Aşağıdakı dəstəklənən fayl formatlardan birini seç: JPG, JPEG, PNG, BMP, WEBP, HEIC, və ya HEIF.</string>
     <string name="ai_select_message">Seçdiyin şəkillər üçün dinamik divar kağızı yaratmaq mümkün olmadı.Əla nəticələr üçün mənzərələrin, şəhərlərin, bitkilərin və ya maşınların təmiz foto şəkillərini seç.</string>
@@ -83,7 +97,7 @@
     <string name="ai_service_unavailable">Xidmət istifadə edilə bilmir</string>
     <string name="ai_service_unavailable_content">Təlimatlarımızı pozmusunuz və hesabınız dayandırılıb. Birazdan yenidən cəhd et.</string>
     <string name="ai_waiting_in_line_please_wait">Server məşğuldur. Bu bir dəqiqə sürə bilər.</string>
-    <string name="ai_wallpaper">AI Dinamik Divar Kağızları</string>
+    <string name="ai_wallpaper">AI ilə dinamik divar kağızı yaradın</string>
     <string name="ai_wallpaper_account_exception">Görünür hesabla bağlı problem var. Birazdan yenidən cəhd et və ya hesabları dəyiş.</string>
     <string name="ai_wallpaper_cancel">Ləğv et</string>
     <string name="ai_wallpaper_click_to">Baxmaq üçün toxun</string>
@@ -109,6 +123,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Bu şəkil üçün divar kağızı yaratmaq mümkün deyil</string>
     <string name="ai_wallpaper_notification_title">Temalar</string>
     <string name="ai_wallpaper_retry">Yenidən cəhd edin</string>
+    <string name="ai_wallpaper_select_generation_type">Şəkil növü</string>
     <string name="ai_wallpaper_select_picture">Şəkil seçin</string>
     <string name="ai_wallpaper_selection_prompt">Şəkil seçin</string>
     <string name="ai_wallpaper_selection_prompt_message">Əla nəticələr üçün, aşağıdakı kateqoriyalara uyğun Təmiz fotolar seç.</string>
@@ -447,10 +462,25 @@
     <string name="friday_shortest">C.</string>
     <string name="function_introduction">Təqdim etmə</string>
     <string name="gallery">Qalereya</string>
+    <string name="generation_time">Bu, təxminən %d saniyə çəkəcək</string>
     <string name="get_more_times">Daha çox əldə et</string>
     <string name="get_points">%1$s xal əldə et</string>
     <string name="go_login">Daxil ol</string>
     <string name="go_upgrade_push">Yenilə</string>
+    <string name="group_photo_all_images_invalid">Seçilmiş portret və fon şəkilləri tələblərə cavab vermir. Başqa şəkillər sınayın.</string>
+    <string name="group_photo_bg_image_invalid">Bu şəkil qaydalarımızı pozur. Başqa birini sınayın.</string>
+    <string name="group_photo_generation">AI ilə yarat</string>
+    <string name="group_photo_history_entry">Qrup şəkli tarixçəsi</string>
+    <string name="group_photo_image_invalid">Bu şəkil qaydalarımızı pozur. Başqa birini sınayın.</string>
+    <string name="group_photo_image_review_failed">Şəkil yoxlamadan keçmədi</string>
+    <string name="group_photo_image_verify_failed">Şəkil doğrulamadan keçmədi</string>
+    <string name="group_photo_network_error">Şəbəkə tənzimləmələrinizi yoxlayın</string>
+    <string name="group_photo_optional">(İstəyə bağlı)</string>
+    <string name="group_photo_required">(Tələb olunur)</string>
+    <string name="group_photo_result_description">AI ilə fərdi qrup şəkli yaratmaq üçün şəkillər yükləyin</string>
+    <string name="group_photo_sensitive_content_detected">Şəkildə həssas məzmun aşkarlandı. Başqa şəkil sınayın.</string>
+    <string name="group_photo_template_section">Qrup şəkli şablonları</string>
+    <string name="group_photo_title">AI Qrup Şəkli</string>
     <string name="have_no_pay_method_toast">Ödəniş üsulu tapılmadı</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Kalori</string>
@@ -1010,6 +1040,10 @@ mm"</string>
     <string name="pet_waive_payment">İndi çıxsanız, ödənişiniz tamamlanmayacaq. Hər halda çıxılsın?</string>
     <string name="peyment_pay_now_btn">Ödə</string>
     <string name="peyment_theme_detail_buy_btn">Al %1s</string>
+    <string name="phone_case_ensure_clear_case">Seçilmiş şəkildə telefon qabının aydın göründüyünə əmin olun.</string>
+    <string name="phone_case_select_from_album">Qalereya</string>
+    <string name="phone_case_select_photo">Şəkil seçin</string>
+    <string name="phone_case_take_photo">Kamera</string>
     <string name="phone_ringtone">Zəng səsi</string>
     <string name="picker_more_theme">Temaları Açmaq üçün Kilid ekranının Kilidini aç</string>
     <string name="please_input_signature">İmzanızı daxil edin</string>
@@ -1019,6 +1053,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Xallarınızla bağlı suallarınız var?</string>
     <string name="points_detail_reward_download_desc">Tətbiqi endirmək üçün mükafat</string>
     <string name="points_detail_reward_video_desc">Videoya baxmaq üçün mükafat</string>
+    <string name="points_exchange_current_points_label">Cari xallar: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Bu gün üçün bütün tapşırıqlar tamamlandı. Sabah yenidən gəlin!</string>
+    <string name="points_exchange_permanent_desc">Daimi</string>
+    <string name="points_exchange_shortage_desc">%1$s %2$d daha lazımdır</string>
     <string name="points_insufficient">Kifayət qədər xal yoxdur</string>
     <string name="points_mall_activity_rules">Detallar</string>
     <string name="points_mall_my_points_label">Xallarım</string>
@@ -1081,9 +1119,9 @@ mm"</string>
     <string name="read_write_file">Bu cihazda fayllara müraciət edin və yaddaşda saxlayın</string>
     <string name="read_write_file_a">Cihazınızda saxlanılan fayl və şəkillərə daxil olun və yaddaşda saxlayın (endirilmiş məzmunu saxlamaq üçün)</string>
     <string name="rear_ai_app_pic_count_limit_toast">%d şəkilə qədər seçin</string>
-    <string name="rear_ai_app_upper_limit_toast">Daha çox tətbiq əlavə etmək mümkün deyil. Bəzilərini silin və yenidən cəhd edin.</string>
+    <string name="rear_ai_app_upper_limit_toast">Daha çox tətbiq kartı əlavə etmək mümkün deyil. Bəzilərini silin və yenidən cəhd edin.</string>
     <string name="rear_edit_abandon">Dəyişikliklərdən imtina edilsin?</string>
-    <string name="rear_screen_ai_app">AI ilə lite tətbiqlər yarat</string>
+    <string name="rear_screen_ai_app">GenAI tətbiqləri</string>
     <string name="rear_screen_ai_app_add_image">Şəkil əlavə et</string>
     <string name="rear_screen_ai_app_added_list_title">Arxa ekrana əlavə edildi</string>
     <string name="rear_screen_ai_app_added_to_screen">Arxa ekrana əlavə edildi</string>
@@ -1092,25 +1130,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Seçilmiş tətbiqlər silinsin?</string>
     <string name="rear_screen_ai_app_delete_failed">Silinə bilmədi. Yenidən cəhd edin.</string>
     <string name="rear_screen_ai_app_deleted">Uğurla silindi</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">İdeyanızı daxil edin</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Tətbiqi sürətlə yaratmaq üçün açar sözlər daxil edin və ya ideyanızı şəkillə təsvir edin</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">İdeyanızı daxil edin və daha yaxşı nəticələr əldə etmək üçün AI ilə təkmilləşdirin</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Tətbiqi tez yaratmaq üçün ideyanızı açar sözlərlə təsvir edin</string>
     <string name="rear_screen_ai_app_featured_title">Seçilmiş</string>
     <string name="rear_screen_ai_app_generate">Yarat</string>
     <string name="rear_screen_ai_app_generate_failed">Yaradıla bilmədi</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Yaradıla bilmədi. Yenidən cəhd edin.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Tətbiq kartı yaradıla bilmədi. Bir-iki dəqiqə gözləyin və yenidən cəhd edin.</string>
     <string name="rear_screen_ai_app_generating">"Yaradılır…
 Təxmini vaxt: %1$d–%2$d dəq"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Davam edən tapşırıqları silmək mümkün deyil</string>
     <string name="rear_screen_ai_app_my_gen_title">Mənim yaratdıqlarım</string>
-    <string name="rear_screen_ai_app_notification_completed">Lite tətbiqiniz hazırdır</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Arxa ekran üçün lite tətbiq</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Lite tətbiq yaradılır (%1$d-%2$d dəq)</string>
+    <string name="rear_screen_ai_app_notification_completed">Tətbiq kartınız hazırdır</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Arxa ekran üçün tətbiq kartı</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Tətbiq kartı yaradılır (%1$d-%2$d dəq.)</string>
     <string name="rear_screen_ai_app_polish">Cilala</string>
     <string name="rear_screen_ai_app_polishing">Cilalanır…</string>
     <string name="rear_screen_ai_app_re_edit">Yenidən redaktə et</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Seçilmiş tətbiqlər arxa ekrandan silinsin?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Sil</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Bütün lite tətbiqləri birdən silmək mümkün deyil</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Bütün tətbiq kartlarını birdən silmək mümkün deyil</string>
     <string name="rear_screen_ai_app_review_failed">Yoxlamadan keçmədi</string>
     <string name="rear_screen_ai_app_review_failed_alert">Redaktə et və yenidən cəhd et</string>
     <string name="rear_screen_ai_app_review_pending">Yoxlanılır</string>
@@ -1125,6 +1163,11 @@ Təxmini vaxt: %1$d–%2$d dəq"</string>
     <string name="rear_screen_aod_setting_title">Arxa ekran AOD</string>
     <string name="rear_screen_apply_fail">Tətbiq edilə bilmədi</string>
     <string name="rear_screen_brightness_adjustment">Arxa ekran parlaqlığı</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Siz %d dəfə ödənişsiz istifadə etmisiniz. Bu elementi silsəniz, o, bərpa olunmayacaq.</string>
+    <string name="rear_screen_delete_confirm_message">Silinmiş elementlər bütün cihazlarınızdan və cloud-dan silinəcək.</string>
+    <string name="rear_screen_delete_confirm_title">Seçilmiş tətbiqlər silinsin?</string>
+    <string name="rear_screen_demo_device_unsupported">Bu funksiya demo cihazlarda dəstəklənmir.</string>
+    <string name="rear_screen_device_untrusted">Bu funksiyadan istifadə edə bilmək üçün bu cihazı təsdiqləyin</string>
     <string name="rear_screen_edit_color_hsl_title">Fərdi rəng</string>
     <string name="rear_screen_edit_color_hue">Rəng çaları</string>
     <string name="rear_screen_edit_color_lightness">Açıqlıq</string>
@@ -1132,21 +1175,27 @@ Təxmini vaxt: %1$d–%2$d dəq"</string>
     <string name="rear_screen_edit_title_color">Rəng</string>
     <string name="rear_screen_edit_title_font_size">Şrift ölçüsü</string>
     <string name="rear_screen_edit_title_font_thickness">Şrift ağırlığı</string>
+    <string name="rear_screen_free_usage_limit_title">Daha çox yaratmaq mümkün deyil</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">%2$d.%1$d tarixində ödənişsiz yarada bilərsiniz.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Növbəti ayın %d-də ödənişsiz yarada bilərsiniz.</string>
     <string name="rear_screen_list_title">Arxa ekran</string>
     <string name="rear_screen_more_suggestion">Daha çox</string>
     <string name="rear_screen_notice">Arxa ekran bildirişləri</string>
     <string name="rear_screen_pocket_musician">Cib ölçülü simsiz gitara</string>
     <string name="rear_screen_screenshot">Arxa ekran görüntüsü</string>
     <string name="rear_screen_service_assistant">Arxa ekranı idarə et</string>
-    <string name="rear_screen_settings_entry_widget">Lite tətbiqlər</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">AI ilə yaradılıb</string>
-    <string name="rear_screen_settings_entry_widget_mine">Mənim Lite tətbiqlərim</string>
-    <string name="rear_screen_settings_entry_widget_store">Lite Tətbiq mağazası</string>
+    <string name="rear_screen_settings_entry_widget">Tətbiq kartları</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI tətbiqləri</string>
+    <string name="rear_screen_settings_entry_widget_mine">Tətbiq kartlarım</string>
+    <string name="rear_screen_settings_entry_widget_store">Tətbiq kartı mağazası</string>
     <string name="rear_screen_smart_display_description">Ön ekran istifadə olunduqda, batareyaya qənaət etmək üçün arxa ekran bir müddət sonra avtomatik sönəcək</string>
     <string name="rear_screen_smart_display_title">Ağıllı ekran</string>
+    <string name="rear_screen_stop_generate_confirm_message">Ödənişsiz %d element yaratmısınız. İndi dayandırsanız, o, bərpa olunmayacaq.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Yaratma dayandırılsın?</string>
     <string name="rear_screen_sunlight_mode">Günəş işığı rejimi</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Ekranın çox qaralmasının qarşısını almaq üçün parlaqlığı güclü ətraf mühit işığına uyğunlaşdırın</string>
     <string name="rear_screen_template_upper_limit">Daha çox əlavə etmək mümkün deyil. Tənzimləmələr > Arxa ekran bölməsində birini silin və yenidən cəhd edin.</string>
+    <string name="rear_screen_unsupported_tip">Bu funksiyadan istifadə etmək mümkün deyil</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Qalereya</string>
     <string name="rear_screen_wallpaper_empty">Heç biri</string>
@@ -1450,6 +1499,8 @@ Təxmini vaxt: %1$d–%2$d dəq"</string>
     <string name="status_purchased">Satın alındı</string>
     <string name="status_redeemed">İstifadə edildi</string>
     <string name="still_apply">Tətbiq et</string>
+    <string name="stop">Dayandır</string>
+    <string name="stop_generation">Dayandır</string>
     <string name="storage_file">Endirilən elementləri saxlamaq üçün</string>
     <string name="submission_successfully">Uğurla göndərildi</string>
     <string name="subscription_service_shutdown_tip">Abunə olunmuş divar kağızları artıq görüntülənmir çünki başqa xidmətdən istifadə edirsiniz. Abunə olunmuş divar kağızını yenidən tətbiq edə bilərsən.</string>
@@ -1483,6 +1534,7 @@ Təxmini vaxt: %1$d–%2$d dəq"</string>
     <string name="system_precust">Əvvəlcədən quraşdırılmış</string>
     <string name="talkback_contact_preview_image">Kontaktların ön baxışı</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Şəkil</string>
     <string name="talkback_launcher_preview_image">Əsas ekran önizləməsi</string>
     <string name="talkback_live_preview_image">Canlı önizləmələr</string>
     <string name="talkback_lockscreen_preview_image">Kilid ekranının ilkin baxışı</string>

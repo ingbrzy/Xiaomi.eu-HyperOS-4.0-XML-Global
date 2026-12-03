@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Zwak</string>
+    <string name="UVI_level_0">Laag</string>
     <string name="UVI_level_1">Gemiddeld</string>
-    <string name="UVI_level_2">Sterk</string>
-    <string name="UVI_level_3">Heel sterk</string>
-    <string name="UVI_level_4">Ernstig</string>
+    <string name="UVI_level_2">Hoog</string>
+    <string name="UVI_level_3">Zeer hoog</string>
+    <string name="UVI_level_4">Extreem</string>
     <string name="abandon">Verwerpen</string>
     <string name="abc_action_bar_home_description">Navigeren naar startpositie</string>
     <string name="abc_action_bar_up_description">Omhoog navigeren</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Deze app kan niet gegenereerd worden</string>
     <string name="ai_apply_wallpaper">Toepassen</string>
     <string name="ai_cannot_scrolling_with_the_screen">Kan scrollen niet inschakelen voor deze achtergrond</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Alle albums</string>
     <string name="ai_creativity_local_album_pictures">Afbeelding uit Galerij</string>
     <string name="ai_creativity_my_doppelganger">Mijn avatars</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Kon niet genereren</string>
     <string name="ai_generate_forbid">We zijn deze functie aan het upgraden. Blijf op de hoogte!</string>
     <string name="ai_generate_latter">Wacht een minuut of twee en probeer het opnieuw.</string>
-    <string name="ai_generate_loading">Dynamische achtergrond genereren…</string>
+    <string name="ai_generate_loading">Achtergrond genereren met AI…</string>
     <string name="ai_generate_message">Als u een dynamische achtergrond genereert, worden uw wijzigingen in de statische achtergrond niet opgeslagen. Nu genereren?</string>
     <string name="ai_generate_text">Dynamische achtergrond genereren</string>
     <string name="ai_generate_title">Dynamische achtergrond genereren?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Achtergrond toepassen?</string>
     <string name="ai_is_calculating_segment">Genereren van een diepte-effect met AI…</string>
     <string name="ai_moving_your_wallpaper">Ontdek hoe AI uw achtergronden tot leven kan brengen</string>
+    <string name="ai_phone_case_aspect_ratio_message">Selecteer een afbeelding met een beeldverhouding tussen 1:2.5 and 2.5:1.</string>
+    <string name="ai_phone_case_generate_error">Kon niet genereren</string>
+    <string name="ai_phone_case_notify_complete">Succesvol gegenereerd</string>
+    <string name="ai_phone_case_notify_title">AI-telefoonhoesje</string>
     <string name="ai_select_again">Selecteren</string>
     <string name="ai_select_images_in_the_following_formats">Selecteer een van de volgende ondersteunde bestandsindelingen: JPG, JPEG, PNG, BMP, WEBP, HEIC of HEIF.</string>
     <string name="ai_select_message">"Er kon geen dynamische achtergrond worden gegenereerd voor de foto's die u hebt geselecteerd. Voor de beste resultaten selecteert u duidelijke foto's van landschappen, steden, planten of auto's."</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Dienst niet beschikbaar</string>
     <string name="ai_service_unavailable_content">U hebt onze richtlijnen overtreden en uw account is opgeschort. Probeer het later opnieuw.</string>
     <string name="ai_waiting_in_line_please_wait">De server is bezet. Dit kan even duren.</string>
-    <string name="ai_wallpaper">AI-dynamische achtergronden</string>
+    <string name="ai_wallpaper">Genereer dynamische achtergronden met AI</string>
     <string name="ai_wallpaper_account_exception">Het lijkt erop dat er een probleem is met uw account. Probeer het later opnieuw of wissel van account.</string>
     <string name="ai_wallpaper_cancel">Annuleren</string>
     <string name="ai_wallpaper_click_to">Tik om te bekijken</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Kan geen achtergrond voor deze afbeelding genereren</string>
     <string name="ai_wallpaper_notification_title">"Thema's"</string>
     <string name="ai_wallpaper_retry">Opnieuw proberen</string>
+    <string name="ai_wallpaper_select_generation_type">Afbeeldingstype</string>
     <string name="ai_wallpaper_select_picture">"Selecteer foto's"</string>
     <string name="ai_wallpaper_selection_prompt">Selecteer foto</string>
     <string name="ai_wallpaper_selection_prompt_message">"Voor het beste resultaat selecteert u duidelijke foto's die in de volgende categorieën passen."</string>
@@ -223,7 +238,7 @@
     <string name="automatically_push_content_to_lock_screen">Elke dag wordt er nieuwe inhoud op uw Vergrendelscherm weergegeven</string>
     <string name="automatically_update_using_theme_tips">Update de volgende keer automatisch</string>
     <string name="back_screen_delete_template">Dit sjabloon verwijderen?</string>
-    <string name="back_screen_operation_tutorial">Over het achterdisplay</string>
+    <string name="back_screen_operation_tutorial">Over achterdisplay</string>
     <string name="back_screen_personalization_title">Personalisatie van achterdisplay</string>
     <string name="back_to_default">Terug naar standaardinstelling</string>
     <string name="back_to_none">Geen beltoon instellen</string>
@@ -599,6 +614,7 @@
     <string name="format_number_hour_desc">%s</string>
     <string name="format_week_day_style1">d EE</string>
     <string name="format_week_day_style1_desc">%1$s, dag van de maand: %2$s</string>
+    <string name="format_week_day_style2">EE dd</string>
     <string name="free_themes">"Gratis thema's"</string>
     <string name="free_unlock_btn">Ontgrendelen</string>
     <string name="fresh">Nieuw</string>
@@ -608,10 +624,25 @@
     <string name="friday_shortest">Vr</string>
     <string name="function_introduction">Introductie</string>
     <string name="gallery">Galerij</string>
+    <string name="generation_time">Dit duurt ongeveer %d seconden</string>
     <string name="get_more_times">Meer krijgen</string>
     <string name="get_points">Krijg %1$s punten</string>
     <string name="go_login">Inloggen</string>
     <string name="go_upgrade_push">Bijwerken</string>
+    <string name="group_photo_all_images_invalid">"De geselecteerde portret- en achtergrondafbeeldingen voldoen niet aan de vereisten. Probeer andere foto's."</string>
+    <string name="group_photo_bg_image_invalid">Deze foto is in strijd met onze richtlijnen. Probeer een andere.</string>
+    <string name="group_photo_generation">Genereren met AI</string>
+    <string name="group_photo_history_entry">Geschiedenis van de groepsfoto</string>
+    <string name="group_photo_image_invalid">Deze foto is in strijd met onze richtlijnen. Probeer een andere.</string>
+    <string name="group_photo_image_review_failed">Beoordeling van de afbeelding niet geslaagd</string>
+    <string name="group_photo_image_verify_failed">Afbeeldingsverificatie niet geslaagd</string>
+    <string name="group_photo_network_error">Controleer uw netwerkinstellingen</string>
+    <string name="group_photo_optional">(Optioneel)</string>
+    <string name="group_photo_required">(Vereist)</string>
+    <string name="group_photo_result_description">"Upload foto's om met AI een aangepaste groepsfoto te genereren"</string>
+    <string name="group_photo_sensitive_content_detected">Gevoelige inhoud gedetecteerd in de afbeelding. Probeer een andere foto.</string>
+    <string name="group_photo_template_section">"Sjablonen voor groepsfoto's"</string>
+    <string name="group_photo_title">AI-groepsfoto</string>
     <string name="have_no_pay_method_toast">Betaalmethode niet gevonden</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Calorieën</string>
@@ -1241,6 +1272,10 @@ mm"</string>
     <string name="pet_waive_payment">Als u nu afsluit, wordt uw betaling niet voltooid. Toch afsluiten?</string>
     <string name="peyment_pay_now_btn">Betalen</string>
     <string name="peyment_theme_detail_buy_btn">Koop %1s</string>
+    <string name="phone_case_ensure_clear_case">Zorg ervoor dat de geselecteerde afbeelding het telefoonhoesje duidelijk laat zien.</string>
+    <string name="phone_case_select_from_album">Galerij</string>
+    <string name="phone_case_select_photo">Selecteer foto</string>
+    <string name="phone_case_take_photo">Camera</string>
     <string name="phone_ringtone">Beltoon</string>
     <string name="picker_more_theme">"Ontgrendel het Vergrendelscherm om de Thema's te openen"</string>
     <string name="please_input_signature">Voer uw handtekening in</string>
@@ -1250,6 +1285,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Vragen over uw punten?</string>
     <string name="points_detail_reward_download_desc">Beloning voor het downloaden van een app</string>
     <string name="points_detail_reward_video_desc">Beloning voor het bekijken van een video</string>
+    <string name="points_exchange_current_points_label">Huidige punten: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Alle taken voor vandaag zijn voltooid. Kom morgen terug!</string>
+    <string name="points_exchange_permanent_desc">Permanent</string>
+    <string name="points_exchange_shortage_desc">%1$s %2$d meer nodig</string>
     <string name="points_insufficient">Onvoldoende punten</string>
     <string name="points_mall_activity_rules">Details</string>
     <string name="points_mall_my_points_label">Mijn punten</string>
@@ -1315,36 +1354,36 @@ mm"</string>
     <string name="read_write_file">Toegang tot en bestanden opslaan op dit apparaat</string>
     <string name="read_write_file_a">"Bestanden en foto's openen en opslaan die op uw apparaat zijn opgeslagen (voor het opslaan van uw gedownloade inhoud)"</string>
     <string name="rear_ai_app_pic_count_limit_toast">Selecteer maximaal %d afbeeldingen</string>
-    <string name="rear_ai_app_upper_limit_toast">Kan niet meer apps toevoegen. Verwijder een aantal en probeer het opnieuw.</string>
+    <string name="rear_ai_app_upper_limit_toast">U kunt geen app-kaarten meer toevoegen. Verwijder een aantal en probeer het opnieuw.</string>
     <string name="rear_edit_abandon">Wijzigingen negeren?</string>
-    <string name="rear_screen_ai_app">Genereer lite-apps met AI</string>
+    <string name="rear_screen_ai_app">GenAI-apps</string>
     <string name="rear_screen_ai_app_add_image">Afbeelding toevoegen</string>
-    <string name="rear_screen_ai_app_added_list_title">Toegevoegd aan achterdisplay</string>
-    <string name="rear_screen_ai_app_added_to_screen">Toegevoegd aan achterdisplay</string>
+    <string name="rear_screen_ai_app_added_list_title">Toevoegen aan achterdisplay</string>
+    <string name="rear_screen_ai_app_added_to_screen">Toevoegen aan achterdisplay</string>
     <string name="rear_screen_ai_app_background_wait">Doorgaan op de achtergrond</string>
     <string name="rear_screen_ai_app_creative_desc">Uw idee</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Geselecteerde apps verwijderen?</string>
     <string name="rear_screen_ai_app_delete_failed">Kon niet verwijderen. Probeer het opnieuw.</string>
     <string name="rear_screen_ai_app_deleted">Met succes verwijderd</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Voer uw idee in</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Voer trefwoorden in of beschrijf uw idee met een afbeelding om snel een app te maken</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Voer uw idee in en verfijn het met AI voor betere resultaten</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Beschrijf uw idee met trefwoorden om snel een app te maken</string>
     <string name="rear_screen_ai_app_featured_title">Uitgelicht</string>
     <string name="rear_screen_ai_app_generate">Genereren</string>
     <string name="rear_screen_ai_app_generate_failed">Kon niet genereren</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Kon niet genereren. Probeer het opnieuw.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Kon app-kaart niet genereren. Wacht een minuut of twee en probeer het opnieuw.</string>
     <string name="rear_screen_ai_app_generating">"Aan het genereren…
 Geschatte tijd: %1$d–%2$d min."</string>
     <string name="rear_screen_ai_app_item_not_deletable">Kan lopende taken niet verwijderen</string>
     <string name="rear_screen_ai_app_my_gen_title">Gemaakt door mij</string>
-    <string name="rear_screen_ai_app_notification_completed">Uw lite-app is klaar</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Lite-app voor achterdisplay</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Lite-app aan het genereren (%1$d-%2$d min.)</string>
+    <string name="rear_screen_ai_app_notification_completed">Uw app-kaart is klaar</string>
+    <string name="rear_screen_ai_app_notification_generate_content">App-kaart voor achterdisplay</string>
+    <string name="rear_screen_ai_app_notification_generate_title">App-kaart genereren (%1$d-%2$d min.)</string>
     <string name="rear_screen_ai_app_polish">Bijschaven</string>
     <string name="rear_screen_ai_app_polishing">Bijschaven...</string>
     <string name="rear_screen_ai_app_re_edit">Opnieuw bewerken</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Geselecteerde apps van achterdisplay verwijderen?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Verwijderen</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Kan niet alle lite-apps tegelijk verwijderen</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Kan niet alle app-kaarten tegelijk verwijderen</string>
     <string name="rear_screen_ai_app_review_failed">Is niet goedgekeurd</string>
     <string name="rear_screen_ai_app_review_failed_alert">Bewerken en daarna opnieuw proberen</string>
     <string name="rear_screen_ai_app_review_pending">Wordt beoordeeld</string>
@@ -1356,9 +1395,14 @@ Geschatte tijd: %1$d–%2$d min."</string>
     <string name="rear_screen_ai_app_usage_limit_message">Er kunnen vandaag geen items meer gegenereerd worden. Probeer het morgen opnieuw.</string>
     <string name="rear_screen_ai_app_usage_limit_title">Meer genereren is niet mogelijk</string>
     <string name="rear_screen_aod_setting">Altijd-aan-display</string>
-    <string name="rear_screen_aod_setting_title">Achterdisplay AOD</string>
+    <string name="rear_screen_aod_setting_title">Gegevens van het achterdisplay</string>
     <string name="rear_screen_apply_fail">Kon niet toepassen</string>
     <string name="rear_screen_brightness_adjustment">Helderheid van achterdisplay</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">U hebt dit %d keer gratis gebruikt. Als u dit item verwijdert, kan het niet worden hersteld.</string>
+    <string name="rear_screen_delete_confirm_message">Verwijderde items worden van al uw apparaten en uit de cloud verwijderd.</string>
+    <string name="rear_screen_delete_confirm_title">Geselecteerde apps verwijderen?</string>
+    <string name="rear_screen_demo_device_unsupported">Deze functie wordt niet ondersteund op demo-apparaten.</string>
+    <string name="rear_screen_device_untrusted">Verifieer dit apparaat om deze functie te kunnen gebruiken</string>
     <string name="rear_screen_edit_color_hsl_title">Aangepaste kleur</string>
     <string name="rear_screen_edit_color_hue">Tint</string>
     <string name="rear_screen_edit_color_lightness">Lichtheid</string>
@@ -1366,21 +1410,27 @@ Geschatte tijd: %1$d–%2$d min."</string>
     <string name="rear_screen_edit_title_color">Kleur</string>
     <string name="rear_screen_edit_title_font_size">Lettertypegrootte</string>
     <string name="rear_screen_edit_title_font_thickness">Lettertype dikte</string>
-    <string name="rear_screen_list_title">Achterdisplay</string>
+    <string name="rear_screen_free_usage_limit_title">Meer genereren is niet mogelijk</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">U kunt op %2$d/%1$d gratis genereren.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">U kunt op dag %d van de volgende maand gratis genereren.</string>
+    <string name="rear_screen_list_title">Gegevens van het achterdisplay</string>
     <string name="rear_screen_more_suggestion">Meer</string>
     <string name="rear_screen_notice">Meldingen op het achterdisplay</string>
     <string name="rear_screen_pocket_musician">Zakgitaar</string>
     <string name="rear_screen_screenshot">Screenshot van achterdisplay</string>
     <string name="rear_screen_service_assistant">Achterdisplay beheren</string>
-    <string name="rear_screen_settings_entry_widget">Lite-apps</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Gegenereerd met AI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Mijn Lite-apps</string>
-    <string name="rear_screen_settings_entry_widget_store">Lite app store</string>
+    <string name="rear_screen_settings_entry_widget">App-kaarten</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI-apps</string>
+    <string name="rear_screen_settings_entry_widget_mine">Mijn app-kaarten</string>
+    <string name="rear_screen_settings_entry_widget_store">Store voor app-kaart</string>
     <string name="rear_screen_smart_display_description">Wanneer het display aan de voorkant in gebruik is, wordt het achterdisplay na enige tijd automatisch uitgeschakeld om de batterij te sparen</string>
     <string name="rear_screen_smart_display_title">Slim display</string>
+    <string name="rear_screen_stop_generate_confirm_message">U hebt %d item gratis gegenereerd. Als u nu stopt, kan dit niet worden hersteld.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Stop met genereren?</string>
     <string name="rear_screen_sunlight_mode">Zonlichtmodus</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Pas de helderheid aan op sterk omgevingslicht om te voorkomen dat het scherm te donker wordt</string>
     <string name="rear_screen_template_upper_limit">U kunt er geen meer toevoegen. Verwijder er een in Instellingen > Achterdisplay en probeer het opnieuw.</string>
+    <string name="rear_screen_unsupported_tip">Kan deze functie niet gebruiken</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Galerij</string>
     <string name="rear_screen_wallpaper_empty">Geen</string>
@@ -1690,6 +1740,8 @@ Geschatte tijd: %1$d–%2$d min."</string>
     <string name="status_purchased">Gekocht</string>
     <string name="status_redeemed">Ingewisseld</string>
     <string name="still_apply">Toepassen</string>
+    <string name="stop">Stoppen</string>
+    <string name="stop_generation">Stoppen</string>
     <string name="storage_file">Voor het opslaan van gedownloade items</string>
     <string name="submission_successfully">Succesvol ingediend</string>
     <string name="subscription_service_shutdown_tip">Geabonneerde achtergronden worden niet meer weergegeven omdat u een andere service gebruikt. U kunt een geabonneerde achtergrond opnieuw toepassen.</string>
@@ -1725,6 +1777,7 @@ Geschatte tijd: %1$d–%2$d min."</string>
     <string name="tab">Tabblad</string>
     <string name="talkback_contact_preview_image">Voorbeeld van contacten</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Afbeelding</string>
     <string name="talkback_launcher_preview_image">Voorbeeld van startscherm</string>
     <string name="talkback_live_preview_image">Live voorbeeld</string>
     <string name="talkback_lockscreen_preview_image">Voorbeeld van vergrendelscherm</string>

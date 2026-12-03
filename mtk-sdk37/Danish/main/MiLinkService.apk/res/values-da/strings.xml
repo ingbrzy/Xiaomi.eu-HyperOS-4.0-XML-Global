@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Afbryd</string>
     <string name="appcirculate_alert_busy_text">Det ser ud til, at den anden enhed overfører filer nu. Afbryd overførslen for at fortsætte?</string>
     <string name="appcirculate_alert_busy_title">Afbryd overførsel</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Overfører elementer. Vent et minut eller to, og prøv så igen.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Forhåndsvisning: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Aktivér</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Se hjælp</string>
@@ -117,6 +117,7 @@ dine enheder?"</string>
     <string name="bottomsheet_action_expand_halfway">Udvid halvdelen</string>
     <string name="bottomsheet_drag_handle_clicked">Du har trykket to gange på håndtaget</string>
     <string name="bottomsheet_drag_handle_content_description">Håndtag</string>
+    <string name="btn_exit_send">Afslut</string>
     <string name="button_cancel">Annuller</string>
     <string name="button_confirm">Vælg</string>
     <string name="calendar_date_picker_a11y_next_month">Skift til næste måned</string>
@@ -191,7 +192,12 @@ dine enheder?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">AC</string>
     <string name="car_device_camera_name">%1$s-frontkamera</string>
+    <string name="car_seat_adjust_position">Flyt frem/tilbage</string>
+    <string name="car_seat_adjust_recline">Læn ryglæn tilbage</string>
     <string name="car_seat_can_not_use">Ikke tilgængelig</string>
+    <string name="car_seat_control_unavailable">Sædebetjening er ikke tilgængelig</string>
+    <string name="car_seat_tab_heating_vent">Klima</string>
+    <string name="car_seat_tab_massage">Massage</string>
     <string name="cast_ad_label">Annonce</string>
     <string name="cast_auth_count_down">Indtast kode fra \"%1$s\" for at begynde at caste (%2$ds)</string>
     <string name="cast_auth_title">Indtast kode</string>
@@ -266,6 +272,12 @@ dine enheder?"</string>
     <string name="circulate_card_audio_change_phone_title">Skift til telefons lyd</string>
     <string name="circulate_card_audio_playing_pad_title">Bruger tablets lyd</string>
     <string name="circulate_card_audio_playing_phone_title">Bruger telefons lyd</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Tryk på kontrolområdet for at bekræfte</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Stryg op, ned, til venstre eller højre for at styre</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Tryk for at bekræfte</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Stryg på kontrolområdet for at skifte</string>
     <string name="circulate_card_disconnect">Afbryd forbindelse</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereoanlæg</string>
     <string name="circulate_card_loading_title_band">Band</string>
@@ -303,6 +315,9 @@ for at spejle denne tablets skærm"</string>
     <string name="circulate_card_sticker_control_contentDescription">Kontrolpanel. Du kan afslutte herfra.</string>
     <string name="circulate_card_sticker_dressing_equipment">Tilpas enhed</string>
     <string name="circulate_card_sticker_expend_contentDescription">Vis tilpassede enheder</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Annuller</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Synkroniser input</string>
     <string name="circulate_card_sticker_no">Ingen stickere</string>
     <string name="circulate_card_sticker_remote_control">Fjernbetjening</string>
     <string name="circulate_card_sticker_remote_control_bottom">Ned</string>
@@ -330,6 +345,10 @@ for at spejle denne tablets skærm"</string>
     <string name="circulate_card_tv_gesture_return">Tilbage</string>
     <string name="circulate_card_tv_gesture_slide">Træk for at flytte markøren</string>
     <string name="circulate_card_tv_gesture_slide_title">Skub for at styre</string>
+    <string name="circulate_card_tv_keyboard_no_focus">"TV'et er ikke i søgetilstand"</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">"Åbn søgefeltet på TV'ets startside, og prøv derefter igen."</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Synkronisering af input er ikke tilgængelig lige nu</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Prøv igen senere.</string>
     <string name="circulate_card_tv_my_app">Flere apps</string>
     <string name="circulate_card_tv_notes_button_cancel">Annuller</string>
     <string name="circulate_card_tv_notes_button_confirm">Send</string>
@@ -375,7 +394,6 @@ for at spejle denne tablets skærm"</string>
     <string name="circulate_cta_premission_storage_title">Få adgang til og gem elementer i lager</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Til overførsel af data mellem tilsluttede enheder</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Til overførsel af elementer og tilslutning af enheder via WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Privatlivsmeddelelse</string>
     <string name="circulate_cta_user_agreement">Læs og acceptér vores &lt;txt href=\"%1$s\">brugeraftale&lt;/txt> og &lt;txt href=\"%2$s\">privatlivspolitik&lt;/txt> inden du fortsætter.</string>
     <string name="circulate_device_control_button_description">Skift fra Xiaomi Smart Hub til enhedskontrol</string>
@@ -542,8 +560,7 @@ dine enheder?"</string>
     <string name="circulate_ringfind_title">Afspil lyd</string>
     <string name="circulate_ringfind_title_stop">Stop afspilning af lyd</string>
     <string name="circulate_sound_group_title">Højttalergruppe</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Fra %1$s</string>
     <string name="circulate_sport_device_find_band">Find dette band</string>
     <string name="circulate_sport_device_find_start">Søger efter denne enhed…</string>
     <string name="circulate_sport_device_find_start_failed">Kunne ikke finde denne fil. Prøv igen.</string>
@@ -1374,6 +1391,9 @@ Bemærk: Du modtager en rutinemæssig systemadvarsel, når du slår tilgængelig
     <string name="mtrl_picker_toggle_to_year_selection">Tryk for at skifte til årsvisning</string>
     <string name="mtrl_timepicker_cancel">Annuller</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">Slå Berør for at dele til under Indstillinger > Interkonnektivitet > Xiaomi Share, og prøv igen.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Forstået</string>
+    <string name="near_share_cta_dialog_title">Kunne ikke forbinde</string>
     <string name="nearby_device">Tilgængelige enheder</string>
     <string name="nfc_connect_failed_toast">Kunne ikke caste. Prøv igen.</string>
     <string name="night">Aften</string>
@@ -1430,6 +1450,9 @@ Bemærk: Du modtager en rutinemæssig systemadvarsel, når du slår tilgængelig
     <string name="notify_wifiap_dialog_negative">Forstået</string>
     <string name="notify_wifiap_dialog_title">Konfigurer netværk</string>
     <string name="ok_button">Forstået</string>
+    <string name="onehop_car_reject_tips">Du har ikke accepteret servicevilkårene for køretøjets netværkssystem. Gennemfør godkendelsen på hovedskærmen, og prøv igen.</string>
+    <string name="onehop_connected_fail">Kunne ikke forbinde</string>
+    <string name="onehop_connecting_tips">Forbinder til køretøjets hotspot…</string>
     <string name="onehop_mirror_guide_message_button">OK</string>
     <string name="onehop_mirror_guide_message_text_1">Cast din telefonskærm til din computer med et enkelt tryk.</string>
     <string name="onehop_mirror_guide_message_text_2">Vælg fra Galleri eller Filhåndtering fotos, videoer og andre filer, der skal overføres til din computer.</string>
@@ -1625,6 +1648,8 @@ Bemærk: Du modtager en rutinemæssig systemadvarsel, når du slår tilgængelig
     <string name="permission_allowed">Givet</string>
     <string name="permission_label_access_app_meta">Få adgang til appoplysninger ved brug af apps på tværs af enheder</string>
     <string name="permission_uballowed">Ikke givet</string>
+    <string name="phone_car_upgrade_notification_content_system">Version %1$s er nu tilgængelig</string>
+    <string name="phone_car_upgrade_notification_title">Opdateringer er tilgængelige til Xiaomi EV Interconnectivity-apps</string>
     <string name="picker_view_description">Kamera på tværs af enheder. Du kan trykke inde i kortet for at vælge kameraer på nærliggende enheder.</string>
     <string name="picker_view_outside_description">Tryk for at lukke dette kort.</string>
     <string name="pin_device_header">Fastgjorte enheder</string>
@@ -1864,6 +1889,8 @@ Sørg for, at du har aktiveret Game Turbo, før du caster spil."</string>
     <string name="talkback_stream_resume">Genoptag-knap</string>
     <string name="talkback_stream_stop">Stopknap. Tryk for at stoppe optagelse.</string>
     <string name="talkback_stream_switch">Skift mellem for- og bagkamera</string>
+    <string name="taptop_toast_not_support">Afbryd forbindelsen til køretøjet, og prøv igen</string>
+    <string name="taptop_toast_relayed">Lyden er overført til køretøjet</string>
     <string name="temperature_warning_dialog_message">Enheden er overophedet. Vent, til den er kølet ned, før du deler kamerafeed.</string>
     <string name="temperature_warning_dialog_positive_button">Forstået</string>
     <string name="temperature_warning_dialog_title">Kan ikke bruge kamera på tværs af enheder</string>
@@ -1975,7 +2002,7 @@ Sørg for, at du har aktiveret Game Turbo, før du caster spil."</string>
     <string name="upgrade_error_no_enough_space_before_download">Utilstrækkelig lagerplads. Frigør plads, og prøv igen.</string>
     <string name="upgrade_help_menu">Hjælp</string>
     <string name="upgrade_help_title">Hjælp til opdateringen</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Nyheder</string>
     <string name="upgrade_login_dialog_message">Log ind på din Xiaomi-konto for at kunne se dine tilsluttede enheder.</string>
     <string name="upgrade_login_dialog_sure">Log ind</string>
     <string name="upgrade_login_dialog_title">Log ind på Xiaomi-konto</string>
@@ -1989,7 +2016,7 @@ Sørg for, at du har aktiveret Game Turbo, før du caster spil."</string>
     <string name="upgrade_start">Opdatér</string>
     <string name="upgrade_start_all">Opdatér</string>
     <string name="upgrade_title">Opdatér tilsluttede enheder</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Kan ikke afbryde installation</string>
     <string name="upgrade_toast_login_error">Slå \"Indstil tidszone automatisk\" til i Indstillinger og prøv igen</string>
     <string name="upgrade_toast_no_wifi">Kunne ikke tilslutte</string>
     <string name="upgrade_tv_device_tip">*Opdateringer leveres af Xiaomi TV</string>

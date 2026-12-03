@@ -63,15 +63,15 @@
     <string name="appcirculate_alert_busy_positive">Interromper</string>
     <string name="appcirculate_alert_busy_text">Parece que o outro dispositivo está transferindo arquivos agora. Interromper a transferência para continuar?</string>
     <string name="appcirculate_alert_busy_title">Interromper transferência</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Transferindo itens. Aguarde alguns minutos e tente novamente.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Pré-visualização: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Ativar</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Veja a ajuda</string>
     <string name="appcirculate_fragment_circulate_device_card_switch_subtitle">Permite que o app procure por dispositivos próximos para utilizar recursos de controle e interconectividade</string>
-    <string name="appcirculate_fragment_circulate_device_card_switch_title_1">Ative o WLAN e o Bluetooth</string>
+    <string name="appcirculate_fragment_circulate_device_card_switch_title_1">Ative a WLAN e o Bluetooth</string>
     <string name="appcirculate_fragment_circulate_device_card_switch_title_1_global">Ative o Wi-Fi e o Bluetooth</string>
     <string name="appcirculate_fragment_circulate_device_card_switch_title_2">Ativar Bluetooth</string>
-    <string name="appcirculate_fragment_circulate_device_card_switch_title_3">Ativar o WLAN</string>
+    <string name="appcirculate_fragment_circulate_device_card_switch_title_3">Ativar a WLAN</string>
     <string name="appcirculate_fragment_circulate_device_card_switch_title_3_global">Ativar Wi-Fi</string>
     <string name="appcirculate_fragment_circulate_device_card_title">"Não encontrou
 seus dispositivos?"</string>
@@ -117,6 +117,7 @@ seus dispositivos?"</string>
     <string name="bottomsheet_action_expand_halfway">Expandir até a metade</string>
     <string name="bottomsheet_drag_handle_clicked">Alça de arrastar tocada duas vezes</string>
     <string name="bottomsheet_drag_handle_content_description">Alça de arrastar</string>
+    <string name="btn_exit_send">Sair</string>
     <string name="button_cancel">Cancelar</string>
     <string name="button_confirm">Selecionar</string>
     <string name="calendar_date_picker_a11y_next_month">Alterar para o próximo mês</string>
@@ -197,7 +198,12 @@ seus dispositivos?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">AC</string>
     <string name="car_device_camera_name">Câmera frontal do %1$s</string>
+    <string name="car_seat_adjust_position">Mover para frente/para trás</string>
+    <string name="car_seat_adjust_recline">Reclinar</string>
     <string name="car_seat_can_not_use">Não disponível</string>
+    <string name="car_seat_control_unavailable">Os controles de assento não estão disponíveis</string>
+    <string name="car_seat_tab_heating_vent">Clima</string>
+    <string name="car_seat_tab_massage">Massagem</string>
     <string name="cast_ad_label">Anúncio</string>
     <string name="cast_auth_count_down">Insira o código da \"%1$s\" para começar a transmitir (%2$ds)</string>
     <string name="cast_auth_title">Inserir código</string>
@@ -272,6 +278,12 @@ seus dispositivos?"</string>
     <string name="circulate_card_audio_change_phone_title">Alternar para o áudio do telefone</string>
     <string name="circulate_card_audio_playing_pad_title">Usando o áudio do tablet</string>
     <string name="circulate_card_audio_playing_phone_title">Usando o áudio do telefone</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Toque na área de controle para confirmar</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Deslize para controlar para cima, baixo, esquerda ou direita</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Toque para confirmar</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Deslize na área de controle para alterar</string>
     <string name="circulate_card_disconnect">Desconectar</string>
     <string name="circulate_card_loading_title_audio_stereo">Sistema estéreo</string>
     <string name="circulate_card_loading_title_band">Pulseira</string>
@@ -309,6 +321,9 @@ para espelhar esta tela do tablet"</string>
     <string name="circulate_card_sticker_control_contentDescription">Painel de controle. Você pode sair a partir daqui.</string>
     <string name="circulate_card_sticker_dressing_equipment">Personalizar dispositivo</string>
     <string name="circulate_card_sticker_expend_contentDescription">Mostrar dispositivos personalizados</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Cancelar</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Sincronizar entrada</string>
     <string name="circulate_card_sticker_no">Não há adesivos</string>
     <string name="circulate_card_sticker_remote_control">Controle da TV</string>
     <string name="circulate_card_sticker_remote_control_bottom">Baixo</string>
@@ -336,6 +351,10 @@ para espelhar esta tela do tablet"</string>
     <string name="circulate_card_tv_gesture_return">Voltar</string>
     <string name="circulate_card_tv_gesture_slide">Deslize para mover o cursor</string>
     <string name="circulate_card_tv_gesture_slide_title">Deslize para controlar</string>
+    <string name="circulate_card_tv_keyboard_no_focus">A TV não entrou no estado de busca</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Abra a caixa de pesquisa na página inicial da TV e tente novamente.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">A sincronização de entrada não está disponível agora</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Tente novamente mais tarde.</string>
     <string name="circulate_card_tv_my_app">Mais apps</string>
     <string name="circulate_card_tv_notes_button_cancel">Cancelar</string>
     <string name="circulate_card_tv_notes_button_confirm">Enviar</string>
@@ -381,7 +400,6 @@ para espelhar esta tela do tablet"</string>
     <string name="circulate_cta_premission_storage_title">Acessar e salvar itens no armazenamento</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Para transferir dados entre dispositivos conectados</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Para transferir itens e conectar dispositivos por WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Declaração de privacidade</string>
     <string name="circulate_cta_user_agreement">Leia e aceite o nosso &lt;txt href=\"%1$s\">Contrato do Usuário&lt;/txt> e a &lt;txt href=\"%2$s\">Política de Privacidade&lt;/txt> antes de continuar.</string>
     <string name="circulate_device_control_button_description">Alterar do Xiaomi Smart Hub para Controle de dispositivos</string>
@@ -439,7 +457,7 @@ para espelhar esta tela do tablet"</string>
     <string name="circulate_headset_control_audio_find_earphone">Reproduzir som</string>
     <string name="circulate_headset_control_audio_find_earphone_wearing_info_cancel">Cancelar</string>
     <string name="circulate_headset_control_audio_find_earphone_wearing_info_confirm">Continuar</string>
-    <string name="circulate_headset_control_audio_find_earphone_wearing_info_content">O som será reproduzido em volume alto. Se estiver usando fones de ouvido, continuar a tocar pode prejudicar sua audição. Retire-os antes de continuar.</string>
+    <string name="circulate_headset_control_audio_find_earphone_wearing_info_content">O som será reproduzido em volume alto. Se estiver usando fones de ouvido, continuar usando-os pode prejudicar sua audição. Retire-os antes de continuar.</string>
     <string name="circulate_headset_control_audio_find_earphone_wearing_info_title">Alerta de volume alto</string>
     <string name="circulate_headset_control_audio_stop_find_earphone">Parar de reproduzir som</string>
     <string name="circulate_headset_control_battery_case">Caixa</string>
@@ -548,8 +566,7 @@ seus dispositivos?"</string>
     <string name="circulate_ringfind_title">Tocar som</string>
     <string name="circulate_ringfind_title_stop">Parar de reproduzir som</string>
     <string name="circulate_sound_group_title">Grupo de alto-falantes</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">De %1$s</string>
     <string name="circulate_sport_device_find_band">Encontrar esta pulseira</string>
     <string name="circulate_sport_device_find_start">Procurando por este dispositivo…</string>
     <string name="circulate_sport_device_find_start_failed">Não foi possível encontrar este dispositivo. Tente novamente.</string>
@@ -769,7 +786,7 @@ Ative o Wi-Fi e o Bluetooth antes de usar."</string>
     <string name="connect_settings_summary_share_notification_pad_v2">Mostrar notificações de telefones próximos conectados à sua Conta Xiaomi neste dispositivo</string>
     <string name="connect_settings_summary_share_notification_phone">Mostrar notificações em tablets ou computadores por perto em uso quando este dispositivo estiver bloqueado</string>
     <string name="connect_settings_summary_share_notification_phone_v2">Mostre notificações importantes do seu telefone na TV, no tablet e no computador</string>
-    <string name="connect_settings_summary_v2_china"><Data>Descubra automaticamente dispositivos próximos conectados à sua Conta Xiaomi e conecte-os uns aos outros para executar uma variedade de tarefas em vários dispositivos. &lt;br>Ative o WLAN e o Bluetooth antes de usar. &lt;a href=%1$s>Saiba mais&lt;/a></Data></string>
+    <string name="connect_settings_summary_v2_china"><Data>Descubra automaticamente dispositivos próximos conectados à sua Conta Xiaomi e conecte-os uns aos outros para executar uma variedade de tarefas em vários dispositivos. &lt;br>Ative a WLAN e o Bluetooth antes de usar. &lt;a href=%1$s>Saiba mais&lt;/a></Data></string>
     <string name="connect_settings_user_agreement">Contrato do Usuário</string>
     <string name="connect_settings_withdraw_consent">Retirada de consentimento</string>
     <string name="connection_failed">Não foi possível conectar-se à câmera</string>
@@ -833,7 +850,7 @@ Ative o Wi-Fi e o Bluetooth antes de usar."</string>
     <string name="dialog_nearbydevice_permission_message_connectivity">O recurso da Interconectividade que você está usando precisa de permissão para se conectar a dispositivos próximos. Sem ela, esse recurso não pode funcionar normalmente. Você pode conceder essa permissão nas Configurações.</string>
     <string name="dialog_nearbydevice_permission_title">Permissões requeridas</string>
     <string name="dialog_nearbydevice_permission_title_connectivity">Permissões requeridas</string>
-    <string name="dialog_nfc_cast_wifi_off">Ative o WLAN para poder transmitir usando NFC. Ativar agora?</string>
+    <string name="dialog_nfc_cast_wifi_off">Ative a WLAN para poder transmitir usando NFC. Ativar agora?</string>
     <string name="dialog_no_device_message"><Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Conecte tanto o seu dispositivo móvel quanto a TV à mesma rede Wi-Fi.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Em alguns modelos de TV, este recurso só está disponível quando o screen mirroring está ativado. Veja a &lt;a href=milink://com.milink.service/specification>\"Ajuda\"&lt;/a> para saber mais.</Data></string>
     <string name="dialog_no_device_message_china"><Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Conecte seu dispositivo móvel e a TV à mesma rede WLAN.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Em alguns modelos de TV, esse recurso só está disponível quando o espelhamento de tela está ativado. Veja &lt;a href=milink://com.milink.service/specification>\"Ajuda\"&lt;/a> para saber mais.</Data></string>
     <string name="dialog_no_device_message_new"><Data>&lt;xliff:g id=count refersto=1>%1$d&lt;/xliff:g>. Conecte sua TV e seu celular à mesma rede Wi-Fi.&lt;br>&lt;br>&lt;xliff:g id=count refersto=2>%2$d&lt;/xliff:g>. Em algumas TVs, é necessário ativar o espelhamento de tela para que elas sejam detectadas. &lt;a href=milink://com.milink.service/specification>Consulte a ajuda&lt;/a> para obter mais detalhes.</Data></string>
@@ -868,7 +885,7 @@ Consulte a ajuda caso tenha problemas com a conexão."</string>
     <string name="dialog_scanning_precondition">Ative o Wi-Fi e o Bluetooth no seu telefone para usar o Display sem fios.</string>
     <string name="dialog_scanning_precondition_new_1">A transmissão de tela requer Wi-Fi, Bluetooth e serviços de localização. Deseja ativá-los?</string>
     <string name="dialog_scanning_precondition_new_1_china">A transmissão de tela requer WLAN, Bluetooth e serviços de localização. Deseja ativá-los?</string>
-    <string name="dialog_scanning_precondition_new_china">Ative o WLAN, Bluetooth, e serviços de localização para poder usar a transmissão. Ativar agora?</string>
+    <string name="dialog_scanning_precondition_new_china">Ative a WLAN, Bluetooth, e serviços de localização para poder usar a transmissão. Ativar agora?</string>
     <string name="dialog_scanning_precondition_new_global">Ative o Wi-Fi e os serviços de localização para poder utilizar a transmissão. Ativar agora?</string>
     <string name="dialog_select_tv">Selecionar dispositivo (%1$d)</string>
     <string name="dialog_show_help">Ajuda</string>
@@ -1037,7 +1054,7 @@ Consulte a ajuda caso tenha problemas com a conexão."</string>
     <string name="help_page_text_06">"%1$d. TVs Xiaomi, set-top boxes, projetores:
 Conecte o seu dispositivo móvel e o monitor externo à mesma rede WLAN para melhor efeito. Se estiverem conectados a redes diferentes, pode levar mais tempo para encontrar o monitor externo e conectar.
 Observação: Modelos de TV antigos podem não suportar transmissão entre redes diferentes.
-%2$d. Se está usando TVs, set-top boxes, ou projetores de outras marcas, conecte tanto o seu dispositivo móvel quanto o monitor externo na mesma rede Wi-Fi.
+%2$d. Se está usando TVs, set-top boxes, ou projetores de outras marcas, conecte tanto o seu dispositivo móvel quanto o monitor externo na mesma rede WLAN.
 Se os dois dispositivos não puderem ser conectados à mesma rede, ative o Miracast no seu monitor externo. A nomenclatura para a funcionalidade Miracast pode variar entre marcas."</string>
     <string name="help_page_text_06_global">"%1$d. TVs Xiaomi, set-top boxes, projetores:
 Conecte o seu dispositivo móvel e o monitor externo à mesma rede Wi-Fi para melhor efeito. Se estiverem conectados a redes diferentes, pode levar mais tempo para encontrar o monitor externo e conectar.
@@ -1058,7 +1075,7 @@ Se os dois dispositivos não puderem ser conectados à mesma rede, ative o Mirac
     <string name="help_page_text_06_new_6">Saiba mais</string>
     <string name="help_page_text_08">Passo %1$d: Ativar a transmissão</string>
     <string name="help_page_text_08_new">Passo %1$d: Ativar a transmissão</string>
-    <string name="help_page_text_09">Toque no item \"Transmitir\" na Área de notificações do seu dispositivo. Ative o WLAN e o Bluetooth para uma conexão estável.</string>
+    <string name="help_page_text_09">Toque no item \"Transmitir\" na Área de notificações do seu dispositivo. Ative a WLAN e o Bluetooth para uma conexão estável.</string>
     <string name="help_page_text_09_global">Toque no seletor \"Transmitir\" na Área de notificações do seu dispositivo. Ative o Wi-Fi e o Bluetooth para uma conexão mais estável.</string>
     <string name="help_page_text_09_new_1">Ative a transmissão no Centro de controle do seu dispositivo, e então procure por um monitor externo.</string>
     <string name="help_page_text_10">Caso deseje transmitir fotos, vídeos, jogos, ou apresentações, você pode usar os recursos integrados de transmissão nos apps correspondentes.</string>
@@ -1180,7 +1197,7 @@ Observação: Você receberá um alerta de rotina do sistema quando ligar os rec
     <string name="material_timepicker_select_time">Selecionar horário</string>
     <string name="material_timepicker_text_input_mode_description">Alterne para o modo de entrada de texto para informar o horário.</string>
     <string name="media_notification_channel_name">Transmissão</string>
-    <string name="message_connection_interrupted">Verifique se o computador e o tablet estão dentro do alcance da conexão e se o Bluetooth e o WLAN estão ativados. Para continuar, inicie a tarefa em seu computador novamente.</string>
+    <string name="message_connection_interrupted">Verifique se o computador e o tablet estão dentro do alcance da conexão e se o Bluetooth e a WLAN estão ativados. Para continuar, inicie a tarefa em seu computador novamente.</string>
     <string name="message_install">Instale o Mi Canvas para poder fazer esboços em todos os dispositivos.</string>
     <string name="message_update">Atualize o Mi Canvas para poder fazer esboços em todos os dispositivos.</string>
     <string name="midnight">Noite</string>
@@ -1394,6 +1411,9 @@ Observação: Você receberá um alerta de rotina do sistema quando ligar os rec
     <string name="mtrl_picker_toggle_to_year_selection">Toque para mudar para a visualização \"Ano\"</string>
     <string name="mtrl_timepicker_cancel">Cancelar</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">Ative a opção Toque para compartilhar em Configurações > Interconectividade > Xiaomi Share e tente novamente.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Entendido</string>
+    <string name="near_share_cta_dialog_title">Não foi possível conectar</string>
     <string name="nearby_device">Dispositivos disponíveis</string>
     <string name="nfc_connect_failed_toast">Não foi possível transmitir. Tente novamente.</string>
     <string name="night">Anoitecer</string>
@@ -1452,22 +1472,25 @@ Observação: Você receberá um alerta de rotina do sistema quando ligar os rec
     <string name="notify_wifiap_dialog_negative">Entendido</string>
     <string name="notify_wifiap_dialog_title">Configurar rede</string>
     <string name="ok_button">Entendido</string>
+    <string name="onehop_car_reject_tips">Você não aceitou os Termos de Serviço do Sistema de Rede do Veículo. Conclua a autorização na tela principal e tente novamente.</string>
+    <string name="onehop_connected_fail">Não foi possível conectar-se</string>
+    <string name="onehop_connecting_tips">Conectando-se ao hotspot do veículo…</string>
     <string name="onehop_mirror_guide_message_button">Entendido</string>
     <string name="onehop_mirror_guide_message_text_1">Transmita a tela do seu telefone para o computador com um toque.</string>
     <string name="onehop_mirror_guide_message_text_2">Selecione fotos, vídeos e outros arquivos da Galeria ou do Gerenciador de arquivos para transferir para o seu computador.</string>
     <string name="onehop_mirror_guide_message_title">Interconectividade</string>
     <string name="open_game_accelerate">Ativar o Game Turbo</string>
     <string name="open_wlan">Ativar Wi-Fi</string>
-    <string name="open_wlan_china">Ligar Wi-Fi</string>
+    <string name="open_wlan_china">Ligar WLAN</string>
     <string name="open_wlan_known">Entendido</string>
     <string name="open_wlan_other">Ative o Wi-Fi no %1$s para utilizar os recursos de interconectividade.</string>
-    <string name="open_wlan_other_china">Ative o WLAN no %1$s para utilizar os recursos de interconectividade.</string>
+    <string name="open_wlan_other_china">Ative a WLAN no %1$s para utilizar os recursos de interconectividade.</string>
     <string name="open_wlan_other_toast">Ative o Wi-Fi no outro dispositivo e tente novametne</string>
-    <string name="open_wlan_other_toast_china">Ative o WLAN no outro dispositivo e tente novametne</string>
+    <string name="open_wlan_other_toast_china">Ative a WLAN no outro dispositivo e tente novametne</string>
     <string name="open_wlan_self">Ative o Wi-Fi para utilizar os recursos de interconectividade. Ativar agora?</string>
-    <string name="open_wlan_self_china">Ative o WLAN para utilizar os recursos de interconectividade. Ativar agora?</string>
+    <string name="open_wlan_self_china">Ative a WLAN para utilizar os recursos de interconectividade. Ativar agora?</string>
     <string name="open_wlan_self_toast">Ative o Wi-Fi e tente novamente</string>
-    <string name="open_wlan_self_toast_china">Ative o WLAN e tente novamente</string>
+    <string name="open_wlan_self_toast_china">Ative a WLAN e tente novamente</string>
     <string name="operation_open_close">Ligar/Desligar</string>
     <string name="paipai_connect_btn_text">Concluído</string>
     <string name="paipai_connect_tv1_text">Conectado ao dispositivo</string>
@@ -1648,6 +1671,8 @@ Observação: Você receberá um alerta de rotina do sistema quando ligar os rec
     <string name="permission_allowed">Concedida</string>
     <string name="permission_label_access_app_meta">Acessar informações do app ao usar apps entre dispositivos</string>
     <string name="permission_uballowed">Não concedida</string>
+    <string name="phone_car_upgrade_notification_content_system">A versão %1$s está disponível agora</string>
+    <string name="phone_car_upgrade_notification_title">Atualizações disponíveis para apps de Interconectividade do Xiaomi EV</string>
     <string name="picker_view_description">Câmera entre dispositivos. Você pode tocar dentro do cartão para selecionar câmeras em dispositivos próximos.</string>
     <string name="picker_view_outside_description">Toque para fechar esse cartão.</string>
     <string name="pin_device_header">Dispositivos fixados</string>
@@ -1681,7 +1706,7 @@ Observação: Você receberá um alerta de rotina do sistema quando ligar os rec
     <string name="privacy_permission_sound_recording">Gravar áudio</string>
     <string name="privacy_permission_sound_recording_desc">Para fazer chamadas de voz ou gravar áudio</string>
     <string name="privacy_permission_wlan">Ativar e desativar o Wi-Fi</string>
-    <string name="privacy_permission_wlan_china">Ativar e desativar o WLAN</string>
+    <string name="privacy_permission_wlan_china">Ativar e desativar a WLAN</string>
     <string name="privacy_permission_wlan_desc">Para encontrar dispositivos disponíveis por perto</string>
     <string name="privacy_permission_wlan_desc_china">Para encontrar dispositivos disponíveis por perto</string>
     <string name="privacy_phone_read_theme_privacy_policy"><Data>Eu li e aceito a \"&lt;font color=\"#8C93B0\">&lt;/color>&lt;a href=\"%1$s\">Declaração sobre a Retirada de Consentimento da Política de Privacidade da Interconectividade&lt;/a>&lt;/font>\".</Data></string>
@@ -1754,7 +1779,7 @@ Leia e aceite o nosso &lt;a href=%1$s>Contrato do Usuário&lt;/a> e a &lt;a href
     <string name="saturday">Sábado</string>
     <string name="saturday_short">Sáb</string>
     <string name="saturday_shortest">Sáb</string>
-    <string name="scan_wifi_label_china">Conecte-se ao WLAN</string>
+    <string name="scan_wifi_label_china">Conecte-se à WLAN</string>
     <string name="scan_wifi_label_global">Conectar-se ao Wi-Fi</string>
     <string name="screen_arrangement">Organização da tela</string>
     <string name="screen_arrangement_content">Ordene a posição do seu tablet e do monitor externo</string>
@@ -1887,6 +1912,8 @@ Certifique-se de que você ativou o Game Turbo antes de transmitir os jogos."</s
     <string name="talkback_stream_resume">Botão de retomar</string>
     <string name="talkback_stream_stop">Botão parar. Toque para parar a filmagem.</string>
     <string name="talkback_stream_switch">Alternar entre câmera frontal e traseira</string>
+    <string name="taptop_toast_not_support">Desconecte do veículo e tente novamente</string>
+    <string name="taptop_toast_relayed">O áudio foi transferido para o veículo</string>
     <string name="temperature_warning_dialog_message">Este dispositivo está superaquecido. Espere até que ele esfrie antes de compartilhar o feed da câmera.</string>
     <string name="temperature_warning_dialog_positive_button">Entendido</string>
     <string name="temperature_warning_dialog_title">Não é possível utilizar a Câmera entre dispositivos</string>
@@ -1998,7 +2025,7 @@ Certifique-se de que você ativou o Game Turbo antes de transmitir os jogos."</s
     <string name="upgrade_error_no_enough_space_before_download">Armazenamento insuficiente. Libere espaço no armazenamento e tente novamente.</string>
     <string name="upgrade_help_menu">Ajuda</string>
     <string name="upgrade_help_title">Ajuda com a atualização</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">O que há de novo</string>
     <string name="upgrade_login_dialog_message">Faça o login na sua Conta Xiaomi para poder visualizar seus dispositivos conectados.</string>
     <string name="upgrade_login_dialog_sure">Fazer login</string>
     <string name="upgrade_login_dialog_title">Fazer login na Conta Xiaomi</string>
@@ -2012,7 +2039,7 @@ Certifique-se de que você ativou o Game Turbo antes de transmitir os jogos."</s
     <string name="upgrade_start">Atualizar</string>
     <string name="upgrade_start_all">Atualizar</string>
     <string name="upgrade_title">Atualizar dispositivos conectados</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Não é possível interromper a instalação</string>
     <string name="upgrade_toast_login_error">Ative o \"Definir fuso horário automaticamente\" nas Configurações e tente novamente</string>
     <string name="upgrade_toast_no_wifi">Não foi possível conectar-se</string>
     <string name="upgrade_tv_device_tip">*As atualizações são fornecidas pela Xiaomi TV</string>

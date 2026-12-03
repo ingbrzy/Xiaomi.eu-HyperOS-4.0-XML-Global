@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Fraco</string>
+    <string name="UVI_level_0">Baixo</string>
     <string name="UVI_level_1">Moderado</string>
-    <string name="UVI_level_2">Forte</string>
-    <string name="UVI_level_3">Muito forte</string>
-    <string name="UVI_level_4">Severa</string>
+    <string name="UVI_level_2">Alto</string>
+    <string name="UVI_level_3">Muito alto</string>
+    <string name="UVI_level_4">Extremo</string>
     <string name="abandon">Rejeitar</string>
     <string name="abc_action_bar_home_description">Navegar para casa</string>
     <string name="abc_action_bar_up_description">Navegar para cima</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Não é possível gerar esta aplicação</string>
     <string name="ai_apply_wallpaper">Aplicar</string>
     <string name="ai_cannot_scrolling_with_the_screen">Não é possível ligar a rolagem para este papel de parede</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Todos os álbuns</string>
     <string name="ai_creativity_local_album_pictures">Imagem da Galeria</string>
     <string name="ai_creativity_my_doppelganger">Os meus avatares</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Não foi possível gerar</string>
     <string name="ai_generate_forbid">Estamos a atualizar esta funcionalidade. Fique ligado(a)!</string>
     <string name="ai_generate_latter">Espere um minuto ou dois e tente novamente.</string>
-    <string name="ai_generate_loading">A gerar papel de parede dinâmico…</string>
+    <string name="ai_generate_loading">A gerar papel de parede com IA…</string>
     <string name="ai_generate_message">Se gerar um papel de parede dinâmico, as suas alterações no papel de parede estático não serão guardadas. Gerar agora?</string>
     <string name="ai_generate_text">Gerar papel de parede dinâmico</string>
     <string name="ai_generate_title">Gerar papel de parede dinâmico?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Aplicar papel de parede?</string>
     <string name="ai_is_calculating_segment">A gerar o efeito de profundidade dom IA…</string>
     <string name="ai_moving_your_wallpaper">Veja como a IA pode dar vida aos seus papéis de parede</string>
+    <string name="ai_phone_case_aspect_ratio_message">Selecione uma imagem com proporção entre 1:2.5 e 2.5:1</string>
+    <string name="ai_phone_case_generate_error">Não foi possível gerar</string>
+    <string name="ai_phone_case_notify_complete">Gerado com sucesso</string>
+    <string name="ai_phone_case_notify_title">Capa de Telemóvel com IA</string>
     <string name="ai_select_again">Selecionar</string>
     <string name="ai_select_images_in_the_following_formats">Selecione um dos seguintes formatos de ficheiro compatíveis: JPG, JPEG, PNG, BMP, WEBP, HEIC ou HEIF.</string>
     <string name="ai_select_message">Não foi possível gerar papel de parede dinâmico para as fotografias selecionadas. Para obter melhores resultados, selecione fotografias nítidas de paisagens, cidades, plantas ou automóveis.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Serviço indisponível</string>
     <string name="ai_service_unavailable_content">Violou as nossas diretrizes e a sua conta foi suspensa. Tente novamente mais tarde.</string>
     <string name="ai_waiting_in_line_please_wait">O servidor está ocupado. Isso pode levar um minuto.</string>
-    <string name="ai_wallpaper">Papéis de Parede Dinâmicos por IA</string>
+    <string name="ai_wallpaper">Gerar papéis de parede dinâmicos com IA</string>
     <string name="ai_wallpaper_account_exception">Parece que há um problema com a sua conta. Tente novamente mais tarde ou troque de conta.</string>
     <string name="ai_wallpaper_cancel">Cancelar</string>
     <string name="ai_wallpaper_click_to">Toque para visualizar</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Não é possível gerar um papel de parede para esta imagem</string>
     <string name="ai_wallpaper_notification_title">Temas</string>
     <string name="ai_wallpaper_retry">Tentar novamente</string>
+    <string name="ai_wallpaper_select_generation_type">Tipo de imagem</string>
     <string name="ai_wallpaper_select_picture">Selecionar fotos</string>
     <string name="ai_wallpaper_selection_prompt">Selecionar foto</string>
     <string name="ai_wallpaper_selection_prompt_message">Para melhores resultados, selecione fotos nítidas que se enquadrem nas categorias a seguir.</string>
@@ -609,10 +624,25 @@
     <string name="friday_shortest">Sex</string>
     <string name="function_introduction">Introdução</string>
     <string name="gallery">Galeria</string>
+    <string name="generation_time">Isto levará cerca de %d segundos</string>
     <string name="get_more_times">Obter mais</string>
     <string name="get_points">Obter %1$s pontos</string>
     <string name="go_login">Iniciar sessão</string>
     <string name="go_upgrade_push">Atualizar</string>
+    <string name="group_photo_all_images_invalid">A foto de perfil e a imagem de fundo selecionadas não cumprem os requisitos. Experimente usar outras fotos.</string>
+    <string name="group_photo_bg_image_invalid">Esta fotografia viola as nossas diretrizes. Tente com outra fotografia.</string>
+    <string name="group_photo_generation">Gerar com IA</string>
+    <string name="group_photo_history_entry">Histórico das fotos de grupo</string>
+    <string name="group_photo_image_invalid">Esta fotografia viola as nossas diretrizes. Tente com outra fotografia.</string>
+    <string name="group_photo_image_review_failed">A verificação da imagem não foi aprovada</string>
+    <string name="group_photo_image_verify_failed">A verificação da imagem não foi bem-sucedida</string>
+    <string name="group_photo_network_error">Verifique as suas definições de rede</string>
+    <string name="group_photo_optional">(Opcional)</string>
+    <string name="group_photo_required">(Requerido)</string>
+    <string name="group_photo_result_description">Envie fotografias para gerar uma foto de grupo personalizada com IA</string>
+    <string name="group_photo_sensitive_content_detected">Foi detetado conteúdo sensível na imagem. Experimente usar outra fotografia.</string>
+    <string name="group_photo_template_section">Modelos de fotos de grupo</string>
+    <string name="group_photo_title">Foto de grupo por IA</string>
     <string name="have_no_pay_method_toast">Não foi possível encontrar o método de pagamento</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Calorias</string>
@@ -783,7 +813,7 @@
     <string name="latest_wallpaper">Novo</string>
     <string name="limit_discount">Oferta limitada</string>
     <string name="linked_wallpaper">Conjuntos de papéis de parede</string>
-    <string name="live_wallpaper">Animado</string>
+    <string name="live_wallpaper">Papel de parede animado</string>
     <string name="live_wallpapers">Papéis de parede animados</string>
     <string name="loading">Aguarde…</string>
     <string name="loading_resource_detail_fail">Não é possível carregar o recurso</string>
@@ -1041,7 +1071,7 @@ mm"</string>
     <string name="multi_sim_ringtone_settings_dialog_remind_never">Não voltar a mostrar</string>
     <string name="multi_sim_ringtone_settings_dialog_title">Problemas de compatibilidade</string>
     <string name="multiple_generation_unsupported">Não é possível criar vários animais de estimação</string>
-    <string name="multiwindow_no_support">Ests funcionalidade não é suportada com o Ecrã dividido</string>
+    <string name="multiwindow_no_support">Esta funcionalidade não é suportada com o Ecrã dividido</string>
     <string name="my_attention">Designers que segue</string>
     <string name="my_attention_head">Designers que segue</string>
     <string name="my_fonts">Os meus tipos de letra</string>
@@ -1118,7 +1148,7 @@ mm"</string>
     <string name="payment_coins">Moedas</string>
     <string name="payment_coins_balance">(Saldo: %1s)</string>
     <string name="payment_coins_insufficient_balance">(Saldo insuficiente)</string>
-    <string name="payment_data_move_tips">Os dados da sua conta serão migrados em servidores na sua região para acatar regulamentos de privacidade. Existe um risco de perda de dados durante a migração.</string>
+    <string name="payment_data_move_tips">Os dados da sua conta serão migrados para servidores na sua região para acatar regulamentos de privacidade. Existe um risco de perda de dados durante a migração.</string>
     <string name="payment_instructions"><Data>Ao completar o pagamento, estará a concordar com o &lt;a href=\"%1$s\">Aviso sobre Compras na Aplicação&lt;/a>.</Data></string>
     <string name="payment_method">Forma de pagamento</string>
     <string name="permission_desc">Para armazenar temas guardados e outros itens</string>
@@ -1242,6 +1272,10 @@ mm"</string>
     <string name="pet_waive_payment">Se sair agora, o seu pagamento não será concluído. Sair na mesma?</string>
     <string name="peyment_pay_now_btn">Pagar</string>
     <string name="peyment_theme_detail_buy_btn">Comprar %1s</string>
+    <string name="phone_case_ensure_clear_case">Certifique-se de que a imagem selecionada mostra claramente a capa do telemóvel.</string>
+    <string name="phone_case_select_from_album">Galeria</string>
+    <string name="phone_case_select_photo">Selecionar foto</string>
+    <string name="phone_case_take_photo">Câmara</string>
     <string name="phone_ringtone">Toque</string>
     <string name="picker_more_theme">Desbloqueie o Ecrã de bloqueio para abrir o Temas</string>
     <string name="please_input_signature">Introduzir assinatura</string>
@@ -1251,6 +1285,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Dúvidas sobre os seus pontos?</string>
     <string name="points_detail_reward_download_desc">Recompensa por transferir uma aplicação</string>
     <string name="points_detail_reward_video_desc">Recompensa por assistir a um vídeo</string>
+    <string name="points_exchange_current_points_label">Pontos atuais: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Todas as tarefas de hoje foram concluídas. Volte amanhã!</string>
+    <string name="points_exchange_permanent_desc">Permanente</string>
+    <string name="points_exchange_shortage_desc">Mais %1$s %2$d necessário(s)</string>
     <string name="points_insufficient">Sem pontos suficientes</string>
     <string name="points_mall_activity_rules">Detalhes</string>
     <string name="points_mall_my_points_label">Os meus pontos</string>
@@ -1316,9 +1354,9 @@ mm"</string>
     <string name="read_write_file">Aceder e guardar ficheiros neste dispositivo</string>
     <string name="read_write_file_a">Aceder e guardar ficheiros e fotos no seu dispositivo (para armazenar o seu conteúdo baixado)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Selecione até %d imagens</string>
-    <string name="rear_ai_app_upper_limit_toast">Não é possível adicionar mais aplicações. Elimine algumas e tente novamente.</string>
+    <string name="rear_ai_app_upper_limit_toast">Não é possível adicionar mais cartões de aplicações. Elimina alguns e tente novamente.</string>
     <string name="rear_edit_abandon">Rejeitar as alterações?</string>
-    <string name="rear_screen_ai_app">Gerar aplicações leves com IA</string>
+    <string name="rear_screen_ai_app">Aplicações GenAI</string>
     <string name="rear_screen_ai_app_add_image">Adicionar imagem</string>
     <string name="rear_screen_ai_app_added_list_title">Adicionado ao ecrã traseiro</string>
     <string name="rear_screen_ai_app_added_to_screen">Adicionado ao ecrã traseiro</string>
@@ -1327,25 +1365,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Eliminar as aplicações selecionadas?</string>
     <string name="rear_screen_ai_app_delete_failed">Não foi possível eliminar. Tente novamente.</string>
     <string name="rear_screen_ai_app_deleted">Eliminado com sucesso</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Introduza a sua ideia</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Introduza palavras-chave ou descreva a sua ideia com uma imagem para criar uma aplicação rapidamente</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Introduza a sua ideia e aperfeiçoe-a com IA para obter melhores resultados</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Descreva a sua ideia com palavras-chave para criar rapidamente uma aplicação</string>
     <string name="rear_screen_ai_app_featured_title">Em destaque</string>
     <string name="rear_screen_ai_app_generate">Gerar</string>
     <string name="rear_screen_ai_app_generate_failed">Não foi possível gerar</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Não foi possível gerar. Tente novamente.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Não foi possível gerar o cartão de aplicação. Espere um minuto ou dois e tente novamente.</string>
     <string name="rear_screen_ai_app_generating">"A gerar…
 Tempo estimado: %1$d-%2$d"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Não é possível eliminar tarefas em andamento</string>
     <string name="rear_screen_ai_app_my_gen_title">Criado por mim</string>
-    <string name="rear_screen_ai_app_notification_completed">A sua aplicação leve está pronta</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Aplicação leve para o ecrã traseiro</string>
-    <string name="rear_screen_ai_app_notification_generate_title">A gerar aplicação leve (%1$d-%2$d min)</string>
+    <string name="rear_screen_ai_app_notification_completed">O seu cartão de aplicação está pronto</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Cartão de aplicação para o ecrã traseiro</string>
+    <string name="rear_screen_ai_app_notification_generate_title">A gerar cartão de aplicação (%1$d-%2$d min)</string>
     <string name="rear_screen_ai_app_polish">Melhorar</string>
     <string name="rear_screen_ai_app_polishing">A melhorar…</string>
     <string name="rear_screen_ai_app_re_edit">Editar novamente</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Remover as aplicações selecionadas do ecrã traseiro?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Remover</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Não é possível remover todas as aplicações leves de uma vez</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Não é possível eliminar todos os cartões de aplicação de uma vez</string>
     <string name="rear_screen_ai_app_review_failed">Não passou na análise</string>
     <string name="rear_screen_ai_app_review_failed_alert">Edite e tente novamente</string>
     <string name="rear_screen_ai_app_review_pending">Sob análise</string>
@@ -1357,9 +1395,14 @@ Tempo estimado: %1$d-%2$d"</string>
     <string name="rear_screen_ai_app_usage_limit_message">Não é possível gerar mais itens hoje. Tente novamente amanhã.</string>
     <string name="rear_screen_ai_app_usage_limit_title">Não é possível gerar mais</string>
     <string name="rear_screen_aod_setting">Ecrã sempre ligado</string>
-    <string name="rear_screen_aod_setting_title">Ecrã sempre ligado no Ecrã traseiro</string>
+    <string name="rear_screen_aod_setting_title">ESL no Ecrã traseiro</string>
     <string name="rear_screen_apply_fail">Não foi possível aplicar</string>
     <string name="rear_screen_brightness_adjustment">Brilho do ecrã traseiro</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Já utilizou %d vez gratuitamente. Se eliminar este item, ele não será reposto.</string>
+    <string name="rear_screen_delete_confirm_message">Os itens eliminados vão ser removidos de todos os seus dispositivos e da nuvem.</string>
+    <string name="rear_screen_delete_confirm_title">Eliminar as aplicações selecionadas?</string>
+    <string name="rear_screen_demo_device_unsupported">Este recurso não é suportado em dispositivos de demonstração.</string>
+    <string name="rear_screen_device_untrusted">Verifique este dispositivo para utilizar esta funcionalidade</string>
     <string name="rear_screen_edit_color_hsl_title">Cor personalizada</string>
     <string name="rear_screen_edit_color_hue">Matiz</string>
     <string name="rear_screen_edit_color_lightness">Brilho</string>
@@ -1367,21 +1410,27 @@ Tempo estimado: %1$d-%2$d"</string>
     <string name="rear_screen_edit_title_color">Cor</string>
     <string name="rear_screen_edit_title_font_size">Tamanho do tipo de letra</string>
     <string name="rear_screen_edit_title_font_thickness">Peso do tipo de letra</string>
+    <string name="rear_screen_free_usage_limit_title">Não é possível gerar mais</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Pode gerar em %2$d/%1$d gratuitamente.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Pode gerar no dia %d do próximo mês gratuitamente.</string>
     <string name="rear_screen_list_title">Ecrã traseiro</string>
     <string name="rear_screen_more_suggestion">Mais</string>
     <string name="rear_screen_notice">Notificações do ecrã traseiro</string>
     <string name="rear_screen_pocket_musician">Guitarra de bolso</string>
     <string name="rear_screen_screenshot">Captura do ecrã traseiro</string>
     <string name="rear_screen_service_assistant">Gerir o ecrã traseiro</string>
-    <string name="rear_screen_settings_entry_widget">Aplicações leves</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Gerado com IA</string>
-    <string name="rear_screen_settings_entry_widget_mine">As minhas aplicações leves</string>
-    <string name="rear_screen_settings_entry_widget_store">Loja de aplicações leves</string>
+    <string name="rear_screen_settings_entry_widget">Cartões de aplicações</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Aplicações GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Os meus cartões de aplicações</string>
+    <string name="rear_screen_settings_entry_widget_store">Loja de cartões de aplicações</string>
     <string name="rear_screen_smart_display_description">Quando o ecrã frontal estiver em uso, o ecrã traseiro desligará automaticamente depois de um tempo para poupar bateria</string>
     <string name="rear_screen_smart_display_title">Ecrã inteligente</string>
+    <string name="rear_screen_stop_generate_confirm_message">Gerou %d item gratuitamente. Se parar agora, ele não será restaurado.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Parar de gerar?</string>
     <string name="rear_screen_sunlight_mode">Modo Luz do sol</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Ajustar o brilho para luz ambiente forte para impedir que o ecrã fique muito escuro</string>
     <string name="rear_screen_template_upper_limit">Não é possível adicionar mais. Elimine um em Definições > Ecrã traseiro e tente novamente.</string>
+    <string name="rear_screen_unsupported_tip">Não é possível utilizar esta funcionalidade</string>
     <string name="rear_screen_wallpaper_ai">IA</string>
     <string name="rear_screen_wallpaper_album">Galeria</string>
     <string name="rear_screen_wallpaper_empty">N/A</string>
@@ -1564,7 +1613,7 @@ Tempo estimado: %1$d-%2$d"</string>
     <string name="resource_title_select_ringtone">Selecionar toque</string>
     <string name="resource_title_subject">Destaques</string>
     <string name="resource_trial_15_days_end_title">Teste de %d dias expirado</string>
-    <string name="resource_trial_15_days_immediately">Experimente %d imediatamente</string>
+    <string name="resource_trial_15_days_immediately">Experimente %d dias imediatamente</string>
     <string name="resource_trial_days">(teste: %1$dd)</string>
     <string name="resource_trial_days_hours">(teste: %1$dd %2$dh)</string>
     <string name="resource_trial_end_change">Alterar</string>
@@ -1691,6 +1740,8 @@ Tempo estimado: %1$d-%2$d"</string>
     <string name="status_purchased">Comprado</string>
     <string name="status_redeemed">Resgatado</string>
     <string name="still_apply">Aplicar</string>
+    <string name="stop">Parar</string>
+    <string name="stop_generation">Parar</string>
     <string name="storage_file">Para guardar itens transferidos</string>
     <string name="submission_successfully">Submetido com sucesso</string>
     <string name="subscription_service_shutdown_tip">Os papéis de parede subscritos não são mais exibidos porque estás a utilizar outro serviço. Pode aplicar um papel de parede subscrito novamente.</string>
@@ -1726,6 +1777,7 @@ Tempo estimado: %1$d-%2$d"</string>
     <string name="tab">Separador</string>
     <string name="talkback_contact_preview_image">Prévia dos Contactos</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Imagem</string>
     <string name="talkback_launcher_preview_image">Prévia do Ecrã inicial</string>
     <string name="talkback_live_preview_image">Prévia em direto</string>
     <string name="talkback_lockscreen_preview_image">Prévia do Ecrã de bloqueio</string>
@@ -1975,7 +2027,7 @@ Pode retirar o seu consentimento à Política de Privacidade da aplicação Tema
     <string name="user_authorization_dialog_message_a"><Data>Aceite o nosso &lt;a href=\"%1$s\">Contrato do Utilizador&lt;/a> e a &lt;a href=\"%2$s\">Política de Privacidade&lt;/a> antes de continuar. Pode alterar as suas preferências a qualquer altura nas Definições.</Data></string>
     <string name="user_authorization_dialog_title">Termos e condições</string>
     <string name="user_know">Percebi</string>
-    <string name="using_theme_has_update_tips">Uma atualização para este tema está disponivel.</string>
+    <string name="using_theme_has_update_tips">Uma atualização para este tema está disponível.</string>
     <string name="using_theme_next_automatic_update">Atualizações automáticas</string>
     <string name="using_theme_next_automatic_update_summary">Atualizar temas transferidos por Wi-Fi automaticamente quando o ecrã está bloqueado</string>
     <string name="using_theme_show_ad">Recomendações</string>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Slabý</string>
+    <string name="UVI_level_0">Nízká</string>
     <string name="UVI_level_1">Mírný</string>
-    <string name="UVI_level_2">Silný</string>
-    <string name="UVI_level_3">Velmi silný</string>
-    <string name="UVI_level_4">Extrémně silný</string>
+    <string name="UVI_level_2">Vysoká</string>
+    <string name="UVI_level_3">Velmi vysoká</string>
+    <string name="UVI_level_4">Extrémní</string>
     <string name="abandon">Zahodit</string>
     <string name="abc_action_bar_home_description">Přejít na plochu</string>
     <string name="abc_action_bar_up_description">Přejít nahoru</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Tuto aplikaci nelze vygenerovat</string>
     <string name="ai_apply_wallpaper">Použít</string>
     <string name="ai_cannot_scrolling_with_the_screen">Pro tuto tapetu nelze zapnout posouvání</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Všechna alba</string>
     <string name="ai_creativity_local_album_pictures">Obrázek z Galerie</string>
     <string name="ai_creativity_my_doppelganger">Moji avataři</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Generování se nezdařilo</string>
     <string name="ai_generate_forbid">U této funkce provádíme upgrade. Zůstaňte na příjmu!</string>
     <string name="ai_generate_latter">Počkejte chvíli a zkuste to znovu.</string>
-    <string name="ai_generate_loading">Generování dynamické tapety…</string>
+    <string name="ai_generate_loading">Generování dynamické tapety pomocí AI…</string>
     <string name="ai_generate_message">Pokud vygenerujete dynamickou tapetu, změny statické tapety se neuloží. Generovat nyní?</string>
     <string name="ai_generate_text">Vygenerovat dynamickou tapetu</string>
     <string name="ai_generate_title">Vygenerovat dynamickou tapetu?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Použít tapetu?</string>
     <string name="ai_is_calculating_segment">Generování hloubkového efektu pomocí AI…</string>
     <string name="ai_moving_your_wallpaper">Podívejte, jak může AI oživit vaše tapety</string>
+    <string name="ai_phone_case_aspect_ratio_message">Vyberte obrázek s poměrem stran mezi 1 : 2,5 a 2,5 : 1.</string>
+    <string name="ai_phone_case_generate_error">Nelze vygenerovat</string>
+    <string name="ai_phone_case_notify_complete">Úspěšně vygenerováno</string>
+    <string name="ai_phone_case_notify_title">AI pouzdro na telefon</string>
     <string name="ai_select_again">Vybrat</string>
     <string name="ai_select_images_in_the_following_formats">Vyberte jeden z následujících podporovaných formátů souborů: JPG, JPEG, PNG, BMP, WEBP, HEIC nebo HEIF.</string>
     <string name="ai_select_message">Pro vybrané fotografie se nepodařilo vygenerovat dynamickou tapetu. Nejlepších výsledků dosáhnete výběrem zřetelných fotografií krajiny, měst, rostlin nebo automobilů.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Služba není dostupná</string>
     <string name="ai_service_unavailable_content">Porušili jste naše zásady a váš účet byl pozastaven. Zkuste to později.</string>
     <string name="ai_waiting_in_line_please_wait">Server je zaneprázdněn. Může to chvíli trvat.</string>
-    <string name="ai_wallpaper">AI dynamické tapety</string>
+    <string name="ai_wallpaper">Vygenerovat dynamickou tapetu pomocí AI</string>
     <string name="ai_wallpaper_account_exception">Zdá se, že u vašeho účtu došlo k problému. Zkuste to později nebo použijte jiný účet.</string>
     <string name="ai_wallpaper_cancel">Storno</string>
     <string name="ai_wallpaper_click_to">Klepněte a zobrazte</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Tapetu pro tento obrázek se nepovedlo vygenerovat</string>
     <string name="ai_wallpaper_notification_title">Témata</string>
     <string name="ai_wallpaper_retry">Zkuste to znovu</string>
+    <string name="ai_wallpaper_select_generation_type">Typ obrázku</string>
     <string name="ai_wallpaper_select_picture">Vyberte fotografie</string>
     <string name="ai_wallpaper_selection_prompt">Vyberte fotografii</string>
     <string name="ai_wallpaper_selection_prompt_message">Pro dosažení co nejlepších výsledků vyberte zřetelné fotografie spadající do následujících kategorií.</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Pát</string>
     <string name="function_introduction">Představení se</string>
     <string name="gallery">Galerie</string>
+    <string name="generation_time">Zabere to přibližně %d s</string>
     <string name="get_more_times">Získat více</string>
     <string name="get_points">Získejte %1$s bodů</string>
     <string name="go_login">Přihlásit se</string>
     <string name="go_upgrade_push">Aktualizovat</string>
+    <string name="group_photo_all_images_invalid">Vybrané obrázky typu portrét a pozadí nesplňují požadavky. Zkuste jiné fotografie.</string>
+    <string name="group_photo_bg_image_invalid">Tato fotografie porušuje naše pravidla. Zkuste použít jinou.</string>
+    <string name="group_photo_generation">Generovat pomocí AI</string>
+    <string name="group_photo_history_entry">Historie skupinových fotografií</string>
+    <string name="group_photo_image_invalid">Tato fotografie porušuje naše pravidla. Zkuste použít jinou.</string>
+    <string name="group_photo_image_review_failed">Kontrola obrázku byla neúspěšná</string>
+    <string name="group_photo_image_verify_failed">Ověření obrázku bylo neúspěšné</string>
+    <string name="group_photo_network_error">Zkontrolujte nastavení sítě</string>
+    <string name="group_photo_optional">(volitelné)</string>
+    <string name="group_photo_required">(povinné)</string>
+    <string name="group_photo_result_description">Nahrajte fotografie pro vygenerování vlastní skupinové fotografie pomocí AI</string>
+    <string name="group_photo_sensitive_content_detected">V obrázku byl zjištěn citlivý obsah. Zkuste jinou fotku.</string>
+    <string name="group_photo_template_section">Šablony skupinových fotografií</string>
+    <string name="group_photo_title">AI skupinová fotografie</string>
     <string name="have_no_pay_method_toast">Nelze najít platební metodu</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Kalorie</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Pokud nyní ze stránky odejdete, platba nebude dokončena. Přesto ukončit?</string>
     <string name="peyment_pay_now_btn">Zaplatit</string>
     <string name="peyment_theme_detail_buy_btn">Koupit %1s</string>
+    <string name="phone_case_ensure_clear_case">Ujistěte se, že vybraný obrázek jasně zobrazuje pouzdro telefonu.</string>
+    <string name="phone_case_select_from_album">Galerie</string>
+    <string name="phone_case_select_photo">Vyberte fotografii</string>
+    <string name="phone_case_take_photo">Fotoaparát</string>
     <string name="phone_ringtone">Vyzváněcí tón</string>
     <string name="picker_more_theme">Pro otevření Témat odemkněte zamykací obrazovku</string>
     <string name="please_input_signature">Vložte podpis</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Máte ohledně svých bodů dotazy?</string>
     <string name="points_detail_reward_download_desc">Odměna za stažení aplikace</string>
     <string name="points_detail_reward_video_desc">Odměna za sledování videa</string>
+    <string name="points_exchange_current_points_label">Aktuální body: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Všechny dnešní úkoly jsou splněny. Vraťte se zítra!</string>
+    <string name="points_exchange_permanent_desc">Trvalé</string>
+    <string name="points_exchange_shortage_desc">Potřebujete ještě %1$s %2$d</string>
     <string name="points_insufficient">Nedostatek bodů</string>
     <string name="points_mall_activity_rules">Podrobnosti</string>
     <string name="points_mall_my_points_label">Moje body</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Ukládání a přístup k souborům na zařízení</string>
     <string name="read_write_file_a">Přístup k souborům a fotografiím uloženým na vašem zařízení a oprávnění k ukládání souborů a fotografií (pro ukládání vašeho staženého obsahu)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Vyberte max. %d obrázků</string>
-    <string name="rear_ai_app_upper_limit_toast">Nelze přidat další aplikace. Nějakou odstraňte a zkuste to znovu.</string>
+    <string name="rear_ai_app_upper_limit_toast">Nelze přidat další karty aplikací. Některé odstraňte a zkuste to znovu.</string>
     <string name="rear_edit_abandon">Zahodit změny?</string>
-    <string name="rear_screen_ai_app">Generujte Lite aplikace pomocí AI</string>
+    <string name="rear_screen_ai_app">Aplikace generativní AI</string>
     <string name="rear_screen_ai_app_add_image">Přidat obrázek</string>
     <string name="rear_screen_ai_app_added_list_title">Přidáno na zadní displej</string>
     <string name="rear_screen_ai_app_added_to_screen">Přidáno na zadní displej</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Odstranit vybrané aplikace?</string>
     <string name="rear_screen_ai_app_delete_failed">Odstranění se nezdařilo. Zkuste to znovu.</string>
     <string name="rear_screen_ai_app_deleted">Úspěšně odstraněno</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Zadejte svůj nápad</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Zadejte klíčová slova nebo popište svůj nápad pomocí obrázku a rychle vytvořte aplikaci</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Zadejte svůj nápad a vylaďte ho pomocí AI, abyste získali lepší výsledky</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Popište svůj nápad pomocí klíčových slov a rychle vytvořte aplikaci</string>
     <string name="rear_screen_ai_app_featured_title">Doporučené</string>
     <string name="rear_screen_ai_app_generate">Vygenerovat</string>
     <string name="rear_screen_ai_app_generate_failed">Nelze vygenerovat</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Nelze vygenerovat. Zkuste to znovu.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Kartu aplikace se nepodařilo vygenerovat. Počkejte chvíli a zkuste to znovu.</string>
     <string name="rear_screen_ai_app_generating">"Generování…
 Odhadovaný čas: %1$d–%2$d min."</string>
     <string name="rear_screen_ai_app_item_not_deletable">Nejde odstranit probíhající úkoly</string>
     <string name="rear_screen_ai_app_my_gen_title">Vytvořeno mnou</string>
-    <string name="rear_screen_ai_app_notification_completed">Lite aplikace je připravena</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Lite aplikace pro zadní displej</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Generování Lite aplikace (%1$d-%2$d min.)</string>
+    <string name="rear_screen_ai_app_notification_completed">Vaše karta aplikace je hotová</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Karta aplikace pro zadní displej</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Generuje se karta aplikace (%1$d-%2$d min.)</string>
     <string name="rear_screen_ai_app_polish">Zdokonalit</string>
     <string name="rear_screen_ai_app_polishing">Zdokonalování….</string>
     <string name="rear_screen_ai_app_re_edit">Znovu upravit</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Odebrat vybrané aplikace ze zadního displeje?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Odebrat</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Nelze odstranit všechny Lite aplikace najednou</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Nelze odstranit všechny karty aplikací najednou</string>
     <string name="rear_screen_ai_app_review_failed">Kontrola nebyla úspěšná</string>
     <string name="rear_screen_ai_app_review_failed_alert">Upravit a poté to zkusit znovu</string>
     <string name="rear_screen_ai_app_review_pending">Probíhá kontrola</string>
@@ -1356,9 +1394,14 @@ Odhadovaný čas: %1$d–%2$d min."</string>
     <string name="rear_screen_ai_app_usage_limit_message">Dnes nelze vygenerovat další položky. Zkuste to znovu zítra.</string>
     <string name="rear_screen_ai_app_usage_limit_title">Nelze vygenerovat další</string>
     <string name="rear_screen_aod_setting">Aktivní displej</string>
-    <string name="rear_screen_aod_setting_title">Zadní displej AOD</string>
+    <string name="rear_screen_aod_setting_title">Aktivní displej zadního displeje</string>
     <string name="rear_screen_apply_fail">Nelze použít</string>
     <string name="rear_screen_brightness_adjustment">Jas zadního displeje</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Zdarma jste jste použili %dkrát. Pokud položku odstraníte, nebude obnovena.</string>
+    <string name="rear_screen_delete_confirm_message">Vybrané aplikace budou odebrány ze všech vašich zařízení a z cloudu.</string>
+    <string name="rear_screen_delete_confirm_title">Odstranit vybrané aplikace?</string>
+    <string name="rear_screen_demo_device_unsupported">Tato funkce není podporována na demo zařízeních.</string>
+    <string name="rear_screen_device_untrusted">Ověřte toto zařízení, abyste mohli funkci používat</string>
     <string name="rear_screen_edit_color_hsl_title">Vlastní barva</string>
     <string name="rear_screen_edit_color_hue">Odstín</string>
     <string name="rear_screen_edit_color_lightness">Jas</string>
@@ -1366,21 +1409,27 @@ Odhadovaný čas: %1$d–%2$d min."</string>
     <string name="rear_screen_edit_title_color">Barevné</string>
     <string name="rear_screen_edit_title_font_size">Velikost písma</string>
     <string name="rear_screen_edit_title_font_thickness">Tloušťka písma</string>
+    <string name="rear_screen_free_usage_limit_title">Nelze vygenerovat další</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Zdarma můžete generovat dne %2$d. %1$d.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Zdarma můžete generovat %d. dne příštího měsíce.</string>
     <string name="rear_screen_list_title">Zadní displej</string>
     <string name="rear_screen_more_suggestion">Další</string>
     <string name="rear_screen_notice">Oznámení na zadním displeji</string>
     <string name="rear_screen_pocket_musician">Kapesní trsátko</string>
     <string name="rear_screen_screenshot">Snímek obrazovky zadního displeje</string>
     <string name="rear_screen_service_assistant">Spravovat zadní displej</string>
-    <string name="rear_screen_settings_entry_widget">Lite aplikace</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Vygenerováno AI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Moje lite aplikace</string>
-    <string name="rear_screen_settings_entry_widget_store">Obchod s lite aplikacemi</string>
+    <string name="rear_screen_settings_entry_widget">Karty aplikací</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Aplikace generativní AI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Moje karty aplikací</string>
+    <string name="rear_screen_settings_entry_widget_store">Obchod karet aplikací</string>
     <string name="rear_screen_smart_display_description">Při používání předního displeje se po chvíli automaticky vypne zadní displej, aby se šetřila baterie</string>
     <string name="rear_screen_smart_display_title">Chytrý displej</string>
+    <string name="rear_screen_stop_generate_confirm_message">Vygenerovali jste zdarma %d položku. Pokud nyní přestanete, položka se neobnoví.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Zastavit generování?</string>
     <string name="rear_screen_sunlight_mode">Režim Sluneční svit</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Přizpůsobit jas displeje ostrému okolnímu světlu a zabránit tak přílišnému ztmavení obrazovky</string>
-    <string name="rear_screen_template_upper_limit">Další nelze přidat. Odstraňte některou v Nastavení > Zadní displej a zkuste to znovu.</string>
+    <string name="rear_screen_template_upper_limit">Další nelze přidat. Odstraňte některou položku v Nastavení > Zadní displej a zkuste to znovu.</string>
+    <string name="rear_screen_unsupported_tip">Tuto funkci nelze použít</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Galerie</string>
     <string name="rear_screen_wallpaper_empty">Žádná</string>
@@ -1690,6 +1739,8 @@ Odhadovaný čas: %1$d–%2$d min."</string>
     <string name="status_purchased">Zakoupeno</string>
     <string name="status_redeemed">Uplatněno</string>
     <string name="still_apply">Použít</string>
+    <string name="stop">Zastavit</string>
+    <string name="stop_generation">Zastavit</string>
     <string name="storage_file">Ukládání stažených položek</string>
     <string name="submission_successfully">Úspěšně odesláno</string>
     <string name="subscription_service_shutdown_tip">Odebírané tapety se již nezobrazují, protože používáte jinou službu, avšak máte možnost začít používat odebíranou tapetu znovu.</string>
@@ -1725,6 +1776,7 @@ Odhadovaný čas: %1$d–%2$d min."</string>
     <string name="tab">Karta</string>
     <string name="talkback_contact_preview_image">Náhled kontaktů</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Obrázek</string>
     <string name="talkback_launcher_preview_image">Náhled Domovské obrazovky</string>
     <string name="talkback_live_preview_image">Živý náhled</string>
     <string name="talkback_lockscreen_preview_image">Náhled zamykací obrazovky</string>

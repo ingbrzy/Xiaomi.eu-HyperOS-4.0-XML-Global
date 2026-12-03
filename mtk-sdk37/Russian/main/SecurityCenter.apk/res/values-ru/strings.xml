@@ -217,7 +217,7 @@
     <string name="anti_peeping_notification_channel_name">Обнаружение взгляда другого человека</string>
     <string name="anti_peeping_notification_got_it">Понятно</string>
     <string name="anti_peeping_notification_protect_content">Больше не напоминать</string>
-    <string name="anti_peeping_notification_title">Защита конфиденциальности</string>
+    <string name="anti_peeping_notification_title">Предупреждение о конфиденциальности</string>
     <string name="anti_peeping_privacy_auto_close_des">Эта функция может незначительно увеличить энергопотребление и будет отключена при включении режима «Экономия энергии».</string>
     <string name="anti_peeping_privacy_auto_close_title">Автоматически отключается при включении режима «Экономия энергии»</string>
     <string name="anti_peeping_privacy_statement_des">"После включения этой функции устройство будет использовать фронтальную камеру для проверки того, не смотрит ли кто-то, кроме вас, на ваш экран, когда выбранные вами приложения отображаются в полноэкранном режиме. В случае обнаружения вы получите напоминание о конфиденциальности.
@@ -3463,7 +3463,7 @@ Xiaomi Gaming Cooler"</string>
     <string name="net_free_booster_new_user_tip">Получите бесплатный игровой бустер и выиграйте телефон Xiaomi!</string>
     <string name="net_free_booster_new_user_title">Новый подарок</string>
     <string name="net_overdue">Сеанс завершен</string>
-    <string name="network_assistant_privacy">Чтобы отслеживать расход трафика приложением, мы можем собирать такую информацию, как названия пакетов, использование WLAN и мобильного интернета, пиковый и внепиковый расход трафика, а также время использования WLAN и мобильного интернета. Эта информация хранится локально на вашем устройстве.</string>
+    <string name="network_assistant_privacy"><Data>С помощью приложения «Передача данных» вы можете управлять мобильным трафиком, корректировать данные о его потреблении, покупать пакеты трафика и просматривать рейтинги потребления трафика. Этому приложению требуется подключение к сети и разрешение на доступ к местоположению для предоставления услуг, связанных с мобильным трафиком, балансом, SIM-картой и покупкой подписок.&lt;br/>Ознакомьтесь с &lt;a href=%1$s>Политикой конфиденциальности приложения «Безопасность»&lt;/a> и примите её.</Data></string>
     <string name="network_assistant_privacy_title">Отправка данных об использовании приложений и сети, а также диагностических данных</string>
     <string name="network_blocked_connected_open_wifi">Подключено к публичной сети</string>
     <string name="network_blocked_notification_summary">Диагностика сети</string>
@@ -4165,6 +4165,7 @@ Xiaomi Gaming Cooler"</string>
     <string name="peep_protection_v2_category_suggest">Рекомендуемые</string>
     <string name="peep_protection_v2_category_tip_dismiss">Нет, спасибо</string>
     <string name="peep_protection_v2_category_tip_message">Позвольте Xiaomi Hyper XiaoAi помочь вам создать персонализированные группы приложений. Например, вы можете добавить Галерею, Пароли и Заметки в группу защиты экрана под названием «Метро». Вы также можете сказать Xiaomi Hyper XiaoAi, как нужно сгруппировать приложения, и добавить другие умные правила активации.</string>
+    <string name="peep_protection_v2_category_tip_message_v2">Xiaomi Hyper XiaoAi поможет вам создать персональные группы приложений. Например, вы можете добавить «Галерею», «Пароли» и «Заметки» в группу с конфиденциальным экраном под названием «Работа». Также вы можете сказать Xiaomi Hyper XiaoAi, как именно сгруппировать приложения, и добавить другие правила умного включения.</string>
     <string name="peep_protection_v2_category_tip_prompt">Создайте группу приложений для конфиденциального экрана. Добавьте в эту группу %1$s, назовите её «Приватная» и включите для этих приложений конфиденциальный экран.</string>
     <string name="peep_protection_v2_category_tip_title">Создайте собственную группу</string>
     <string name="peep_protection_v2_color_inversion_closed_msg">Эта функция не работает при инверсии цвета. Скрытие экрана Xiaomi выключено.</string>
@@ -4280,6 +4281,7 @@ aункция скрытия экрана остается включенной 
     <string name="peep_protection_v2_peep_island_action_dismiss_v2">Игнорировать</string>
     <string name="peep_protection_v2_peep_island_subtitle_v2">Больше не напоминать</string>
     <string name="peep_protection_v2_privacy_statement">Эта функция использует данные лица для обнаружения взгляда. Все данные обрабатываются на вашем устройстве и не передаются третьим лицам.</string>
+    <string name="peep_protection_v2_recommend_skip">Не сейчас</string>
     <string name="peep_protection_v2_recommend_title">Рекомендуемые приложения</string>
     <string name="peep_protection_v2_search_app">Скрытие экрана в приложениях;скрытие экрана для приложений;Выбранные приложения</string>
     <string name="peep_protection_v2_search_empty_hint">Результаты поиска появятся здесь</string>
@@ -4304,8 +4306,10 @@ aункция скрытия экрана остается включенной 
     <string name="peep_protection_v2_smart_enable_no_strategy_hint_v2">Правила еще не созданы. Вы можете создать правила умной активации на основе местоположения в (click)Xiaomi Hyper XiaoAi(/click).</string>
     <string name="peep_protection_v2_smart_enable_page_desc">В (click)Xiaomi Hyper XiaoAi(/click) вы можете настроить умные правила на основе местоположения, например, автоматическое включение Скрытия всего экрана, когда вы находитесь в метро. По прибытии в указанное место Скрытие экрана включится в соответствии с вашим правилом.</string>
     <string name="peep_protection_v2_smart_enable_page_desc_v2">В (click)Ручном режиме приложения Xiaomi Hyper XiaoAi(/click) вы можете настроить умные правила включения на основе местоположения, например: «Автоматически включать Скрытие всего экрана, когда я нахожусь в метро». По прибытии в указанное место скрытие экрана включится автоматически в соответствии с вашими правилами.</string>
+    <string name="peep_protection_v2_smart_enable_page_desc_v4">В режиме Pro в (click)Xiaomi Hyper XiaoAi(/click) вы можете задавать правила умного включения на основе местоположения, например «Автоматически включать скрытие всего экрана, когда я прихожу на работу». При прибытии в указанное место конфиденциальный экран будет включаться автоматически в соответствии с вашими правилами.</string>
     <string name="peep_protection_v2_smart_enable_prompt">Помоги мне создать правило защиты экрана: я часто пользуюсь телефоном в метро и кафе. Создай правила для этих сценариев и автоматически включай защиту экрана для групп социальных сетей и финансов, когда я нахожусь в этих местах.</string>
     <string name="peep_protection_v2_smart_enable_prompt_copied">Успешно скопировано</string>
+    <string name="peep_protection_v2_smart_enable_prompt_v2">Помоги создать правило конфиденциального экрана: когда я нахожусь в радиусе %d метров от офиса, включай конфиденциальный экран для группы социальных сетей, а когда ухожу — выключай его. Также создай группу приложений «Отображение по категориям» с «Галереей» и «Сообщениями». Когда я в кафе, включай конфиденциальный экран для этой группы, а когда ухожу — выключай его.</string>
     <string name="peep_protection_v2_smart_enable_sio_unavailable">Предоставьте доступ для использования этой функции</string>
     <string name="peep_protection_v2_smart_enable_switch_desc">Распознавание сценариев и автоматическое включение или выключение защиты экрана</string>
     <string name="peep_protection_v2_smart_enable_wifi_tip">Оставьте Wi-Fi включенным, чтобы правила умной активации срабатывали точнее. При выключенном Wi-Fi некоторые места могут распознаваться с задержкой или не распознаваться вовсе.</string>
@@ -4500,6 +4504,7 @@ aункция скрытия экрана остается включенной 
     <string name="permission_instruction_write_contacts">Это разрешение позволяет приложениям добавлять, удалять и редактировать контакты.</string>
     <string name="permission_instruction_write_settings">Это разрешение позволяет приложениям изменять системные настройки. Вредоносные приложения могут использовать это разрешение с вашими системными настройками и влиять на нормальное использование вашего устройства.</string>
     <string name="permission_legacy_storage">Доступ к фото, видео, аудио и файлам</string>
+    <string name="permission_modify_selected_media">Управление разрешенным контентом</string>
     <string name="permission_oaid_desc">Разрешить %1$s отслеживать ваши действия в других приложениях и на веб-сайтах?</string>
     <string name="permission_only_opening_screen">Ограничить доступ во время запуска приложения</string>
     <string name="permission_permission_control_closed_desc_dialog_msg">Если управление разрешениями отключено, приложения не будут запрашивать разрешения на доступ к вашим данным и изменение настроек системы. Вы можете включить управление в настройках разрешений.</string>

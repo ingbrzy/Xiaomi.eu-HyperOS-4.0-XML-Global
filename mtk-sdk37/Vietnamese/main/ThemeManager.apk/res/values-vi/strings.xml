@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Yếu</string>
+    <string name="UVI_level_0">Thấp</string>
     <string name="UVI_level_1">Vừa</string>
-    <string name="UVI_level_2">Mạnh</string>
-    <string name="UVI_level_3">Rất mạnh</string>
-    <string name="UVI_level_4">Nghiêm trọng</string>
+    <string name="UVI_level_2">Cao</string>
+    <string name="UVI_level_3">Rất cao</string>
+    <string name="UVI_level_4">Cực kỳ cao</string>
     <string name="abandon">Bỏ qua</string>
     <string name="abc_action_bar_home_description">Chỉ đường về nhà</string>
     <string name="abc_action_bar_up_description">Di chuyển lên</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Không thể tạo ứng dụng này</string>
     <string name="ai_apply_wallpaper">Áp dụng</string>
     <string name="ai_cannot_scrolling_with_the_screen">Không thể bật cuộn cho hình nền này</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Tất cả album</string>
     <string name="ai_creativity_local_album_pictures">Ảnh từ Thư viện</string>
     <string name="ai_creativity_my_doppelganger">Ảnh đại diện của tôi</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Không thể tạo</string>
     <string name="ai_generate_forbid">Chúng tôi đang nâng cấp tính năng này. Hãy theo dõi!</string>
     <string name="ai_generate_latter">Chờ một hoặc hai phút và thử lại.</string>
-    <string name="ai_generate_loading">Đang tạo hình nền động…</string>
+    <string name="ai_generate_loading">Đang tạo hình nền bằng AI…</string>
     <string name="ai_generate_message">Nếu bạn tạo hình nền động, những thay đổi của bạn đối với hình nền tĩnh sẽ không được lưu. Tạo ngay?</string>
     <string name="ai_generate_text">Tạo hình nền động</string>
     <string name="ai_generate_title">Tạo hình nền động?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Áp dụng hình nền?</string>
     <string name="ai_is_calculating_segment">Đang tạo hiệu ứng chiều sâu bằng AI…</string>
     <string name="ai_moving_your_wallpaper">Xem cách AI có thể làm cho hình nền trở nên sống động</string>
+    <string name="ai_phone_case_aspect_ratio_message">Chọn một ảnh có tỷ lệ khung hình giữa 1:2.5 và 2.5:1.</string>
+    <string name="ai_phone_case_generate_error">Không thể tạo</string>
+    <string name="ai_phone_case_notify_complete">Tạo thành công</string>
+    <string name="ai_phone_case_notify_title">Ốp lưng Điện thoại AI</string>
     <string name="ai_select_again">Chọn</string>
     <string name="ai_select_images_in_the_following_formats">Chọn một trong các định dạng tập tin được hỗ trợ sau: JPG, JPEG, PNG, BMP, WEBP, HEIC hoặc HEIF.</string>
     <string name="ai_select_message">Không thể tạo hình nền động cho những bức ảnh bạn đã chọn. Để có kết quả tốt nhất, chọn ảnh rõ nét về phong cảnh, thành phố, cây cối hoặc ô tô.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Dịch vụ không khả dụng</string>
     <string name="ai_service_unavailable_content">Bạn đã vi phạm nguyên tắc của chúng tôi và tài khoản của bạn đã bị đình chỉ. Thử lại sau.</string>
     <string name="ai_waiting_in_line_please_wait">Máy chủ đang bận. Điều này có thể mất một phút.</string>
-    <string name="ai_wallpaper">Hình nền Động AI</string>
+    <string name="ai_wallpaper">Tạo hình nền động bằng AI</string>
     <string name="ai_wallpaper_account_exception">Dường như tài khoản của bạn có vấn đề. Thử lại sau hoặc chuyển đổi tài khoản.</string>
     <string name="ai_wallpaper_cancel">Hủy</string>
     <string name="ai_wallpaper_click_to">Chạm để xem</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Không thể tạo hình nền cho ảnh này</string>
     <string name="ai_wallpaper_notification_title">Chủ đề</string>
     <string name="ai_wallpaper_retry">Thử lại</string>
+    <string name="ai_wallpaper_select_generation_type">Loại ảnh</string>
     <string name="ai_wallpaper_select_picture">Chọn ảnh</string>
     <string name="ai_wallpaper_selection_prompt">Chọn ảnh</string>
     <string name="ai_wallpaper_selection_prompt_message">Để có kết quả tốt nhất, chọn những bức ảnh rõ nét phù hợp với các thể loại sau.</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Th 6</string>
     <string name="function_introduction">Giới thiệu</string>
     <string name="gallery">Thư viện</string>
+    <string name="generation_time">Điều này sẽ mất khoảng %d giây</string>
     <string name="get_more_times">Nhận thêm</string>
     <string name="get_points">Nhận %1$s điểm</string>
     <string name="go_login">Đăng nhập</string>
     <string name="go_upgrade_push">Cập nhật</string>
+    <string name="group_photo_all_images_invalid">Ảnh chân dung và nền đã chọn không đáp ứng yêu cầu. Thử ảnh khác.</string>
+    <string name="group_photo_bg_image_invalid">Ảnh này vi phạm nguyên tắc của chúng tôi. Thử ảnh khác.</string>
+    <string name="group_photo_generation">Tạo bằng AI</string>
+    <string name="group_photo_history_entry">Lịch sử ảnh nhóm</string>
+    <string name="group_photo_image_invalid">Ảnh này vi phạm nguyên tắc của chúng tôi. Thử ảnh khác.</string>
+    <string name="group_photo_image_review_failed">Ảnh không vượt qua đánh giá</string>
+    <string name="group_photo_image_verify_failed">Ảnh không vượt qua xác minh</string>
+    <string name="group_photo_network_error">Kiểm tra cài đặt mạng của bạn</string>
+    <string name="group_photo_optional">(Tùy chọn)</string>
+    <string name="group_photo_required">(Bắt buộc)</string>
+    <string name="group_photo_result_description">Tải lên ảnh để tạo ảnh nhóm tùy chỉnh bằng AI</string>
+    <string name="group_photo_sensitive_content_detected">Phát hiện nội dung nhạy cảm trong ảnh. Thử ảnh khác.</string>
+    <string name="group_photo_template_section">Mẫu ảnh nhóm</string>
+    <string name="group_photo_title">Ảnh Nhóm AI</string>
     <string name="have_no_pay_method_toast">Không tìm thấy phương thức thanh toán</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Calo</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Nếu bạn thoát bây giờ, thanh toán sẽ không hoàn tất. Vẫn thoát?</string>
     <string name="peyment_pay_now_btn">Thanh toán</string>
     <string name="peyment_theme_detail_buy_btn">Mua %1s</string>
+    <string name="phone_case_ensure_clear_case">Đảm bảo ảnh đã chọn hiển thị rõ ốp lưng điện thoại.</string>
+    <string name="phone_case_select_from_album">Thư viện</string>
+    <string name="phone_case_select_photo">Chọn ảnh</string>
+    <string name="phone_case_take_photo">Camera</string>
     <string name="phone_ringtone">Nhạc chuông</string>
     <string name="picker_more_theme">Mở khóa Màn hình khóa để mở Chủ đề</string>
     <string name="please_input_signature">Nhập chữ ký của bạn</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Thắc mắc về điểm của bạn?</string>
     <string name="points_detail_reward_download_desc">Phần thưởng khi tải xuống ứng dụng</string>
     <string name="points_detail_reward_video_desc">Phần thưởng khi xem video</string>
+    <string name="points_exchange_current_points_label">Điểm hiện tại: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Tất cả nhiệm vụ hôm nay đã hoàn thành. Hãy quay lại vào ngày mai!</string>
+    <string name="points_exchange_permanent_desc">Vĩnh viễn</string>
+    <string name="points_exchange_shortage_desc">Cần thêm %1$s %2$d</string>
     <string name="points_insufficient">Không đủ điểm</string>
     <string name="points_mall_activity_rules">Chi tiết</string>
     <string name="points_mall_my_points_label">Điểm của tôi</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Truy cập và lưu tập tin trên thiết bị này</string>
     <string name="read_write_file_a">Truy cập và lưu tập tin và ảnh được lưu trữ trên thiết bị (để lưu trữ nội dung đã tải xuống)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Chọn tối đa %d ảnh</string>
-    <string name="rear_ai_app_upper_limit_toast">Không thể thêm nhiều ứng dụng. Xóa một số và thử lại.</string>
+    <string name="rear_ai_app_upper_limit_toast">Không thể thêm thẻ ứng dụng. Xóa bớt một số và thử lại.</string>
     <string name="rear_edit_abandon">Hủy thay đổi?</string>
-    <string name="rear_screen_ai_app">Tạo ứng dụng rút gọn bằng AI</string>
+    <string name="rear_screen_ai_app">Ứng dụng GenAI</string>
     <string name="rear_screen_ai_app_add_image">Thêm ảnh</string>
     <string name="rear_screen_ai_app_added_list_title">Đã thêm vào màn hình phụ</string>
     <string name="rear_screen_ai_app_added_to_screen">Đã thêm vào màn hình phụ</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Xóa ứng dụng đã chọn?</string>
     <string name="rear_screen_ai_app_delete_failed">Không thể xóa. Thử lại.</string>
     <string name="rear_screen_ai_app_deleted">Xóa thành công</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Nhập ý tưởng của bạn</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Nhập từ khóa hoặc mô tả ý tưởng của bạn bằng ảnh để nhanh chóng tạo ứng dụng</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Nhập ý tưởng của bạn và đánh bóng bằng AI để có kết quả tốt hơn</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Mô tả ý tưởng của bạn bằng từ khóa để tạo ứng dụng nhanh chóng</string>
     <string name="rear_screen_ai_app_featured_title">Đặc sắc</string>
     <string name="rear_screen_ai_app_generate">Tạo</string>
     <string name="rear_screen_ai_app_generate_failed">Không thể tạo</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Không thể tạo. Thử lại.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Không thể tạo thẻ ứng dụng. Chờ một hoặc hai phút và thử lại.</string>
     <string name="rear_screen_ai_app_generating">"Đang tạo…
 Thời gian ước tính: %1$d–%2$d phút"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Không thể xóa nhiệm vụ đang thực hiện</string>
     <string name="rear_screen_ai_app_my_gen_title">Được tạo bởi tôi</string>
-    <string name="rear_screen_ai_app_notification_completed">Ứng dụng rút gọn đã sẵn sàng</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Ứng dụng rút gọn cho màn hình phụ</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Đang tạo ứng dụng rút gọn (%1$d-%2$d phút)</string>
+    <string name="rear_screen_ai_app_notification_completed">Thẻ ứng dụng của bạn đã sẵn sàng</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Thẻ ứng dụng cho màn hình phụ</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Đang tạo thẻ ứng dụng (%1$d-%2$d phút)</string>
     <string name="rear_screen_ai_app_polish">Đánh bóng</string>
     <string name="rear_screen_ai_app_polishing">Đang đánh bóng…</string>
     <string name="rear_screen_ai_app_re_edit">Sửa lại</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Xóa ứng dụng đã chọn khỏi màn hình phụ?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Xóa</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Không thể xóa tất cả ứng dụng rút gọn cùng một lúc</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Không thể xóa tất cả thẻ ứng dụng cùng một lúc</string>
     <string name="rear_screen_ai_app_review_failed">Không vượt qua đánh giá</string>
     <string name="rear_screen_ai_app_review_failed_alert">Chỉnh sửa rồi thử lại</string>
     <string name="rear_screen_ai_app_review_pending">Đang được đánh giá</string>
@@ -1359,6 +1397,11 @@ Thời gian ước tính: %1$d–%2$d phút"</string>
     <string name="rear_screen_aod_setting_title">Luôn luôn hiển thị màn hình phụ</string>
     <string name="rear_screen_apply_fail">Không thể áp dụng</string>
     <string name="rear_screen_brightness_adjustment">Độ sáng màn hình phụ</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Bạn đã sử dụng %d lần miễn phí. Nếu bạn xóa mục này, nó sẽ không được khôi phục.</string>
+    <string name="rear_screen_delete_confirm_message">Mục đã xóa sẽ bị xóa khỏi tất cả thiết bị của bạn và đám mây.</string>
+    <string name="rear_screen_delete_confirm_title">Xóa ứng dụng đã chọn?</string>
+    <string name="rear_screen_demo_device_unsupported">Tính năng này không được hỗ trợ trên thiết bị demo.</string>
+    <string name="rear_screen_device_untrusted">Xác minh thiết bị này để có thể sử dụng tính năng này</string>
     <string name="rear_screen_edit_color_hsl_title">Màu tùy chỉnh</string>
     <string name="rear_screen_edit_color_hue">Màu sắc</string>
     <string name="rear_screen_edit_color_lightness">Độ sáng</string>
@@ -1366,21 +1409,27 @@ Thời gian ước tính: %1$d–%2$d phút"</string>
     <string name="rear_screen_edit_title_color">Màu</string>
     <string name="rear_screen_edit_title_font_size">Cỡ chữ</string>
     <string name="rear_screen_edit_title_font_thickness">Độ đậm nhạt</string>
+    <string name="rear_screen_free_usage_limit_title">Không thể tạo thêm</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Bạn có thể tạo miễn phí vào %2$d/%1$d.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Bạn có thể tạo miễn phí vào ngày %d của tháng tiếp theo.</string>
     <string name="rear_screen_list_title">Màn hình phụ</string>
     <string name="rear_screen_more_suggestion">Thêm</string>
     <string name="rear_screen_notice">Thông báo màn hình phụ</string>
     <string name="rear_screen_pocket_musician">Guitar bỏ túi</string>
     <string name="rear_screen_screenshot">Ảnh chụp màn hình phụ</string>
     <string name="rear_screen_service_assistant">Quản lý màn hình phụ</string>
-    <string name="rear_screen_settings_entry_widget">Ứng dụng rút gọn</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Được tạo bằng AI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Ứng dụng rút gọn của tôi</string>
-    <string name="rear_screen_settings_entry_widget_store">Chợ ứng dụng rút gọn</string>
+    <string name="rear_screen_settings_entry_widget">Thẻ ứng dụng</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Ứng dụng GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Thẻ ứng dụng của tôi</string>
+    <string name="rear_screen_settings_entry_widget_store">Cửa hàng thẻ ứng dụng</string>
     <string name="rear_screen_smart_display_description">Khi màn hình trước đang được sử dụng, màn hình phụ sẽ tự động tắt sau một thời gian để tiết kiệm pin</string>
     <string name="rear_screen_smart_display_title">Hiển thị thông minh</string>
+    <string name="rear_screen_stop_generate_confirm_message">Bạn đã tạo %d mục miễn phí. Nếu bạn dừng lại ngay bây giờ, nó sẽ không được khôi phục.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Dừng tạo?</string>
     <string name="rear_screen_sunlight_mode">Chế độ Sunlight</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Điều chỉnh độ sáng theo ánh sáng môi trường mạnh để tránh màn hình quá tối</string>
     <string name="rear_screen_template_upper_limit">Không thể thêm nữa. Xóa một mục trong Cài đặt > Màn hình phụ và thử lại.</string>
+    <string name="rear_screen_unsupported_tip">Không thể sử dụng tính năng này</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Thư viện</string>
     <string name="rear_screen_wallpaper_empty">Không</string>
@@ -1690,6 +1739,8 @@ Thời gian ước tính: %1$d–%2$d phút"</string>
     <string name="status_purchased">Đã mua</string>
     <string name="status_redeemed">Đã đổi</string>
     <string name="still_apply">Áp dụng</string>
+    <string name="stop">Dừng</string>
+    <string name="stop_generation">Dừng</string>
     <string name="storage_file">Để lưu các mục đã tải xuống</string>
     <string name="submission_successfully">Gửi thành công</string>
     <string name="subscription_service_shutdown_tip">Hình nền đã đăng ký không còn hiển thị do bạn đang sử dụng dịch vụ khác. Bạn có thể áp dụng lại hình nền đã đăng ký.</string>
@@ -1725,6 +1776,7 @@ Thời gian ước tính: %1$d–%2$d phút"</string>
     <string name="tab">Thẻ</string>
     <string name="talkback_contact_preview_image">Xem trước liên hệ</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Ảnh</string>
     <string name="talkback_launcher_preview_image">Xem trước Màn hình chính</string>
     <string name="talkback_live_preview_image">Xem trực tiếp</string>
     <string name="talkback_lockscreen_preview_image">Xem trước Màn hình khóa</string>

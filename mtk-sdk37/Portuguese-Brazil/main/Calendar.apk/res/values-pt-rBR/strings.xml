@@ -78,7 +78,7 @@
     <string name="ai_card_arrival_time">Hora de chegada</string>
     <string name="ai_card_card_no">Número do cartão</string>
     <string name="ai_card_check_in_date">Data de entrada</string>
-    <string name="ai_card_check_out_date">Data de ssaída</string>
+    <string name="ai_card_check_out_date">Data de saída</string>
     <string name="ai_card_hall">Teatro</string>
     <string name="ai_card_room_type">Tipo de acomodação</string>
     <string name="ai_card_seat">Assentos</string>
@@ -143,7 +143,7 @@
     <string name="can_not_create_long_event">O nome do evento é muito extenso</string>
     <string name="can_not_modify_allday_event">Não é possível alterar evento de dia inteiro</string>
     <string name="can_not_modify_event">Não é possível alterar o evento</string>
-    <string name="can_not_modify_repeating_acrossing_days_event">Não é possível alterar o evento recorrente</string>
+    <string name="can_not_modify_repeating_acrossing_days_event">Não é possível alterar o evento de vários dias</string>
     <string name="cancel_reminder_later">Cancelar lembrete</string>
     <string name="card_detail_dialog_message">%1$s será atualizado diariamente. Inscreva-se para receber atualizações diárias.</string>
     <string name="card_detail_dialog_negative">Inscrever-se depois</string>
@@ -172,7 +172,7 @@
     <string name="count_down_out_range">Os Lembretes de contagem regressiva só podem ser exibidos por até %d hora. Ajuste a hora e tente novamente.</string>
     <string name="count_down_out_range_all_day">Não é possível definir uma contagem regressiva para um evento de dia inteiro</string>
     <string name="count_down_out_range_below">Não é possível definir uma contagem regressiva na hora de início do evento</string>
-    <string name="count_down_out_range_over">Não é possível definir uma contagem regressiva a %d hora do início do evento</string>
+    <string name="count_down_out_range_over">Não é possível definir uma contagem regressiva antes de %d hora do início do evento</string>
     <string name="count_down_reminder_status">Contagem regressiva iniciada</string>
     <string name="count_down_reminder_status_new">A contagem regressiva do lembrete está ativada</string>
     <string name="countdown_event_title">Contagem regressiva: %1$s</string>
@@ -272,6 +272,10 @@
     <string name="edit_event_reminder_3_days_before">E lembrar %d dias antes</string>
     <string name="edit_event_reminder_summary">No dia do evento às %1$s</string>
     <string name="edit_event_reminder_summary_3_days_before">%2$d dias de antecedência e no dia às %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">%2$d dias em antecedência e naquela manhã às %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">%2$d dias em antecedência e naquela tarde às %1$s</string>
+    <string name="edit_event_reminder_summary_am">Naquela manhã às %1$s</string>
+    <string name="edit_event_reminder_summary_pm">Naquela tarde às %1$s</string>
     <string name="edit_event_reminder_text">%1$s às %2$s</string>
     <string name="edit_event_reminder_time">Hora do lembrete</string>
     <string name="edit_event_reminder_with_another_day_text">%1$s, %2$s às %3$s</string>
@@ -288,7 +292,7 @@
     <string name="edit_event_title_edit_anniversary">Editar comemoração</string>
     <string name="edit_event_title_edit_birthday">Editar aniversário</string>
     <string name="edit_event_title_edit_countdown">Editar contagem regressiva</string>
-    <string name="edit_event_to_label">Às</string>
+    <string name="edit_event_to_label">Até</string>
     <string name="email_guests_label">Enviar e-mail a convidados</string>
     <string name="email_picker_label">Enviar e-mail com</string>
     <string name="empty" />
@@ -339,6 +343,7 @@
     <string name="flight_event_delete_successfully">Itinerário de voo excluído com sucesso</string>
     <string name="flight_seat_no">Poltrona %1$s</string>
     <string name="flight_state">Status do voo</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -454,7 +459,7 @@
     <string name="latest_sync_time">Última sincronização: %1$s</string>
     <string name="leave_for">Abrir</string>
     <string name="load_more_events">Ver eventos de %d</string>
-    <string name="load_more_events_default">Ver efentos do próximo ano</string>
+    <string name="load_more_events_default">Ver eventos do próximo ano</string>
     <string name="load_more_hint">Carregar eventos de %1$d</string>
     <string name="loading">Aguarde…</string>
     <string name="loading_ics_files">Procurando por arquivos de calendário…</string>
@@ -942,7 +947,7 @@ Para fornecer uma melhor experiência, agora você pode selecionar um local ao c
     <string name="setting_daysoff_update_cta_cancel">Permita que a Agenda conecte-se à Internet primeiro</string>
     <string name="setting_daysoff_update_net_err">Não foi possível procurar por atualizações. Aguarde alguns minutos e tente novamente.</string>
     <string name="setting_daysoff_update_schedule">Atualizando…</string>
-    <string name="setting_daysoff_update_success">Atualizaedo com sucesso</string>
+    <string name="setting_daysoff_update_success">Atualizado com sucesso</string>
     <string name="setting_desc_import_todo">Tarefas importantes sensíveis ao tempo das Anotações</string>
     <string name="setting_features_title">Configuração de funções</string>
     <string name="setting_global_festival">Feriados mundiais</string>

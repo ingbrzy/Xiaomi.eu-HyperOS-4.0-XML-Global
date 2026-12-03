@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Interrompre</string>
     <string name="appcirculate_alert_busy_text">"Sembla que L'altre dispositiu està transferint fitxers ara. Vols interrompre la transferència per continuar?"</string>
     <string name="appcirculate_alert_busy_title">Interrupció de la transferència</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">"S'estan transferint els elements. Espereu un minut o dos i proveu-ho de nou."</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Vista prèvia: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Engega</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Veure ajuda</string>
@@ -117,6 +117,7 @@ vostres dispositius?"</string>
     <string name="bottomsheet_action_expand_halfway">Desplega fins a la meitat</string>
     <string name="bottomsheet_drag_handle_clicked">"Has fet doble toc a l'ansa per arrossegar"</string>
     <string name="bottomsheet_drag_handle_content_description">Ansa per arrossegar</string>
+    <string name="btn_exit_send">Tanca</string>
     <string name="button_cancel">Cancel·la</string>
     <string name="button_confirm">Selecciona</string>
     <string name="calendar_date_picker_a11y_next_month">Canvia al mes següent</string>
@@ -191,7 +192,12 @@ vostres dispositius?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">AC</string>
     <string name="car_device_camera_name">Càmera davantera del %1$s</string>
+    <string name="car_seat_adjust_position">Avança/retrocedeix</string>
+    <string name="car_seat_adjust_recline">Reclina</string>
     <string name="car_seat_can_not_use">No està disponible</string>
+    <string name="car_seat_control_unavailable">Els controls del seient no estan disponibles</string>
+    <string name="car_seat_tab_heating_vent">Clima</string>
+    <string name="car_seat_tab_massage">Massatge</string>
     <string name="cast_ad_label">Anunci</string>
     <string name="cast_auth_count_down">Introduïu el codi de \"%1$s\" per començar a emetre (%2$ds)</string>
     <string name="cast_auth_title">Introduïu el codi</string>
@@ -266,6 +272,12 @@ vostres dispositius?"</string>
     <string name="circulate_card_audio_change_phone_title">"Canvia a l'àudio del telèfon"</string>
     <string name="circulate_card_audio_playing_pad_title">"Utilitzant l'àudio de la tauleta"</string>
     <string name="circulate_card_audio_playing_phone_title">"Utilitzant l'àudio del telèfon"</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">"Toqueu l'àrea de control per confirmar"</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Llisqueu per controlar amunt, avall, esquerra o dreta</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Toqueu per confirmar</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">"Feu lliscar l'àrea de control per canviar"</string>
     <string name="circulate_card_disconnect">Desconnectar</string>
     <string name="circulate_card_loading_title_audio_stereo">Sistema estèreo</string>
     <string name="circulate_card_loading_title_band">Polsera</string>
@@ -303,6 +315,9 @@ per reflectir la pantalla d'aquesta tauleta"</string>
     <string name="circulate_card_sticker_control_contentDescription">"Panell de control. Podeu sortir d'aquí."</string>
     <string name="circulate_card_sticker_dressing_equipment">Personalitzeu el dispositiu</string>
     <string name="circulate_card_sticker_expend_contentDescription">Mostra dispositius personalitzats</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Cancel·la</string>
+    <string name="circulate_card_sticker_input_alert_confirm">"D'acord"</string>
+    <string name="circulate_card_sticker_input_alert_title">Entrada de sincronització</string>
     <string name="circulate_card_sticker_no">Sense etiquetes</string>
     <string name="circulate_card_sticker_remote_control">Comandament del TV</string>
     <string name="circulate_card_sticker_remote_control_bottom">Avall</string>
@@ -330,6 +345,10 @@ per reflectir la pantalla d'aquesta tauleta"</string>
     <string name="circulate_card_tv_gesture_return">Enrere</string>
     <string name="circulate_card_tv_gesture_slide">Feu lliscar per moure el cursor</string>
     <string name="circulate_card_tv_gesture_slide_title">Feu lliscar per controlar</string>
+    <string name="circulate_card_tv_keyboard_no_focus">"El televisor no ha entrat en l'estat de cerca"</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">"Obriu el quadre de cerca a la pàgina d'inici del televisor i torneu-ho a provar."</string>
+    <string name="circulate_card_tv_keyboard_unavailable">"L'entrada de sincronització no està disponible ara"</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Si us plau, torneu-ho a intentar més tard.</string>
     <string name="circulate_card_tv_my_app">Més aplicacions</string>
     <string name="circulate_card_tv_notes_button_cancel">Cancel·la</string>
     <string name="circulate_card_tv_notes_button_confirm">Envia</string>
@@ -375,7 +394,6 @@ per reflectir la pantalla d'aquesta tauleta"</string>
     <string name="circulate_cta_premission_storage_title">Accedir i desar elements a emmagatzematge</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Per transferir dades entre dispositius connectats</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Per transferir elements i connectar dispositius mitjançant WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Declaració de privacitat</string>
     <string name="circulate_cta_user_agreement">"Llegeix i accepta el nostre &lt;txt href=\"%1$s\">Acord d'usuari&lt;/txt> i la &lt;txt href=\"%2$s\">Política de privadesa&lt;/txt> abans de continuar."</string>
     <string name="circulate_device_control_button_description">Canvia de Xiaomi Smart Hub als Controls del dispositiu</string>
@@ -433,7 +451,7 @@ per reflectir la pantalla d'aquesta tauleta"</string>
     <string name="circulate_headset_control_audio_find_earphone">Reproduïu so</string>
     <string name="circulate_headset_control_audio_find_earphone_wearing_info_cancel">Cancel·la</string>
     <string name="circulate_headset_control_audio_find_earphone_wearing_info_confirm">Continua</string>
-    <string name="circulate_headset_control_audio_find_earphone_wearing_info_content">El so es reproduirà a un volum alt. Si porteu auriculars, continuar fent-los pot danyar la vostra audició. Traieu-vos-els abans de continuar.</string>
+    <string name="circulate_headset_control_audio_find_earphone_wearing_info_content">"El so es reproduirà a un volum alt. Si porteu auriculars, continuar portant-los pot danyar-vos l'oïda. Traieu-vos-els abans de continuar."</string>
     <string name="circulate_headset_control_audio_find_earphone_wearing_info_title">"Avís d'alt volum"</string>
     <string name="circulate_headset_control_audio_stop_find_earphone">Deixeu de reproduir so</string>
     <string name="circulate_headset_control_battery_case">Caixa de càrrega</string>
@@ -542,8 +560,7 @@ vostres dispositius?"</string>
     <string name="circulate_ringfind_title">Reproduir so</string>
     <string name="circulate_ringfind_title_stop">Deixa de reproduir so</string>
     <string name="circulate_sound_group_title">"Grup d'altaveus"</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Des de %1$s</string>
     <string name="circulate_sport_device_find_band">Troba aquesta polsera</string>
     <string name="circulate_sport_device_find_start">"S'està cercant aquest dispositiu…"</string>
     <string name="circulate_sport_device_find_start_failed">"No s'ha pogut trobar aquest dispositiu. Proveu-ho de nou."</string>
@@ -1374,6 +1391,9 @@ Nota: rebreu un avís del sistema habitual quan activeu les funcions d'accessibi
     <string name="mtrl_picker_toggle_to_year_selection">"Toca per canviar a la visualització d'any"</string>
     <string name="mtrl_timepicker_cancel">Cancel·la</string>
     <string name="mtrl_timepicker_confirm">D’acord</string>
+    <string name="near_share_cta_dialog_message">Activeu Toqueu per compartir a Configuració > Interconnectivitat > Xiaomi Share i torneu-ho a provar.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Entesos</string>
+    <string name="near_share_cta_dialog_title">"No s'ha pogut connectar"</string>
     <string name="nearby_device">Dispositius disponibles</string>
     <string name="nfc_connect_failed_toast">"No s'ha pogut emetre. Proveu-ho de nou.."</string>
     <string name="night">Nit</string>
@@ -1430,6 +1450,9 @@ Nota: rebreu un avís del sistema habitual quan activeu les funcions d'accessibi
     <string name="notify_wifiap_dialog_negative">Entesos</string>
     <string name="notify_wifiap_dialog_title">Configura la xarxa</string>
     <string name="ok_button">Entesos</string>
+    <string name="onehop_car_reject_tips">"No heu acceptat les Condicions del servei del sistema de xarxa de vehicles. Completeu l'autorització a la pantalla principal i torneu-ho a provar."</string>
+    <string name="onehop_connected_fail">"No s'ha pogut connectar"</string>
+    <string name="onehop_connecting_tips">"Connectant al punt d'accés del vehicle…"</string>
     <string name="onehop_mirror_guide_message_button">Entesos</string>
     <string name="onehop_mirror_guide_message_text_1">"Emet la pantalla del telèfon a l'ordinador amb un sol toc."</string>
     <string name="onehop_mirror_guide_message_text_2">"Seleccioneu fotos, vídeos i altres fitxers de la Galeria o del Gestor de fitxers per transferir-los a l'ordinador."</string>
@@ -1625,6 +1648,8 @@ Nota: rebreu un avís del sistema habitual quan activeu les funcions d'accessibi
     <string name="permission_allowed">Concedit</string>
     <string name="permission_label_access_app_meta">"Accedir a la informació de l'aplicació quan s'utilitzen aplicacions entre dispositius"</string>
     <string name="permission_uballowed">Sense concedir</string>
+    <string name="phone_car_upgrade_notification_content_system">La versió %1$s ja està disponible</string>
+    <string name="phone_car_upgrade_notification_title">"Actualitzacions disponibles per a les aplicacions d'Interconnectivitat de Xiaomi EV"</string>
     <string name="picker_view_description">Càmera multidispositiu. Podeu tocar dins de la targeta per seleccionar les càmeres dels dispositius propers.</string>
     <string name="picker_view_outside_description">Toqueu per tancar aquesta targeta.</string>
     <string name="pin_device_header">Dispositius fixats</string>
@@ -1864,6 +1889,8 @@ Assegura't que hagis activat l'Accelerador de Jocs abans d'emetre jocs."</string
     <string name="talkback_stream_resume">Botó per reanudar</string>
     <string name="talkback_stream_stop">"Botó d'aturada. Toqueu per aturar la filmació."</string>
     <string name="talkback_stream_switch">Canvia entre la càmera frontal i la posterior</string>
+    <string name="taptop_toast_not_support">Desconnecteu-ho del vehicle i torneu-ho a intentar</string>
+    <string name="taptop_toast_relayed">"L'àudio s'ha transferit al vehicle"</string>
     <string name="temperature_warning_dialog_message">Aquest dispositiu està sobreescalfat. Espereu que es refredi abans de compartir el senyal de la càmera.</string>
     <string name="temperature_warning_dialog_positive_button">Entesos</string>
     <string name="temperature_warning_dialog_title">No es pot utilitzar la càmera multidispositiu</string>
@@ -1975,7 +2002,7 @@ Assegura't que hagis activat l'Accelerador de Jocs abans d'emetre jocs."</string
     <string name="upgrade_error_no_enough_space_before_download">Emmagatzematge insuficient. Allibereu espai i proveu-ho de nou.</string>
     <string name="upgrade_help_menu">Ajuda</string>
     <string name="upgrade_help_title">"Ajuda amb L'actualització"</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Què hi ha de nou</string>
     <string name="upgrade_login_dialog_message">Inicieu la sessió al vostre Compte Xiaomi per poder veure els vostres dispositius connectats.</string>
     <string name="upgrade_login_dialog_sure">Inicia sessió</string>
     <string name="upgrade_login_dialog_title">Inicieu sessió al Compte Xiaomi</string>
@@ -1989,7 +2016,7 @@ Assegura't que hagis activat l'Accelerador de Jocs abans d'emetre jocs."</string
     <string name="upgrade_start">Actualitza</string>
     <string name="upgrade_start_all">Actualitza</string>
     <string name="upgrade_title">Actualitza els dispositius connectats</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">No es pot interrompre la instal·lació</string>
     <string name="upgrade_toast_login_error">Activeu \"Defineix la zona horària automàticament\" a Configuració i torneu-ho a provar</string>
     <string name="upgrade_toast_no_wifi">"No s'ha pogut connectar"</string>
     <string name="upgrade_tv_device_tip">*Les actualitzacions les proporciona Xiaomi TV</string>

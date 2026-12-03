@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">ضعيفة</string>
+    <string name="UVI_level_0">منخفض</string>
     <string name="UVI_level_1">متوسطة</string>
-    <string name="UVI_level_2">قوية</string>
-    <string name="UVI_level_3">قوية جدٌا</string>
-    <string name="UVI_level_4">شديدة</string>
+    <string name="UVI_level_2">عالي</string>
+    <string name="UVI_level_3">عالي جدا</string>
+    <string name="UVI_level_4">الأقصى</string>
     <string name="abandon">تجاهل الرسالة</string>
     <string name="abc_action_bar_home_description">التوجه إلى المنزل</string>
     <string name="abc_action_bar_up_description">التنقل إلى أعلى</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">تعذر إنشاء هذا التطبيق</string>
     <string name="ai_apply_wallpaper">تعيين</string>
     <string name="ai_cannot_scrolling_with_the_screen">لا يمكن تشغيل التمرير لهذه الخلفية</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">كل الألبومات</string>
     <string name="ai_creativity_local_album_pictures">صورة من المعرض</string>
     <string name="ai_creativity_my_doppelganger">صوري الرمزية</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">تعذر الإنشاء</string>
     <string name="ai_generate_forbid">نحن نقوم حاليًا بترقية هذه الميزة. ابق على إطلاع!</string>
     <string name="ai_generate_latter">انتظر لمدة دقيقة أو دقيقتين ثم حاول مرة أخرى.</string>
-    <string name="ai_generate_loading">إنشاء خلفية ديناميكية…</string>
+    <string name="ai_generate_loading">جاري إنشاء خلفية باستخدام AI…</string>
     <string name="ai_generate_message">إذا قمت بإنشاء خلفية ديناميكية، فلن يتم حفظ التغييرات التي أجريتها على الخلفية الثابتة. هل تريد إنشاءها الآن؟</string>
     <string name="ai_generate_text">إنشاء خلفية ديناميكية</string>
     <string name="ai_generate_title">إنشاء خلفية ديناميكية؟</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">تطبيق خلفية الشاشة?</string>
     <string name="ai_is_calculating_segment">توليد تأثير العمق باستخدام الذكاء الاصطناعي…</string>
     <string name="ai_moving_your_wallpaper">شاهد كيف يمكن للذكاء الاصطناعي أن يضفي الحيوية على خلفياتك</string>
+    <string name="ai_phone_case_aspect_ratio_message">اختر صورة بنسبة أبعاد تتراوح بين 1:2.5 و2.5:1.</string>
+    <string name="ai_phone_case_generate_error">تعذر الإنشاء</string>
+    <string name="ai_phone_case_notify_complete">تم التوليد بنجاح</string>
+    <string name="ai_phone_case_notify_title">حافظة هاتف بتقنية AI</string>
     <string name="ai_select_again">حدد</string>
     <string name="ai_select_images_in_the_following_formats">حدد أحد تنسيقات الملفات المدعومة التالية: JPG، أو JPEG، أو PNG، أو BMP، أو WEBP، أو HEIC، أو HEIF.</string>
     <string name="ai_select_message">تعذر إنشاء خلفية ديناميكية للصور التي حددتها. للحصول على أفضل النتائج، حدد صورًا واضحة للمناظر الطبيعية أو المدن أو النباتات أو السيارات.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">الخدمة غير متاحة</string>
     <string name="ai_service_unavailable_content">لقد انتهكت إرشاداتنا وتم تعليق حسابك. حاول مرة أخرى لاحقًا.</string>
     <string name="ai_waiting_in_line_please_wait">الخادم مشغول. قد يستغرق هذا الأمر دقيقة واحدة.</string>
-    <string name="ai_wallpaper">خلفيات AI ديناميكية</string>
+    <string name="ai_wallpaper">أنشئ خلفية ديناميكية باستخدام AI</string>
     <string name="ai_wallpaper_account_exception">يبدو أن هناك مشكلة في حسابك. حاول مرة أخرى لاحقًا أو قم بتبديل الحسابات.</string>
     <string name="ai_wallpaper_cancel">إلغاء</string>
     <string name="ai_wallpaper_click_to">انقر للعرض</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">لا يمكن إنشاء خلفية لهذه الصورة</string>
     <string name="ai_wallpaper_notification_title">الثيمات</string>
     <string name="ai_wallpaper_retry">حاول مجددًا</string>
+    <string name="ai_wallpaper_select_generation_type">نوع الصورة</string>
     <string name="ai_wallpaper_select_picture">حدد الصور</string>
     <string name="ai_wallpaper_selection_prompt">اختر صورة</string>
     <string name="ai_wallpaper_selection_prompt_message">للحصول على أفضل النتائج، اختر صور واضحة تناسب الفئات التالية.</string>
@@ -223,7 +238,7 @@
     <string name="automatically_push_content_to_lock_screen">سيتم عرض محتوى جديد على شاشة القفل لديك كل يوم</string>
     <string name="automatically_update_using_theme_tips">التحديث تلقائيا في المرة القادمة</string>
     <string name="back_screen_delete_template">هل تريد حذف هذا القالب؟</string>
-    <string name="back_screen_operation_tutorial">حول الشاشة الخلفية</string>
+    <string name="back_screen_operation_tutorial">حول شاشة العرض الخلفية</string>
     <string name="back_screen_personalization_title">تخصيص الشاشة الخلفية</string>
     <string name="back_to_default">الرجوع للافتراضي</string>
     <string name="back_to_none">بدون نغمة</string>
@@ -269,7 +284,7 @@
     <string name="character_counter_content_description">تمّ إدخال %1$d حرف من إجمالي %2$d.</string>
     <string name="character_counter_overflowed_content_description">تجاوز عدد الأحرف المسموح به %1$d من %2$d.</string>
     <string name="check_version_update_failed">تعذر التحقق من التحديثات. حاول مرة أخرى.</string>
-    <string name="choose_pay_method">حدد طريقه الدفع</string>
+    <string name="choose_pay_method">حدد طريقة الدفع</string>
     <string name="choose_video_dialog_invalid_default_message">هذا الفيديو غير مدعوم.</string>
     <string name="choose_video_dialog_invalid_direction_title">لا يتم دعم الفيديوهات الأفقية.</string>
     <string name="choose_video_dialog_invalid_format_message">يتم دعم الملفات غير HDR *.mp4 و*.mov فقط.</string>
@@ -403,7 +418,7 @@
     <string name="designer_page_latest_scene">أحدث العناصر الأكثر رواجاً</string>
     <string name="desktop_wallpaper">الشاشة الرئيسية</string>
     <string name="desktop_wallpaper_blur_effect">تمويه الخلفية</string>
-    <string name="detail_author_attention_head">الق نظرة على بعض هؤلاء المصممين</string>
+    <string name="detail_author_attention_head">اكتشف هؤلاء المصممين</string>
     <string name="detail_recommend_title">قد تعجبك هذه</string>
     <string name="dev_options">خيارات المطور</string>
     <string name="dev_options_summary">مصادر ويب</string>
@@ -434,7 +449,7 @@
     <string name="downloading_text">جارِ التنزيل…</string>
     <string name="dropdown_menu">قائمة منسدلة</string>
     <string name="dynamic">ديناميك</string>
-    <string name="dynamic_ringtone">نغمات دينامكية</string>
+    <string name="dynamic_ringtone">نغمات ديناميكية</string>
     <string name="dynamic_video_wallpaper">%d ساعة خلفيات</string>
     <string name="early_morning">فجر</string>
     <string name="editor_apply_message">"تستخدم هذه الميزة لتصحيح الأخطاء من قبل المصممين. سيتم استعادة المظهر الافتراضي تلقائيًا بعد قليل. مسار ملف الثيم الحالي: "</string>
@@ -592,7 +607,7 @@
     <string name="format_month_day_lunar_calendar_month_day_desc">%2$s %1$s، التاريخ حسب التقويم الصيني التقليدي: %3$s. العطلة: %4$s</string>
     <string name="format_month_day_style1">d/MMM</string>
     <string name="format_month_day_style2">M/d</string>
-    <string name="format_month_day_week">dd MMM، EEE</string>
+    <string name="format_month_day_week">EEE، dd MMM</string>
     <string name="format_month_day_week_desc">%3$s، %2$s %1$s</string>
     <string name="format_month_day_week_lunar_calendar_month_day_desc">%3$s، %2$s %1$s. التاريخ حسب التقويم الصيني التقليدي: %4$s</string>
     <string name="format_month_day_week_solar_desc">%3$s، %2$s %1$s. العطلة: %4$s</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">الجمعة</string>
     <string name="function_introduction">المقدمة</string>
     <string name="gallery">المعرض</string>
+    <string name="generation_time">سيستغرق هذا حوالي %d ثواني</string>
     <string name="get_more_times">الحصول على المزيد</string>
     <string name="get_points">احصل على نقاط %1$s</string>
     <string name="go_login">تسجيل الدخول</string>
     <string name="go_upgrade_push">تحديث</string>
+    <string name="group_photo_all_images_invalid">الصور المختارة للوجه والخلفية لا تفي بالمتطلبات. جرب صورًا أخرى.</string>
+    <string name="group_photo_bg_image_invalid">تخالف هذه الصورة إرشاداتنا. جرب صورة أخرى.</string>
+    <string name="group_photo_generation">إنشاء باستخدام AI</string>
+    <string name="group_photo_history_entry">تاريخ الصور الجماعية</string>
+    <string name="group_photo_image_invalid">تخالف هذه الصورة إرشاداتنا. جرب صورة أخرى.</string>
+    <string name="group_photo_image_review_failed">لم تجتز مراجعة الصورة</string>
+    <string name="group_photo_image_verify_failed">لم يتم اجتياز التحقق من الهوية</string>
+    <string name="group_photo_network_error">تحقق من إعدادات الشبكة</string>
+    <string name="group_photo_optional">(اختياري)</string>
+    <string name="group_photo_required">(مطلوب)</string>
+    <string name="group_photo_result_description">ارفع الصور لإنشاء صورة جماعية مخصصة باستخدام AI.</string>
+    <string name="group_photo_sensitive_content_detected">تم الكشف عن محتوى حساس في الصورة. حاول استخدام صورة أخرى.</string>
+    <string name="group_photo_template_section">قوالب الصور الجماعية</string>
+    <string name="group_photo_title">صورة AI جماعية</string>
     <string name="have_no_pay_method_toast">لم يتم العثور على طريقة الدفع</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s ،%2$s</string>
     <string name="health_chart_calories_unit">السعرات</string>
@@ -645,7 +675,7 @@
     <string name="in_progress">قيد التقدم</string>
     <string name="in_the_end">لا يوجد المزيد من العناصر لعرضها</string>
     <string name="incompatible_dialog_cancel">عدم التعيين</string>
-    <string name="incompatible_dialog_message">لا يتوافق هذا الثيم مع أصدار نظام جهازك. قد لا تعمل بعض ميزات التظام بشكل طبيعي إذا قمت بتعيين هذا الثيم.</string>
+    <string name="incompatible_dialog_message">لا يتوافق هذا الثيم مع إصدار نظام جهازك. قد لا تعمل بعض ميزات النظام بشكل طبيعي إذا قمت بتعيين هذا الثيم.</string>
     <string name="incompatible_dialog_message_v2">هذا المظهر غير متوافق تمامًا مع إصدار النظام هذا بعد. قد لا تعمل بعض الصفحات بشكل صحيح.</string>
     <string name="incompatible_dialog_ok">فهمت</string>
     <string name="incompatible_dialog_title">مشاكل التوافق</string>
@@ -1093,7 +1123,7 @@ mm"</string>
     <string name="online_precust_abstract">الملخص</string>
     <string name="online_precust_animal">حيوان</string>
     <string name="online_precust_building">مبنى</string>
-    <string name="online_precust_creative">أبداع</string>
+    <string name="online_precust_creative">إبداع</string>
     <string name="online_precust_hatsune">Hatsune</string>
     <string name="online_precust_lifestyle">نمط الحياة</string>
     <string name="online_precust_museum">المتحف البريطاني</string>
@@ -1120,7 +1150,7 @@ mm"</string>
     <string name="payment_data_move_tips">سيتم نقل معلومات حسابك إلى الخوادم في منطقتك وفقا لسياسات الخصوصية الخاصة بنا. قد يحدث فقدان للبيانات أثناء الترحيل.</string>
     <string name="payment_instructions"><Data>بإكمال الدفع، فإنك توافق على &lt;a href=\"%1$s\">سياسة الشراء داخل التطبيق&lt;/a>.</Data></string>
     <string name="payment_method">طرق الدفع</string>
-    <string name="permission_desc">لحفظ الثيماترالتي تم تنزيلها والعناصر الأخرى</string>
+    <string name="permission_desc">لحفظ الثيمات التي تم تنزيلها والعناصر الأخرى</string>
     <string name="permission_pop_desc">لتغيير إعدادات التفضيلات المخصصة أو حفظ العناصر التي تم تنزيلها، اسمح أولاً للثيمات بالوصول إلى مساحة التخزين.</string>
     <string name="permission_pop_title">الأذونات مطلوبة</string>
     <string name="permission_summary">أذونات إلزامية (تستخدم لخدمات والوظائف الأساسية للتطبيق)</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">إذا غادرت الآن، فلن تكتمل عملية الدفع. هل مازلت ترغب في المتابعة؟</string>
     <string name="peyment_pay_now_btn">دفع</string>
     <string name="peyment_theme_detail_buy_btn">شراء %1s</string>
+    <string name="phone_case_ensure_clear_case">تأكد من أن الصورة المختارة تُظهر غطاء الهاتف بوضوح.</string>
+    <string name="phone_case_select_from_album">المعرض</string>
+    <string name="phone_case_select_photo">حدد الصورة</string>
+    <string name="phone_case_take_photo">الكاميرا</string>
     <string name="phone_ringtone">نغمة الرنين</string>
     <string name="picker_more_theme">افتح شاشة القفل لفتح الثيمات</string>
     <string name="please_input_signature">أدخل توقيعك</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">هل لديك أسئلة حول نقاطك؟</string>
     <string name="points_detail_reward_download_desc">مكافأة تنزيل التطبيق</string>
     <string name="points_detail_reward_video_desc">مكافأة لمشاهدة الفيديو</string>
+    <string name="points_exchange_current_points_label">النقاط الحالية: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">جميع مهام اليوم منجزة. عُد غدًا!</string>
+    <string name="points_exchange_permanent_desc">دائم</string>
+    <string name="points_exchange_shortage_desc">%1$s يلزم %2$d إضافية</string>
     <string name="points_insufficient">لا توجد نقاط كافية</string>
     <string name="points_mall_activity_rules">التفاصيل</string>
     <string name="points_mall_my_points_label">نقاطي</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">تخزين الملفات والوصول إليها على جهازك</string>
     <string name="read_write_file_a">الوصول إلى الملفات والصور المخزنة على جهازك والسماح بحفظها (لتخزين المحتوى الذي تم تنزيله)</string>
     <string name="rear_ai_app_pic_count_limit_toast">حدد ما يصل إلى %d صور</string>
-    <string name="rear_ai_app_upper_limit_toast">لا يمكن إضافة المزيد من التطبيقات. احذف بعض التطبيقات ثم حاول مرة أخرى.</string>
+    <string name="rear_ai_app_upper_limit_toast">لا يمكن إضافة المزيد من بطاقات التطبيقات. احذف بعضها وحاول مرة أخرى.</string>
     <string name="rear_edit_abandon">تجاهل التغييرات؟</string>
-    <string name="rear_screen_ai_app">أنشئ تطبيقات خفيفة باستخدام AI</string>
+    <string name="rear_screen_ai_app">تطبيقات GenAI</string>
     <string name="rear_screen_ai_app_add_image">إضافة صورة</string>
     <string name="rear_screen_ai_app_added_list_title">تمت إضافته إلى الشاشة الخلفية</string>
     <string name="rear_screen_ai_app_added_to_screen">تمت إضافته إلى الشاشة الخلفية</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">هل تريد حذف التطبيقات المحددة؟</string>
     <string name="rear_screen_ai_app_delete_failed">تعذر الحذف. حاول مجددا.</string>
     <string name="rear_screen_ai_app_deleted">تم الحذف بنجاح</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">أدخل فكرتك</string>
-    <string name="rear_screen_ai_app_edit_subtitle">أدخل كلمات مفتاحية أو صف فكرتك باستخدام صورة لإنشاء تطبيق بسرعة</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">أدخل فكرتك وصغها ببراعة باستخدام AI للحصول على نتائج أفضل.</string>
+    <string name="rear_screen_ai_app_edit_subtitle">قم بوصف فكرتك باستخدام كلمات مفتاحية لإنشاء تطبيق بسرعة.</string>
     <string name="rear_screen_ai_app_featured_title">المميزات</string>
     <string name="rear_screen_ai_app_generate">إنشاء</string>
     <string name="rear_screen_ai_app_generate_failed">تعذر الإنشاء</string>
-    <string name="rear_screen_ai_app_generate_failed_content">فشل الإنشاء. يرجى إعادة المحاولة.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">تعذر إنشاء بطاقة التطبيق. انتظر دقيقة أو دقيقتين ثم حاول مرة أخرى.</string>
     <string name="rear_screen_ai_app_generating">"جارٍ الإنشاء…
 الوقت التقديري: %1$d–%2$d دقائق"</string>
     <string name="rear_screen_ai_app_item_not_deletable">لا يمكن حذف المهام الجارية</string>
     <string name="rear_screen_ai_app_my_gen_title">من إنشائي</string>
-    <string name="rear_screen_ai_app_notification_completed">تطبيقك الخفيف جاهز</string>
-    <string name="rear_screen_ai_app_notification_generate_content">تطبيق خفيف للشاشة الخلفية</string>
-    <string name="rear_screen_ai_app_notification_generate_title">جارٍ إنشاء التطبيق الخفيف (%1$d-%2$d دقائق)</string>
+    <string name="rear_screen_ai_app_notification_completed">بطاقة تطبيقك جاهزة</string>
+    <string name="rear_screen_ai_app_notification_generate_content">بطاقة التطبيق للرجوع للخلف</string>
+    <string name="rear_screen_ai_app_notification_generate_title">إنشاء بطاقة التطبيق (من %1$d - %2$d دقائق)</string>
     <string name="rear_screen_ai_app_polish">صقل</string>
     <string name="rear_screen_ai_app_polishing">جارٍ الصقل…</string>
     <string name="rear_screen_ai_app_re_edit">حرر مرة أخرى</string>
     <string name="rear_screen_ai_app_remove_confirm_title">هل تريد إزالة التطبيقات المحددة من الشاشة الخلفية؟</string>
     <string name="rear_screen_ai_app_remove_from_screen">إزالة</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">لا يمكن حذف جميع التطبيقات الخفيفة دفعة واحدة</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">لا يمكن حذف جميع بطاقات التطبيقات دفعة واحدة</string>
     <string name="rear_screen_ai_app_review_failed">لم يجتز المراجعة</string>
     <string name="rear_screen_ai_app_review_failed_alert">قم بالتعديل ثم حاول مرة أخرى</string>
     <string name="rear_screen_ai_app_review_pending">قيد المراجعة</string>
@@ -1356,9 +1394,14 @@ mm"</string>
     <string name="rear_screen_ai_app_usage_limit_message">لا يمكن إنشاء المزيد من العناصر اليوم. حاول مرة أخرى غداً.</string>
     <string name="rear_screen_ai_app_usage_limit_title">لا يمكن إنشاء المزيد</string>
     <string name="rear_screen_aod_setting">الشاشة الدائمة</string>
-    <string name="rear_screen_aod_setting_title">العرض الدائم على الشاشة الخلفية (AOD)</string>
+    <string name="rear_screen_aod_setting_title">شاشة العرض الخلفية الدائمة (AOD)</string>
     <string name="rear_screen_apply_fail">تعذر التعيين</string>
     <string name="rear_screen_brightness_adjustment">سطوع الشاشة الخلفية</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">لقد استخدمت %d من الوقت مجانًا. إذا حذفت هذا العنصر، فلن تتم استعادته.</string>
+    <string name="rear_screen_delete_confirm_message">سيتم حذف العناصر المحذوفة من جميع أجهزتك ومن السحابة.</string>
+    <string name="rear_screen_delete_confirm_title">هل تريد حذف التطبيقات المحددة؟</string>
+    <string name="rear_screen_demo_device_unsupported">هذه الميزة غير مدعومة على الأجهزة التجريبية.</string>
+    <string name="rear_screen_device_untrusted">تحقق من هذا الجهاز لتتمكن من استخدام هذه الميزة</string>
     <string name="rear_screen_edit_color_hsl_title">تخصيص اللون</string>
     <string name="rear_screen_edit_color_hue">تدرج اللون</string>
     <string name="rear_screen_edit_color_lightness">السطوع</string>
@@ -1366,21 +1409,27 @@ mm"</string>
     <string name="rear_screen_edit_title_color">اللون</string>
     <string name="rear_screen_edit_title_font_size">حجم الخط</string>
     <string name="rear_screen_edit_title_font_thickness">سمك الخط</string>
+    <string name="rear_screen_free_usage_limit_title">لا يمكن إنشاء المزيد</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">يمكنك استخدام الميزة مجانًا مرة أخرى في %1$d/%2$d</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">يمكنك إنشاء حساب مجاني %d من الشهر التالي.</string>
     <string name="rear_screen_list_title">الشاشة الخلفية</string>
     <string name="rear_screen_more_suggestion">مزيد</string>
-    <string name="rear_screen_notice">إشعارات العرض الخلفي</string>
+    <string name="rear_screen_notice">إشعارات شاشة العرض الخلفية</string>
     <string name="rear_screen_pocket_musician">عازف الجيب</string>
     <string name="rear_screen_screenshot">لقطة شاشة للشاشة الخلفية</string>
-    <string name="rear_screen_service_assistant">إدارة الشاشة الخلفية</string>
-    <string name="rear_screen_settings_entry_widget">التطبيقات الخفيفة</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">تم إنشاؤه باستخدام AI</string>
-    <string name="rear_screen_settings_entry_widget_mine">تطبيقاتي الخفيفة</string>
-    <string name="rear_screen_settings_entry_widget_store">متجر التطبيقات الخفيفة</string>
-    <string name="rear_screen_smart_display_description">عند استخدام الشاشة الأمامية، ستنطفئ الشاشة الخلفية تلقائيًا بعد فترة لتوفير الطاقة.</string>
+    <string name="rear_screen_service_assistant">إدارة شاشة العرض الخلفية</string>
+    <string name="rear_screen_settings_entry_widget">بطاقات التطبيقات</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">تطبيقات GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">بطاقات تطبيقي</string>
+    <string name="rear_screen_settings_entry_widget_store">متجر بطاقات التطبيقات</string>
+    <string name="rear_screen_smart_display_description">عند استخدام الشاشة الأمامية، ستنطفئ الشاشة الخلفية تلقائياً بعد فترة لتوفير الطاقة.</string>
     <string name="rear_screen_smart_display_title">شاشة ذكية</string>
+    <string name="rear_screen_stop_generate_confirm_message">لقد أنشأت العنصر %d مجانًا. إذا توقفت الآن، فلن يتم استعادته.</string>
+    <string name="rear_screen_stop_generate_confirm_title">توقف عن التوليد؟</string>
     <string name="rear_screen_sunlight_mode">وضع ضوء الشمس</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">ضبط السطوع لتعزيز الإضاءة المحيطة لمنع الشاشة من أن تصبح مظلمة</string>
-    <string name="rear_screen_template_upper_limit">لا يمكن إضافة المزيد. احذف أحدها من الإعدادات > الشاشة الخلفية وحاول مرة أخرى.</string>
+    <string name="rear_screen_template_upper_limit">لا يمكن إضافة المزيد. احذف عنصراً واحداً من \"الإعدادات > الشاشة الخلفية\" وحاول مرة أخرى.</string>
+    <string name="rear_screen_unsupported_tip">تعذر استخدام هذه الميزة</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">المعرض</string>
     <string name="rear_screen_wallpaper_empty">بدون</string>
@@ -1396,7 +1445,7 @@ mm"</string>
     <string name="redemption_required_points_label">النقاط المطلوبة</string>
     <string name="redemption_success_tips">تم الاستبدال بنجاح</string>
     <string name="redemption_theme">استعادة الثيمات</string>
-    <string name="refresh_footer_all_loaded">هذا كل شئ حتى الان.</string>
+    <string name="refresh_footer_all_loaded">هذا كل شيء حتى الآن</string>
     <string name="refresh_footer_failed">تعذر تحميل المعلومات</string>
     <string name="refresh_footer_finish">تم التحميل بنجاح</string>
     <string name="refresh_footer_loading">لحظة من فضلك…</string>
@@ -1611,7 +1660,7 @@ mm"</string>
     <string name="reward_task_go_to_complete">ساعة</string>
     <string name="rewarded_ad_load_failed">تعذر تحميل الفيديو. حاول مجددا.</string>
     <string name="rewarded_ad_loading_toast">جار تحميل الفيديو…</string>
-    <string name="rewarded_ad_no_ad_download">لم اتمكن من تشغيل الإعلان. يمكنك تنزيل هذا العنصر الآن!</string>
+    <string name="rewarded_ad_no_ad_download">لم أتمكن من تشغيل الإعلان. يمكنك تنزيل هذا العنصر الآن!</string>
     <string name="rewarded_ad_pop_des">يمنحك مشاهدة الفيديوهات الإعلانية تنزيل الثيمات المميزة ومكافأة مصممينا. شاهد الآن؟</string>
     <string name="rewarded_ad_pop_des_for_lw">يمنحك مشاهدة الفيديوهات الإعلانية تنزيل خلفيات شاشة متحركة ومكافأة مصممينا. مشاهدة الآن؟</string>
     <string name="rewarded_ad_pop_ok">مشاهدة</string>
@@ -1619,7 +1668,7 @@ mm"</string>
     <string name="rewarded_ad_watch_again_pop">شاهد الفيديو للنهاية للحصول على سمة مميزة. مشاهدة الآن؟</string>
     <string name="rewarded_ad_watch_again_pop_for_lw">شاهد الفيديو للنهاية للحصول على هذه الخلفية. مشاهدة الآن؟</string>
     <string name="ringtone_agreement_message">قبل استخدامك نغمات الرنين من الثيمات، اقرأ ووافق على &lt;a href=\"%1$s\">اتفاقية المستخدم&lt;/a> و &lt;a href=\"%2$s\">سياسة الخصوصية&lt;/a> لدينا.</string>
-    <string name="ringtone_preset">نغمات مثبته</string>
+    <string name="ringtone_preset">نغمات مثبتة</string>
     <string name="ringtone_set_success">تم التعيين بنجاح</string>
     <string name="safemode_clear_cache_btn_text">مسح الذاكرة المؤقتة</string>
     <string name="safemode_clear_cache_tip">هل تريد مسح ذاكرة التخزين المؤقت لهذا التطبيق الآن؟</string>
@@ -1664,7 +1713,7 @@ mm"</string>
     <string name="share_save_to_photo">حفظ إلى المعرض</string>
     <string name="shortcut_add">أضف</string>
     <string name="shortcut_cancel">لا شكراً</string>
-    <string name="shortcut_message">إضافة إختصار في الشاشة الرئيسية!</string>
+    <string name="shortcut_message">إضافة اختصار في الشاشة الرئيسية!</string>
     <string name="shortcut_show_tip">عدم الإظهار مرة أخرى</string>
     <string name="shortcut_title">هل أعجبتك خلفيات الشاشة الخاصة بنا؟</string>
     <string name="show_detail_dialog_content">يتضمن هذا الثيم أيقونات وخلفيات للشاشة الرئيسية وشاشة القفل، وغيرها. يمكنك معاينة هذا الثيم أو تجربته أو شراؤه من صفحة التفاصيل.</string>
@@ -1690,8 +1739,10 @@ mm"</string>
     <string name="status_purchased">تم شراؤها</string>
     <string name="status_redeemed">تم الاسترداد</string>
     <string name="still_apply">تطبيق</string>
+    <string name="stop">إيقاف</string>
+    <string name="stop_generation">توقف</string>
     <string name="storage_file">لحفظ العناصر التي تم تنزيلها</string>
-    <string name="submission_successfully">تم الارسال بنجاح</string>
+    <string name="submission_successfully">تم الإرسال بنجاح</string>
     <string name="subscription_service_shutdown_tip">لن يتم عرض الخلفيات التي تم الاشتراك فيها لأنك تستخدم خدمة أخرى. يمكنك تعيين خلفية تم الاشتراك فيها مرة أخرى.</string>
     <string name="successfully_applied_wallpaper_tip">تم تعيين الخلفية بنجاح</string>
     <string name="summary_collapsed_preference_list">%1$s، %2$s</string>
@@ -1725,6 +1776,7 @@ mm"</string>
     <string name="tab">علامة تبويب</string>
     <string name="talkback_contact_preview_image">معاينة جهات الاتصال</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">الصورة</string>
     <string name="talkback_launcher_preview_image">معاينة الشاشة الرئيسية</string>
     <string name="talkback_live_preview_image">معاينة مباشرة</string>
     <string name="talkback_lockscreen_preview_image">معاينة شاشة القفل</string>

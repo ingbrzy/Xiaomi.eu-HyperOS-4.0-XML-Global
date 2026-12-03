@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">中断</string>
     <string name="appcirculate_alert_busy_text">他のデバイスがファイルを転送しているようです。転送を中断して続けますか？</string>
     <string name="appcirculate_alert_busy_title">転送を中断</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">アイテムを転送中です。数分待ってからもう一度お試しください。</string>
     <string name="appcirculate_fragment_circulate_app_content_description">プレビュー：%1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">オンにする</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">ヘルプを表示</string>
@@ -117,6 +117,7 @@
     <string name="bottomsheet_action_expand_halfway">下半分を展開</string>
     <string name="bottomsheet_drag_handle_clicked">ドラッグ ハンドルをダブルタップしました</string>
     <string name="bottomsheet_drag_handle_content_description">ドラッグ ハンドル</string>
+    <string name="btn_exit_send">終了</string>
     <string name="button_cancel">キャンセル</string>
     <string name="button_confirm">選択</string>
     <string name="calendar_date_picker_a11y_next_month">翌月に変更</string>
@@ -197,7 +198,12 @@
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">AC</string>
     <string name="car_device_camera_name">%1$s のフロントカメラ</string>
+    <string name="car_seat_adjust_position">前後調整</string>
+    <string name="car_seat_adjust_recline">リクライニング</string>
     <string name="car_seat_can_not_use">利用できません</string>
+    <string name="car_seat_control_unavailable">シートコントロールは利用できません</string>
+    <string name="car_seat_tab_heating_vent">クライメート</string>
+    <string name="car_seat_tab_massage">マッサージ</string>
     <string name="cast_ad_label">広告</string>
     <string name="cast_auth_count_down">キャストを開始するには、\"%1$s\"のコードを入力してください (%2$d秒)</string>
     <string name="cast_auth_title">コードを入力</string>
@@ -272,6 +278,12 @@
     <string name="circulate_card_audio_change_phone_title">スマートフォンオーディオに切り替える</string>
     <string name="circulate_card_audio_playing_pad_title">タブレットオーディオを使用</string>
     <string name="circulate_card_audio_playing_phone_title">スマートフォンオーディオを使用</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">コントロールエリアをタップして確認</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">スワイプして上下左右に操作</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">タップして確認</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">コントロールエリアをスワイプして切り替え</string>
     <string name="circulate_card_disconnect">切断</string>
     <string name="circulate_card_loading_title_audio_stereo">ステレオシステム</string>
     <string name="circulate_card_loading_title_band">バンド</string>
@@ -309,6 +321,9 @@
     <string name="circulate_card_sticker_control_contentDescription">コントロールパネル。ここから終了できます。</string>
     <string name="circulate_card_sticker_dressing_equipment">デバイスをカスタマイズ</string>
     <string name="circulate_card_sticker_expend_contentDescription">カスタマイズされたデバイスを表示</string>
+    <string name="circulate_card_sticker_input_alert_cancel">キャンセル</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">同期入力</string>
     <string name="circulate_card_sticker_no">ステッカーなし</string>
     <string name="circulate_card_sticker_remote_control">テレビのリモコン</string>
     <string name="circulate_card_sticker_remote_control_bottom">下</string>
@@ -336,6 +351,10 @@
     <string name="circulate_card_tv_gesture_return">戻る</string>
     <string name="circulate_card_tv_gesture_slide">スライドしてカーソルを移動します</string>
     <string name="circulate_card_tv_gesture_slide_title">スライドしてコントロール</string>
+    <string name="circulate_card_tv_keyboard_no_focus">テレビが検索状態になっていません</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">テレビのホームページで検索ボックスを開き、もう一度お試しください。</string>
+    <string name="circulate_card_tv_keyboard_unavailable">同期入力は現在利用できません</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">後でもう一度お試しください。</string>
     <string name="circulate_card_tv_my_app">その他のアプリ</string>
     <string name="circulate_card_tv_notes_button_cancel">キャンセル</string>
     <string name="circulate_card_tv_notes_button_confirm">送信</string>
@@ -381,7 +400,6 @@
     <string name="circulate_cta_premission_storage_title">ストレージへのアクセスとアイテムの保存</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">接続されたデバイス間でデータを転送するため</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">WLAN 経由でアイテムの転送やデバイスの接続を行うため</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">プライバシーに関する声明</string>
     <string name="circulate_cta_user_agreement">続ける前に、&lt;txt href=\"%1$s\">利用規約&lt;/txt>と&lt;txt href=\"%2$s\">プライバシーポリシー&lt;/txt>を読んで同意してください。</string>
     <string name="circulate_device_control_button_description">Xiaomi Smart Hub からデバイスコントロールに切り替える</string>
@@ -548,8 +566,7 @@ Xiaomi アカウントにサインインしてください"</string>
     <string name="circulate_ringfind_title">サウンドを再生</string>
     <string name="circulate_ringfind_title_stop">サウンドの再生を停止</string>
     <string name="circulate_sound_group_title">スピーカーグループ</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">%1$s から</string>
     <string name="circulate_sport_device_find_band">このバンドを探す</string>
     <string name="circulate_sport_device_find_start">このデバイスを検索しています…</string>
     <string name="circulate_sport_device_find_start_failed">このデバイスが見つかりませんでした。もう一度お試しください。</string>
@@ -1393,6 +1410,9 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="mtrl_picker_toggle_to_year_selection">タップすると年表示に切り替わります</string>
     <string name="mtrl_timepicker_cancel">キャンセル</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">[設定] > [相互接続性] > [Xiaomi Share] でタッチして共有をオンにして、もう一度お試しください。</string>
+    <string name="near_share_cta_dialog_positive_button_text">了解</string>
+    <string name="near_share_cta_dialog_title">接続できませんでした</string>
     <string name="nearby_device">利用可能なデバイス</string>
     <string name="nfc_connect_failed_toast">キャストできませんでした。もう一度お試しください。</string>
     <string name="night">夜</string>
@@ -1451,6 +1471,9 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="notify_wifiap_dialog_negative">了解</string>
     <string name="notify_wifiap_dialog_title">ネットワークを構成</string>
     <string name="ok_button">了解</string>
+    <string name="onehop_car_reject_tips">車両ネットワークシステムのサービス利用規約に同意していません。メイン画面で承認を完了し、もう一度お試しください。</string>
+    <string name="onehop_connected_fail">接続できませんでした</string>
+    <string name="onehop_connecting_tips">車両のホットスポットに接続中…</string>
     <string name="onehop_mirror_guide_message_button">了解</string>
     <string name="onehop_mirror_guide_message_text_1">ワンタップでスマートフォンのディスプレイをパソコンにキャストします。</string>
     <string name="onehop_mirror_guide_message_text_2">ギャラリーまたはファイルマネージャーから写真、ビデオ、その他のファイルを選択し、パソコンに転送します。</string>
@@ -1647,6 +1670,8 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="permission_allowed">許可済み</string>
     <string name="permission_label_access_app_meta">デバイス間でアプリを使用する際のアプリ情報へのアクセス</string>
     <string name="permission_uballowed">未付与</string>
+    <string name="phone_car_upgrade_notification_content_system">バージョン %1$s が利用可能になりました</string>
+    <string name="phone_car_upgrade_notification_title">Xiaomi EV 相互接続性アプリのアップデートが利用可能です</string>
     <string name="picker_view_description">クロスデバイスカメラ。カード内をタップすると、付近のデバイスのカメラを選択できます。</string>
     <string name="picker_view_outside_description">タップしてこのカードを閉じます。</string>
     <string name="pin_device_header">ピン留めされたデバイス</string>
@@ -1886,6 +1911,8 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="talkback_stream_resume">再開ボタン</string>
     <string name="talkback_stream_stop">停止ボタンです。タップすると撮影が停止します。</string>
     <string name="talkback_stream_switch">前面カメラと背面カメラを切り替える</string>
+    <string name="taptop_toast_not_support">車両との接続を解除して、もう一度お試しください</string>
+    <string name="taptop_toast_relayed">音声が車両に転送されました</string>
     <string name="temperature_warning_dialog_message">このデバイスは発熱しています。カメラフィードを共有する前に、デバイスの温度が下がるまでお待ちください。</string>
     <string name="temperature_warning_dialog_positive_button">了解</string>
     <string name="temperature_warning_dialog_title">クロスデバイスカメラが使用できません</string>
@@ -1943,7 +1970,7 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="title_update">Mi キャンバスをアップデート</string>
     <string name="to_login">サインイン</string>
     <string name="toast_confirm_network">セットアップを完了できませんでした。このデバイスがネットワークに接続されていることを確認してください。</string>
-    <string name="toast_copy_auth_message_finish">正常にコピーされました</string>
+    <string name="toast_copy_auth_message_finish">コピーしました</string>
     <string name="toast_guide_show_more">もっと詳しく知る</string>
     <string name="toast_guide_title">新機能についてはこちらをご覧ください</string>
     <string name="toast_invisible_mode">シークレットモードになっています。キャストは使用できません。</string>
@@ -1997,7 +2024,7 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="upgrade_error_no_enough_space_before_download">ストレージ容量が不足しています。ストレージ容量を解放してもう一度お試しください。</string>
     <string name="upgrade_help_menu">ヘルプ</string>
     <string name="upgrade_help_title">アップデートに関するヘルプ</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">アップデート内容</string>
     <string name="upgrade_login_dialog_message">Xiaomi アカウントにサインインすると、接続済みのデバイスを表示できるようになります。</string>
     <string name="upgrade_login_dialog_sure">サインイン</string>
     <string name="upgrade_login_dialog_title">Xiaomi アカウントにサインイン</string>
@@ -2011,7 +2038,7 @@ Miracast をオンにする必要がある場合は、[MENU] ボタンを押し�
     <string name="upgrade_start">アップデート</string>
     <string name="upgrade_start_all">アップデート</string>
     <string name="upgrade_title">接続済みのデバイスをアップデート</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">インストールは中断できません</string>
     <string name="upgrade_toast_login_error">設定で「タイムゾーンを自動設定」をオンにして、もう一度お試しください</string>
     <string name="upgrade_toast_no_wifi">接続できませんでした</string>
     <string name="upgrade_tv_device_tip">* Xiaomi TVが提供するアップデートです。</string>

@@ -245,8 +245,8 @@
     <string name="enable_find_device_success">Znajdź urządzenie wł.</string>
     <string name="enable_micloud">Zaloguj się, aby korzystać z Chmury Xiaomi</string>
     <string name="enable_sync_setting_title">Konfigurowanie usług w chmurze…</string>
-    <string name="eras_ad">n.e</string>
-    <string name="eras_bc">p.n.e</string>
+    <string name="eras_ad">CE</string>
+    <string name="eras_bc">BCE</string>
     <string name="error_canceled">Anulowano</string>
     <string name="error_credential_fail">Błąd kodu dostępu</string>
     <string name="error_data_in_transfer">Synchronizacja zakończy się w ciągu %s godzin.</string>
@@ -276,6 +276,7 @@
     <string name="find_device_dspt_provision_2">i.mi.com</string>
     <string name="find_device_dspt_provision_2_int">www.mi.com/micloud</string>
     <string name="find_device_gdpr_prompt">Aktywacja funkcji „Znajdź urządzenie” jest równoznaczna z akceptacją <a href="app://com.miui.cloudservice.gdpr.license"><u>Polityki Prywatności Chmury Xiaomi</u></a>. Aby wycofać akceptację Polityki Prywatności, wyłącz wspomnianą funkcję.</string>
+    <string name="find_device_icp_record_text">Numer rejestracji ICP: 京ICP备10046444号-73A</string>
     <string name="find_device_operation_failure_rpc">Nie udało się wykonać operacji ze względu na błąd RPC.</string>
     <string name="find_device_permissions_footer">Dotknij \"Przyznaj\", aby nadać uprawnienia, które wybrałeś.</string>
     <string name="find_device_permissions_header">Witamy w Znajdź urządzenie! Aplikacja umożliwia lokalizowanie, śledzenie i blokowanie zagubionego urządzenia. Możesz także anonimowo pomóc innym użytkownikom zlokalizować ich urządzenia Xiaomi. Oto uprawnienia potrzebne do prawidłowego działania aplikacji:</string>
@@ -296,23 +297,24 @@ Możesz także anonimowo pomóc innym użytkownikom zlokalizować ich urządzeni
     <string name="find_permission_sms_title">Wyślij SMS</string>
     <string name="finddevice_miservice_notification_content">Zablokuj urządzenie zdalnie, jeśli zostanie zgubione</string>
     <string name="finddevice_miservice_notification_title">Włącz Znajdź urządzenie</string>
+    <string name="fmt_calendar_date_picker_header_date">d.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
     <string name="fmt_date_long_month">MMMM</string>
     <string name="fmt_date_long_month_day">d MMMM</string>
     <string name="fmt_date_long_year_month">MMMM yyyy</string>
-    <string name="fmt_date_long_year_month_day">d MMMM, yyyy</string>
+    <string name="fmt_date_long_year_month_day">d MMMM yyyy</string>
     <string name="fmt_date_numeric_day">d</string>
     <string name="fmt_date_numeric_month">M</string>
     <string name="fmt_date_numeric_month_day">d.MM</string>
     <string name="fmt_date_numeric_year">yyyy</string>
-    <string name="fmt_date_numeric_year_month">M.yyyy</string>
+    <string name="fmt_date_numeric_year_month">MM.yyyy</string>
     <string name="fmt_date_numeric_year_month_day">d.MM.yyyy</string>
     <string name="fmt_date_short_month">MMM</string>
     <string name="fmt_date_short_month_day">d MMM</string>
     <string name="fmt_date_short_year_month">MMM yyyy</string>
-    <string name="fmt_date_short_year_month_day">d MMM, yyyy</string>
+    <string name="fmt_date_short_year_month_day">d MMM yyyy</string>
     <string name="fmt_date_time">D T</string>
     <string name="fmt_date_time_timezone">D T z</string>
     <string name="fmt_date_timezone">D z</string>
@@ -554,6 +556,7 @@ Możesz także anonimowo pomóc innym użytkownikom zlokalizować ich urządzeni
     <string name="micloud_find_device_verify_close">Wyłącz funkcję Znajdź urządzenie</string>
     <string name="micloud_find_device_verify_fail">Nie udało się aktywować funkcji Znajdź urządzenie</string>
     <string name="micloud_find_device_verify_progress">Wznawianie funkcji Znajdź urządzenie…</string>
+    <string name="micloud_icp_record_text">Numer rejestracji ICP: 京ICP备10046444号-40A</string>
     <string name="micloud_label_name_browser">Przeglądarka</string>
     <string name="micloud_label_name_call_logs">Historia połączeń</string>
     <string name="micloud_label_name_cloud_sync">Synchronizacja z chmurą</string>
@@ -1062,6 +1065,7 @@ Informacje o lokalizacji mogą nie zostać zgłoszone, gdy połączenie sieciowe
     <string name="share_sdk_resend_invitation_times_exceed">Za dużo wysłanych zaproszeń. Spróbuj ponownie za 24 godziny.</string>
     <string name="share_sdk_search_hint">Numer telefonu/ID konta Xiaomi</string>
     <string name="share_sdk_search_online">Wyszukaj %1$s online</string>
+    <string name="share_sdk_search_online_title">Wyszukaj w sieci</string>
     <string name="share_sdk_share_entrance_title">Dodaj członków</string>
     <string name="share_sdk_suggest_member_pref_summary">Algorytm rekomendacji dostarczony przez Chmurę Xiaomi</string>
     <string name="share_sdk_suggest_member_title">Polecane osoby</string>
@@ -1144,8 +1148,8 @@ Informacje o lokalizacji mogą nie zostać zgłoszone, gdy połączenie sieciowe
     <string name="thursday_short">Czw.</string>
     <string name="thursday_shortest">Czw.</string>
     <string name="time_picker_dialog_title">Ustaw czas</string>
-    <string name="time_picker_label_hour">G</string>
-    <string name="time_picker_label_minute">M</string>
+    <string name="time_picker_label_hour">godz.</string>
+    <string name="time_picker_label_minute">min</string>
     <string name="tip_short_cut_added_success">Utworzono pomyślnie</string>
     <string name="tip_short_cut_already_added">Utworzono</string>
     <string name="title_reg">Utwórz konto Xiaomi</string>

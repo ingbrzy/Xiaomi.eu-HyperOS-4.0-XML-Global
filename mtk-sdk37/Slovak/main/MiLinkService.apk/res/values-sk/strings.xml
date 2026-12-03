@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Prerušiť</string>
     <string name="appcirculate_alert_busy_text">Zdá sa, že druhé zariadenie práve prenáša súbory. Prerušiť prenos a pokračovať?</string>
     <string name="appcirculate_alert_busy_title">Prerušiť prenos</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Prenášanie položiek. Počkajte minútu alebo dve a skúste to znova.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Náhľad: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Zapnúť</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Zobraziť pomoc</string>
@@ -117,6 +117,7 @@ vaše zariadenia?"</string>
     <string name="bottomsheet_action_expand_halfway">Rozbaliť napoly</string>
     <string name="bottomsheet_drag_handle_clicked">Dvojité klepnutie na presúvadlo</string>
     <string name="bottomsheet_drag_handle_content_description">Presúvadlo</string>
+    <string name="btn_exit_send">Koniec</string>
     <string name="button_cancel">Zrušiť</string>
     <string name="button_confirm">Vybrať</string>
     <string name="calendar_date_picker_a11y_next_month">Ďalší mesiac</string>
@@ -197,7 +198,12 @@ vaše zariadenia?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">Klimatizácia</string>
     <string name="car_device_camera_name">Predný fotoaparát zariadenia %1$s</string>
+    <string name="car_seat_adjust_position">Posunúť dopredu/dozadu</string>
+    <string name="car_seat_adjust_recline">Sklopiť</string>
     <string name="car_seat_can_not_use">Nedostupné</string>
+    <string name="car_seat_control_unavailable">Ovládacie prvky sedadiel nie sú k dispozícii</string>
+    <string name="car_seat_tab_heating_vent">Klíma</string>
+    <string name="car_seat_tab_massage">Masáž</string>
     <string name="cast_ad_label">Reklama</string>
     <string name="cast_auth_count_down">Pre spustenie prenosu zadajte kód zo zariadenia \"%1$s\" (%2$d sek.)</string>
     <string name="cast_auth_title">Zadajte kód</string>
@@ -272,6 +278,12 @@ vaše zariadenia?"</string>
     <string name="circulate_card_audio_change_phone_title">Prejsť na zvuk telefónu</string>
     <string name="circulate_card_audio_playing_pad_title">Používanie zvuku na tablete</string>
     <string name="circulate_card_audio_playing_phone_title">Používanie zvuku na telefóne</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Pre potvrdenie ťuknite na ovládaciu plochu</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Pre ovládanie potiahnite prstom nahor, nadol, doľava alebo doprava</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Ťuknite pre potvrdenie</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Pre prepnutie potiahnite prstom po ovládacej ploche</string>
     <string name="circulate_card_disconnect">Odpojiť</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereo systém</string>
     <string name="circulate_card_loading_title_band">Náramok</string>
@@ -309,6 +321,9 @@ pre zrkadlenie obrazovky tabletu"</string>
     <string name="circulate_card_sticker_control_contentDescription">Ovládací panel. Môžete z tohto miesta odísť.</string>
     <string name="circulate_card_sticker_dressing_equipment">Prispôsobiť zariadenie</string>
     <string name="circulate_card_sticker_expend_contentDescription">Zobraziť prispôsobené zariadenia</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Zrušiť</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Synchronizovať vstup</string>
     <string name="circulate_card_sticker_no">Žiadne nálepky</string>
     <string name="circulate_card_sticker_remote_control">Ďiaľkový ovládač</string>
     <string name="circulate_card_sticker_remote_control_bottom">Nadol</string>
@@ -336,6 +351,10 @@ pre zrkadlenie obrazovky tabletu"</string>
     <string name="circulate_card_tv_gesture_return">Späť</string>
     <string name="circulate_card_tv_gesture_slide">Potiahnutím presuňte kurzor</string>
     <string name="circulate_card_tv_gesture_slide_title">Potiahnite pre ovládanie</string>
+    <string name="circulate_card_tv_keyboard_no_focus">Televízia sa nedostala do režimu vyhľadávania</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Otvorte vyhľadávacie pole na domovskej stránke televízie a postup zopakujte.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Synchronizácia vstupu nie je momentálne k dispozícii</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Skúste to neskôr.</string>
     <string name="circulate_card_tv_my_app">Viac aplikácií</string>
     <string name="circulate_card_tv_notes_button_cancel">Zrušiť</string>
     <string name="circulate_card_tv_notes_button_confirm">Odoslať</string>
@@ -381,7 +400,6 @@ pre zrkadlenie obrazovky tabletu"</string>
     <string name="circulate_cta_premission_storage_title">Prístup a ukladanie položiek na úložisko</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Na prenos údajov medzi pripojenými zariadeniami</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Na prenos položiek a pripojenie zariadení cez WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Prehlásenie o ochrane súkromia</string>
     <string name="circulate_cta_user_agreement">Pred pokračovaním si prečítajte a vyjadrite súhlas s našimi zmluvami &lt;txt href=\"%1$s\">Podmienky používania&lt;/txt> a &lt;txt href=\"%2$s\">Zásady ochrany osobných údajov&lt;/txt>.</string>
     <string name="circulate_device_control_button_description">Prepnite z rozbočovača Xiaomi Smart Hub na ovládanie zariadenia</string>
@@ -548,8 +566,7 @@ vaše zariadenia?"</string>
     <string name="circulate_ringfind_title">Prehrať zvuk</string>
     <string name="circulate_ringfind_title_stop">Zastaviť prehrávanie zvuku</string>
     <string name="circulate_sound_group_title">Skupina reproduktorov</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Zo zariadenia %1$s</string>
     <string name="circulate_sport_device_find_band">Vyhľadať tento náramok</string>
     <string name="circulate_sport_device_find_start">Vyhľadávanie tohto zariadenia…</string>
     <string name="circulate_sport_device_find_start_failed">Vyhľadanie zariadenia zlyhalo. Skúste to znova.</string>
@@ -1394,6 +1411,9 @@ Poznámka: Po zapnutí funkcií prístupnosti sa zobrazí bežné systémové up
     <string name="mtrl_picker_toggle_to_year_selection">Klepnutím prepnete na zobrazenie jednotlivých rokov</string>
     <string name="mtrl_timepicker_cancel">Zrušiť</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">V nastaveniach zapnite funkciu „Zdieľanie dotykom“ > Prepojenie > Xiaomi Share a skúste to znova.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Rozumiem</string>
+    <string name="near_share_cta_dialog_title">Nepodarilo sa pripojiť</string>
     <string name="nearby_device">Dostupné zariadenia</string>
     <string name="nfc_connect_failed_toast">Prenášanie zlyhalo. Skúste to znovu.</string>
     <string name="night">Večer</string>
@@ -1452,6 +1472,9 @@ Poznámka: Po zapnutí funkcií prístupnosti sa zobrazí bežné systémové up
     <string name="notify_wifiap_dialog_negative">Rozumiem</string>
     <string name="notify_wifiap_dialog_title">Konfigurovať sieť</string>
     <string name="ok_button">Rozumiem</string>
+    <string name="onehop_car_reject_tips">Nesúhlasili ste s Podmienkami služby sieťového pripojenia vozidiel. Vyjadrite súhlas na hlavnom displeji a skúste to znova.</string>
+    <string name="onehop_connected_fail">Nepodarilo sa pripojiť</string>
+    <string name="onehop_connecting_tips">Pripájanie k hotspotu vozidla…</string>
     <string name="onehop_mirror_guide_message_button">Rozumiem</string>
     <string name="onehop_mirror_guide_message_text_1">Prenášajte displej svojho telefónu do počítača jediným kliknutím.</string>
     <string name="onehop_mirror_guide_message_text_2">Vyberte fotografie, videá a ďalšie súbory z Galérie alebo Správcu súborov a preneste ich do svojho počítača.</string>
@@ -1648,6 +1671,8 @@ Poznámka: Po zapnutí funkcií prístupnosti sa zobrazí bežné systémové up
     <string name="permission_allowed">Udelené</string>
     <string name="permission_label_access_app_meta">Prístup k informáciám o aplikácii pri používaní aplikácií naprieč zariadeniami</string>
     <string name="permission_uballowed">Neudelené</string>
+    <string name="phone_car_upgrade_notification_content_system">Verzia %1$s je teraz k dispozícii</string>
+    <string name="phone_car_upgrade_notification_title">Dostupné aktualizácie pre aplikácie prepojenia Xiaomi EV</string>
     <string name="picker_view_description">Kamera pre viacero zariadení. Ťuknutím do vnútra karty môžete vybrať fotoaparáty v zariadeniach v okolí.</string>
     <string name="picker_view_outside_description">Ťuknite na položku pre zatvorenie tejto karty.</string>
     <string name="pin_device_header">Pripnuté zariadenia</string>
@@ -1887,6 +1912,8 @@ Pred prenášaním hier sa uistite, že ste zapli Game Turbo."</string>
     <string name="talkback_stream_resume">Tlačidlo pokračovania</string>
     <string name="talkback_stream_stop">Tlačidlo zastavenia. Ťuknutím na položku zastavíte natáčanie.</string>
     <string name="talkback_stream_switch">Prepínajte medzi predným a zadným fotoaparátom</string>
+    <string name="taptop_toast_not_support">Odpojte sa od vozidla a skúste to znova</string>
+    <string name="taptop_toast_relayed">Zvuk bol prenesený do vozidla</string>
     <string name="temperature_warning_dialog_message">Toto zariadenie je prehriate. Počkajte, kým vychladne, a až potom zdieľajte obraz z kamery.</string>
     <string name="temperature_warning_dialog_positive_button">Rozumiem</string>
     <string name="temperature_warning_dialog_title">Nie je možné používať kameru naprieč zariadeniami</string>
@@ -1998,7 +2025,7 @@ Pred prenášaním hier sa uistite, že ste zapli Game Turbo."</string>
     <string name="upgrade_error_no_enough_space_before_download">Nedostatok voľného miesta. Uvoľnite miesto v úložisku a skúste to znova.</string>
     <string name="upgrade_help_menu">Pomoc</string>
     <string name="upgrade_help_title">Pomoc s aktualizáciou</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Čo je nové</string>
     <string name="upgrade_login_dialog_message">Prihláste sa do vášho Xiaomi konta, aby ste mohli zobraziť vaše pripojené zariadenia.</string>
     <string name="upgrade_login_dialog_sure">Prihlásiť sa</string>
     <string name="upgrade_login_dialog_title">Prihlásiť sa k Xiaomi kontu</string>
@@ -2012,7 +2039,7 @@ Pred prenášaním hier sa uistite, že ste zapli Game Turbo."</string>
     <string name="upgrade_start">Aktualizovať</string>
     <string name="upgrade_start_all">Aktualizovať</string>
     <string name="upgrade_title">Aktualizovať pripojené zariadenia</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Inštaláciu nie je možné prerušiť</string>
     <string name="upgrade_toast_login_error">Zapnite „Automatické nastavenie časového pásma“ v Nastaveniach a skúste to znova</string>
     <string name="upgrade_toast_no_wifi">Nebolo možné sa pripojiť</string>
     <string name="upgrade_tv_device_tip">*Aktualizácie poskytuje Xiaomi TV</string>

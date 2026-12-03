@@ -830,7 +830,7 @@ Widget: %2$s
     <string name="always_allow_bind_appwidgets_text">Du hast dieser App das Erstellen von Widgets und den Zugriff auf deine Daten erlaubt.</string>
     <string name="always_on_display_fingerprint">Mit „Immer eingeschaltetes Display“ verwenden</string>
     <string name="always_running">Immer ausgeführt (%s)</string>
-    <string name="am">morgens</string>
+    <string name="am">AM</string>
     <string name="amber_alerts_summary">Bulletins über Kindesentführungen erhalten</string>
     <string name="amber_alerts_title">AMBER Alerts</string>
     <string name="ambient_camera_battery_saver_off">Energiesparmodus ausschalten</string>
@@ -2311,7 +2311,7 @@ Solange die Verbindung besteht, gehen alle Anrufe unter der Nummer %3$s an das G
     <string name="bluetooth_unlock_state_label">"Status: "</string>
     <string name="bluetooth_unlock_state_ok">Entsperrt</string>
     <string name="bluetooth_unlock_state_too_far">Nicht nah genug</string>
-    <string name="bluetooth_unlock_title">Entsperren mit Bluetooth Gerät</string>
+    <string name="bluetooth_unlock_title">Entsperren mit Bluetooth-Gerät</string>
     <string name="bluetooth_unlock_turned_off">Aus</string>
     <string name="bluetooth_unlock_turned_on">Ein</string>
     <string name="bluetooth_unlock_unsupport">Die Firmware-Version dieses Geräts wird aktuell nicht unterstützt</string>
@@ -2984,6 +2984,7 @@ Chip-Performance-Dashboard"</string>
     <string name="color_led_summary">Funktioniert nicht im DND-Modus</string>
     <string name="color_led_title">LED-Licht</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Farbwähler</string>
     <string name="color_mixed_light">Gemischte Farbe %d</string>
     <string name="color_mode_all_apps">Alle Apps</string>
     <string name="color_mode_option_automatic">Adaptiv</string>
@@ -3513,7 +3514,7 @@ Diese Einstellung wirkt sich auf alle Benutzer dieses Geräts aus."</string>
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />
-    <string name="date_picker_lunar">Traditioneller chinesischer Kalender</string>
+    <string name="date_picker_lunar">Chinesischer Kalender (trad.)</string>
     <string name="date_time_24hour">24-Stunden-Format</string>
     <string name="date_time_24hour_auto">Standardformat für die gewählte Spracheinstellung verwenden</string>
     <string name="date_time_auto">Datum und Uhrzeit automatisch einstellen</string>
@@ -3702,6 +3703,7 @@ Diese Einstellung wirkt sich auf alle Benutzer dieses Geräts aus."</string>
     <string name="device_display_layout_title">Besondere Funktionen</string>
     <string name="device_edit_title">Gerät umbenennen</string>
     <string name="device_feedback">Feedback zu diesem Gerät senden</string>
+    <string name="device_finders_subpage_title">Schutz bei Verlust des Geräts</string>
     <string name="device_id">Gerätekennunng für personalisierte Empfehlungen</string>
     <string name="device_ime_keyboard_fold">Tastaturen für klappbare Geräte</string>
     <string name="device_ime_keyboard_pad">Tastaturen für Tablets</string>
@@ -4371,6 +4373,7 @@ Starte dein Gerät neu und versuche es noch einmal."</string>
     <string name="evening">Nachmittag</string>
     <string name="every_day">Täglich</string>
     <string name="ex_func_find_device">Sicherheit - Gerätesuche</string>
+    <string name="ex_func_light_app_title">App-Karten für das Rückseiten-Display</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Heute kann nicht mehr bearbeitet werden</string>
     <string name="exceptional_case">Ausnahmen</string>
     <string name="expand_button_title">Erweitert</string>
@@ -4792,6 +4795,7 @@ Weitere Informationen erhältst du bei deinem Kreditinstitut."</string>
     <string name="floating_window_switch_label_disable">Popup-Fenster ausschalten</string>
     <string name="fluency_mode">Systemanimationen</string>
     <string name="fluency_mode_confirm_and_reboot">Jetzt Neustarten</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5011,8 +5015,8 @@ Diese Funktion funktioniert nur, wenn die Systemnavigation auf Gesten eingestell
     <string name="frequently_fragment_tempty">Häufig verwendete Elemente werden hier aufgelistet</string>
     <string name="friday">Freitag</string>
     <string name="friday_first_day_of_week">Freitag</string>
-    <string name="friday_short">Fr</string>
-    <string name="friday_shortest">Fr</string>
+    <string name="friday_short">Fr.</string>
+    <string name="friday_shortest">Fr.</string>
     <string name="frp_status_activated">Der Schutz vor Zurücksetzen auf die Werkseinstellungen ist an</string>
     <string name="fsg_mistake_touch_summary">In einigen Fällen, etwa bei Vollbildspielen und Videos, müssen Gesten zweimal gewischt werden, um zu funktionieren</string>
     <string name="fsg_mistake_touch_title">Gesten doppelt prüfen</string>
@@ -7482,8 +7486,8 @@ Jeder Benutzer kann Berechtigungen für alle Profile erteilen, die auf diesem Ge
     <string name="module_version">Google Play-Systemupdate</string>
     <string name="monday">Montag</string>
     <string name="monday_first_day_of_week">Montag</string>
-    <string name="monday_short">Mo</string>
-    <string name="monday_shortest">Mo</string>
+    <string name="monday_short">Mo.</string>
+    <string name="monday_shortest">Mo.</string>
     <string name="month_april">April</string>
     <string name="month_april_short">Apr</string>
     <string name="month_april_shortest">Apr</string>
@@ -8522,7 +8526,7 @@ Lies und stimme %s zu, bevor du diesen Dienst benutzt."</string>
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">Symbole für eingehende Benachrichtigungen anzeigen</string>
     <string name="peep_protection_v2_banner_summary">Teste die für dieses Gerätemodell exklusiven Funktionen des Privatsphäre-Displays</string>
-    <string name="peep_protection_v2_main_tile_label">Smartes Privatsphäre-Display</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi-Privatsphäre-Display</string>
     <string name="performance_category">Leistung</string>
     <string name="perm_toggle_description">Für Apps und Dienste</string>
     <string name="permission_action_prompt">Frage</string>
@@ -8679,7 +8683,7 @@ Lies und stimme %s zu, bevor du diesen Dienst benutzt."</string>
     <string name="pluto_miheadset_immersion_summary">Geräuschunterdrückung gepaart mit beruhigenden Klängen für einen ruhigeren Arbeitsweg</string>
     <string name="pluto_one_ear_toast">Trage zuerst beide Kopfhörer</string>
     <string name="pluto_open_immersion_toast">Die Wiedergabe von Musik wird „Immersives Pendeln“ pausieren. Es wird fortgesetzt, wenn die Musik pausiert wird.</string>
-    <string name="pm">abends</string>
+    <string name="pm">PM</string>
     <string name="pocket_musician">Xiaomi-Taschengitarre</string>
     <string name="pocket_musician_battery_toast_both">Lade dieses Gerät und deine Xiaomi-Taschengitarre auf, bevor du die Firmware aktualisierst</string>
     <string name="pocket_musician_battery_toast_device">Lade deine Xiaomi-Taschengitarre auf, bevor du die Firmware aktualisierst</string>
@@ -9724,8 +9728,8 @@ Alle Apps in deinem Profil sowie zugehörige Daten werden ebenfalls dauerhaft au
     <string name="satellite_warning_dialog_title">Aktivieren von „%1$s“ fehlgeschlagen</string>
     <string name="saturday">Samstag</string>
     <string name="saturday_first_day_of_week">Samstag</string>
-    <string name="saturday_short">Sa</string>
-    <string name="saturday_shortest">Sa</string>
+    <string name="saturday_short">Sa.</string>
+    <string name="saturday_shortest">Sa.</string>
     <string name="save">Speichern</string>
     <string name="save_battery_mode">Energie sparen mit WQHD+</string>
     <string name="save_battery_mode_summary">Auflösung automatisch ändern, um Energie zu sparen</string>
@@ -11656,8 +11660,8 @@ Versuche, ein schnelleres Speichergerät (^3) zu verwenden oder verwende stattde
     <string name="summary_supported_service_without_data_supported">Du kannst Nachrichten an beliebige Empfänger versenden, auch an den Rettungsdienst. Sobald wieder ein Mobilfunknetz verfügbar ist, verbindet sich dein Smartphone damit.</string>
     <string name="sunday">Sonntag</string>
     <string name="sunday_first_day_of_week">Sonntag</string>
-    <string name="sunday_short">So</string>
-    <string name="sunday_shortest">So</string>
+    <string name="sunday_short">So.</string>
+    <string name="sunday_shortest">So.</string>
     <string name="sunlight_low_power_notification">Sonnenlicht-Modus kann nicht eingeschaltet werden, wenn der Akkustand oder die Temperatur zu niedrig ist</string>
     <string name="sunlight_mode">Sonnenlicht-Modus</string>
     <string name="sunlight_mode_boost_summary">Erweitere den Helligkeitsbereich und passe die Helligkeit in einer hellen Umgebung automatisch an. Diese Funktion wird dazu führen, dass dein Gerät sich erwärmt und mehr Energie verbraucht.</string>
@@ -12006,8 +12010,8 @@ Wenn diese Option aktiviert ist, kann dieses Gerät einem Thread-Netzwerk beitre
     <string name="three_gesture_long_press">Mit %d Fingern drücken und festhalten</string>
     <string name="thursday">Donnerstag</string>
     <string name="thursday_first_day_of_week">Donnerstag</string>
-    <string name="thursday_short">Do</string>
-    <string name="thursday_shortest">Do</string>
+    <string name="thursday_short">Do.</string>
+    <string name="thursday_shortest">Do.</string>
     <string name="time_feedback_category_title">Feedback</string>
     <string name="time_feedback_title">Feedback zur Uhrzeit senden</string>
     <string name="time_floating_window">Schwebende Uhr</string>
@@ -12223,8 +12227,8 @@ Wenn diese Option aktiviert ist, kann dieses Gerät einem Thread-Netzwerk beitre
     <string name="tts_subtext">Sprechgeschwindigkeit und Stimmlage anpassen</string>
     <string name="tuesday">Dienstag</string>
     <string name="tuesday_first_day_of_week">Dienstag</string>
-    <string name="tuesday_short">Di</string>
-    <string name="tuesday_shortest">Di</string>
+    <string name="tuesday_short">Di.</string>
+    <string name="tuesday_shortest">Di.</string>
     <string name="turn_off_common_password_confirm_msg">Bildschirmsperre wird ebenfalls ausgeschaltet.</string>
     <string name="turn_off_keyguard_password_alert_title">Deaktivieren</string>
     <string name="turn_off_keyguard_password_confirm_msg">Einige Sicherheitsfunktionen erfordern dein Passwort.</string>
@@ -13024,8 +13028,8 @@ Während eines Sprachanrufs kannst du das Internet nicht nutzen und manche Apps 
     <string name="wechat">WeChat</string>
     <string name="wednesday">Mittwoch</string>
     <string name="wednesday_first_day_of_week">Mittwoch</string>
-    <string name="wednesday_short">Mi</string>
-    <string name="wednesday_shortest">Mi</string>
+    <string name="wednesday_short">Mi.</string>
+    <string name="wednesday_shortest">Mi.</string>
     <string name="weight_heavy">Fett</string>
     <string name="weight_light">Leicht</string>
     <string name="weight_setting_toast">Sie können die Schriftstärke nur bei der Standard-Systemschriftart ändern</string>

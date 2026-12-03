@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Слабо</string>
+    <string name="UVI_level_0">Ниско</string>
     <string name="UVI_level_1">Умерено</string>
-    <string name="UVI_level_2">Силно</string>
-    <string name="UVI_level_3">Много силно</string>
-    <string name="UVI_level_4">Смразяващо</string>
+    <string name="UVI_level_2">Високо</string>
+    <string name="UVI_level_3">Много високо</string>
+    <string name="UVI_level_4">Екстремно</string>
     <string name="abandon">Отмяна</string>
     <string name="abc_action_bar_home_description">Навигиране към началния екран</string>
     <string name="abc_action_bar_up_description">Навигиране нагоре</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Неуспешно генериране на това приложение</string>
     <string name="ai_apply_wallpaper">Приложи</string>
     <string name="ai_cannot_scrolling_with_the_screen">Не може да се включи превъртане за този тапет</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Всички албуми</string>
     <string name="ai_creativity_local_album_pictures">Изображение от Галерията</string>
     <string name="ai_creativity_my_doppelganger">Моите аватари</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Неуспешно генериране</string>
     <string name="ai_generate_forbid">Обновяваме тази функция. Очаквай скоро!</string>
     <string name="ai_generate_latter">Изчакайте минута-две и опитайте отново.</string>
-    <string name="ai_generate_loading">Генериране на динамичен тапет…</string>
+    <string name="ai_generate_loading">Генерира се тапет с AI…</string>
     <string name="ai_generate_message">Ако генерирате динамичен тапет, вашите промени в статичния тапет няма да бъдат запазени. Да се ​​генерира ли сега?</string>
     <string name="ai_generate_text">Генериране на динамичен тапет</string>
     <string name="ai_generate_title">Генериране на динамичен тапет?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Приложи тапет?</string>
     <string name="ai_is_calculating_segment">Генериране на ефект на дълбочина с AI…</string>
     <string name="ai_moving_your_wallpaper">Вижте как AI може да вдъхне живот на вашите тапети</string>
+    <string name="ai_phone_case_aspect_ratio_message">Изберете изображение със съотношение между 1:2,5 и 2,5:1.</string>
+    <string name="ai_phone_case_generate_error">Неуспешно генериране</string>
+    <string name="ai_phone_case_notify_complete">Успешно генерирано</string>
+    <string name="ai_phone_case_notify_title">AI Калъф за телефон</string>
     <string name="ai_select_again">Избиране</string>
     <string name="ai_select_images_in_the_following_formats">Избери един от следните поддържани файлови формати: JPG, JPEG, PNG, BMP, WEBP, HEIC или HEIF.</string>
     <string name="ai_select_message">Не може да се генерира динамичен тапет за избраните от вас снимки. За най-добри резултати изберете ясни снимки на пейзажи, градове, растения или автомобили.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Услугата е недостъпна</string>
     <string name="ai_service_unavailable_content">Вие нарушихте нашите указания и вашият профил беше замразен. Опитайте отново по-късно.</string>
     <string name="ai_waiting_in_line_please_wait">Сървърът е зает. Може да отнеме минута.</string>
-    <string name="ai_wallpaper">AI динамични тапети</string>
+    <string name="ai_wallpaper">Генериране на динамичен тапет с AI</string>
     <string name="ai_wallpaper_account_exception">Има проблем с профила ви. Опитайте отново по-късно или сменете профила.</string>
     <string name="ai_wallpaper_cancel">Отмени</string>
     <string name="ai_wallpaper_click_to">Натиснете за преглед</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Не можете да генерирате тапет за това изображение</string>
     <string name="ai_wallpaper_notification_title">Теми</string>
     <string name="ai_wallpaper_retry">Повторен опит</string>
+    <string name="ai_wallpaper_select_generation_type">Тип изображение</string>
     <string name="ai_wallpaper_select_picture">Изберете снимки</string>
     <string name="ai_wallpaper_selection_prompt">Изберете снимка</string>
     <string name="ai_wallpaper_selection_prompt_message">За най-добри резултати изберете ясни снимки, които отговарят на следните категории.</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Пт.</string>
     <string name="function_introduction">Представяне</string>
     <string name="gallery">Галерия</string>
+    <string name="generation_time">Ще отнеме около %d секунди</string>
     <string name="get_more_times">Вземи още</string>
     <string name="get_points">Получи %1$s точки</string>
     <string name="go_login">Вписване</string>
     <string name="go_upgrade_push">Обновяване</string>
+    <string name="group_photo_all_images_invalid">Избраните портретни и фонови изображения не отговарят на изискванията. Опитайте различни снимки.</string>
+    <string name="group_photo_bg_image_invalid">Снимката нарушава нашите насоки. Пробвайте друга.</string>
+    <string name="group_photo_generation">Генериране с AI</string>
+    <string name="group_photo_history_entry">Хронология на груповите снимки</string>
+    <string name="group_photo_image_invalid">Снимката нарушава нашите насоки. Пробвайте друга.</string>
+    <string name="group_photo_image_review_failed">Прегледът на изображението не премина</string>
+    <string name="group_photo_image_verify_failed">Проверката на изображението не премина</string>
+    <string name="group_photo_network_error">Проверете мрежовите си настройки</string>
+    <string name="group_photo_optional">(По желание)</string>
+    <string name="group_photo_required">(Задължително)</string>
+    <string name="group_photo_result_description">Качване на снимки за генериране на потребителска групова снимка с AI</string>
+    <string name="group_photo_sensitive_content_detected">Открито е чувствително съдържание в изображението. Опитайте друга снимка.</string>
+    <string name="group_photo_template_section">Шаблони за групови снимки</string>
+    <string name="group_photo_title">AI Групова снимка</string>
     <string name="have_no_pay_method_toast">Не може да се намери начин на плащане</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Калории</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Ако излезете сега, плащането Ви няма да бъде завършено. Желаете ли да излезете все пак?</string>
     <string name="peyment_pay_now_btn">Плащане</string>
     <string name="peyment_theme_detail_buy_btn">Купуване на %1s</string>
+    <string name="phone_case_ensure_clear_case">Уверете се, че избраното изображение ясно показва калъфа на телефона.</string>
+    <string name="phone_case_select_from_album">Галерия</string>
+    <string name="phone_case_select_photo">Изберете снимка</string>
+    <string name="phone_case_take_photo">Камера</string>
     <string name="phone_ringtone">Мелодия</string>
     <string name="picker_more_theme">Отключете заключения екран, за да отворите „Теми“</string>
     <string name="please_input_signature">Въведи своя подпис</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Имате ли въпроси за Вашите точки?</string>
     <string name="points_detail_reward_download_desc">Награда за изтегляне на приложение</string>
     <string name="points_detail_reward_video_desc">Награда за гледане на видеоклип</string>
+    <string name="points_exchange_current_points_label">Точки в момента: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Всички задачи за днес са приключени. Върнете се утре!</string>
+    <string name="points_exchange_permanent_desc">Постоянна</string>
+    <string name="points_exchange_shortage_desc">%1$s %2$d са необходими още</string>
     <string name="points_insufficient">Няма достатъчно точки</string>
     <string name="points_mall_activity_rules">Подробности</string>
     <string name="points_mall_my_points_label">Моите точки</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Достъп до файлове в устройството и запазване на нови</string>
     <string name="read_write_file_a">Достъп и запазване на файлове и снимки съхранявани в устройството Ви (за съхраняване на изтеглено съдържание)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Изберете до %d снимки</string>
-    <string name="rear_ai_app_upper_limit_toast">Не могат да се добавят още приложения. Изтрий някои и опитай отново.</string>
+    <string name="rear_ai_app_upper_limit_toast">Не могат да се добавят повече карти за приложения. Изтрий някои и опитай отново.</string>
     <string name="rear_edit_abandon">Отмяна на промените?</string>
-    <string name="rear_screen_ai_app">Генериране на Lite приложения с AI</string>
+    <string name="rear_screen_ai_app">GenAI приложения</string>
     <string name="rear_screen_ai_app_add_image">Добави изображение</string>
     <string name="rear_screen_ai_app_added_list_title">Добавено към задния екран</string>
     <string name="rear_screen_ai_app_added_to_screen">Добавено към задния екран</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Да се изтрият ли избраните приложения?</string>
     <string name="rear_screen_ai_app_delete_failed">Неуспешно изтриване. Опитай отново.</string>
     <string name="rear_screen_ai_app_deleted">Изтрито успешно</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Въведи идеята си</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Въведи ключови думи или опиши идеята си с изображение, за да създадеш приложение бързо</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Въведете идеята си и полирайте с AI, за да получите по-добри резултати</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Опишете идеята си с ключови думи, за да създадете бързо приложение</string>
     <string name="rear_screen_ai_app_featured_title">Избрани</string>
     <string name="rear_screen_ai_app_generate">Генерирай</string>
     <string name="rear_screen_ai_app_generate_failed">Неуспешно генериране</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Неуспешно генериране. Опитай отново.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Неуспешно генериране на карта за приложение. Изчакайте една-две минути и опитайте отново.</string>
     <string name="rear_screen_ai_app_generating">"Генериране…
 Очаквано време: %1$d–%2$d мин"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Неуспешно изтриване на текущите задачи</string>
     <string name="rear_screen_ai_app_my_gen_title">Създадено от мен</string>
-    <string name="rear_screen_ai_app_notification_completed">Твоето Lite приложение е готово</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Lite приложение за заден екран</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Генериране на Lite приложение (%1$d-%2$d мин)</string>
+    <string name="rear_screen_ai_app_notification_completed">Картата на приложението Ви е готова</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Карта с приложения за заден дисплей</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Генериране на карта за приложение (%1$d-%2$d мин)</string>
     <string name="rear_screen_ai_app_polish">Полирай</string>
     <string name="rear_screen_ai_app_polishing">Полиране…</string>
     <string name="rear_screen_ai_app_re_edit">Редактирай отново</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Премахване на избраните приложения от задния екран?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Премахни</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Всички Lite приложения не могат да се изтрият наведнъж</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Всички карти за приложения не могат да се изтрият наведнъж</string>
     <string name="rear_screen_ai_app_review_failed">Не премина прегледа</string>
     <string name="rear_screen_ai_app_review_failed_alert">Редактирай и опитай отново</string>
     <string name="rear_screen_ai_app_review_pending">В процес на преглед</string>
@@ -1356,9 +1394,14 @@ mm"</string>
     <string name="rear_screen_ai_app_usage_limit_message">Не могат да се генерират повече елементи днес. Опитайте отново утре.</string>
     <string name="rear_screen_ai_app_usage_limit_title">Не може да се генерира повече</string>
     <string name="rear_screen_aod_setting">Винаги включен екран</string>
-    <string name="rear_screen_aod_setting_title">Заден екран винаги включен</string>
+    <string name="rear_screen_aod_setting_title">Винаги включен дисплей на задния екран</string>
     <string name="rear_screen_apply_fail">Неуспешно прилагане</string>
     <string name="rear_screen_brightness_adjustment">Яркост на задния екран</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Вече използва %d път безплатно. Ако изтриеш този елемент, той няма да бъде възстановен.</string>
+    <string name="rear_screen_delete_confirm_message">Изтритите елементи ще бъдат премахнати от всичките ти устройства и от облака.</string>
+    <string name="rear_screen_delete_confirm_title">Да се изтрият ли избраните приложения?</string>
+    <string name="rear_screen_demo_device_unsupported">Тази функция не се поддържа на демо устройствата.</string>
+    <string name="rear_screen_device_untrusted">Провери дали това устройство може да използва тази функция</string>
     <string name="rear_screen_edit_color_hsl_title">Персонализиран цвят</string>
     <string name="rear_screen_edit_color_hue">Оттенък</string>
     <string name="rear_screen_edit_color_lightness">Осветяване</string>
@@ -1366,21 +1409,27 @@ mm"</string>
     <string name="rear_screen_edit_title_color">Цвят</string>
     <string name="rear_screen_edit_title_font_size">Размер на шрифта</string>
     <string name="rear_screen_edit_title_font_thickness">Дебелина на шрифта</string>
-    <string name="rear_screen_list_title">Заден екран</string>
+    <string name="rear_screen_free_usage_limit_title">Не може да се генерира повече</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Можеш да генерираш на %2$d.%1$d безплатно.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Можеш да генерираш на %d следващия месец безплатно.</string>
+    <string name="rear_screen_list_title">Заден дисплей</string>
     <string name="rear_screen_more_suggestion">Още</string>
     <string name="rear_screen_notice">Известия на задния екран</string>
     <string name="rear_screen_pocket_musician">Джобен тренажор за китара</string>
     <string name="rear_screen_screenshot">Екранна снимка на задния екран</string>
     <string name="rear_screen_service_assistant">Управление на заден екран</string>
-    <string name="rear_screen_settings_entry_widget">Lite приложения</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Генерирано с AI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Моите Lite приложения</string>
-    <string name="rear_screen_settings_entry_widget_store">Магазин за приложения Lite</string>
+    <string name="rear_screen_settings_entry_widget">Карти на приложения</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI приложения</string>
+    <string name="rear_screen_settings_entry_widget_mine">Моите карти на приложения</string>
+    <string name="rear_screen_settings_entry_widget_store">Магазин за карти за приложения</string>
     <string name="rear_screen_smart_display_description">Когато предният дисплей е в употреба, задният дисплей ще се изключи автоматично след известно време, за да пести батерия</string>
     <string name="rear_screen_smart_display_title">Интелигентен дисплей</string>
+    <string name="rear_screen_stop_generate_confirm_message">Вече генерира %d елемент безплатно. Ако сега спреш, той няма да бъде възстановен.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Спиране на генерирането?</string>
     <string name="rear_screen_sunlight_mode">Режим Слънчева светлина</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Настройване на яркостта към силна околна светлина с цел екранът да не бъде твърде тъмен</string>
-    <string name="rear_screen_template_upper_limit">Не може да се добави още. Изтрий някое от Настройки > Заден екран и опитай отново.</string>
+    <string name="rear_screen_template_upper_limit">Не може да се добави повече. Изтрийте някое в Настройки > Заден екран и опитайте отново.</string>
+    <string name="rear_screen_unsupported_tip">Не можеш да използваш тази функция</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Галерия</string>
     <string name="rear_screen_wallpaper_empty">Няма</string>
@@ -1690,6 +1739,8 @@ mm"</string>
     <string name="status_purchased">Закупени</string>
     <string name="status_redeemed">Обменени</string>
     <string name="still_apply">Приложи</string>
+    <string name="stop">Прекрати</string>
+    <string name="stop_generation">Спри</string>
     <string name="storage_file">За запазване на изтеглени елементи</string>
     <string name="submission_successfully">Успешно изпратено</string>
     <string name="subscription_service_shutdown_tip">Абонираните тапети вече не се показват, защото използвате друга услуга. Можете отново да приложите абониран тапет.</string>
@@ -1725,6 +1776,7 @@ mm"</string>
     <string name="tab">Раздел</string>
     <string name="talkback_contact_preview_image">Визуализация на контакти</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Изображение</string>
     <string name="talkback_launcher_preview_image">Преглед на Начален екран</string>
     <string name="talkback_live_preview_image">Предварителни прегледи на живо</string>
     <string name="talkback_lockscreen_preview_image">Преглед на Заключен екран</string>

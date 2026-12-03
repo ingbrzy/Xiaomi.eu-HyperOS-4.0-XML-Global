@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="abc_action_menu_overflow_description">עוד אפשרויות</string>
+    <string name="abc_activity_chooser_view_see_all">הצגת הכול</string>
+    <string name="abc_activitychooserview_choose_application">בחירת אפליקציה</string>
+    <string name="abc_searchview_description_query">שאילתת חיפוש</string>
+    <string name="abc_shareactionprovider_share_with">שיתוף עם</string>
+    <string name="abc_shareactionprovider_share_with_application">שיתוף עם %s</string>
     <string name="accessibility_settings_activity_title">נגישות</string>
     <string name="actionBarCBVideo">חסימת שיחות וידאו (%s)</string>
     <string name="actionBarCBVoice">חסימת שיחות קוליות (%s)</string>
@@ -34,15 +40,12 @@
     <string name="audio_mode_wired_headset">אוזניות חוטיות</string>
     <string name="auto_retry_mode_summary">"הפעלת מצב 'ניסיון חוזר'."</string>
     <string name="auto_retry_mode_title">ניסיון חוזר אוטומטי</string>
-    <string name="badPin">קוד האימות הישן שהקלדת שגוי. יש לנסות שוב.</string>
-    <string name="badPin2">קוד אימות 2 הישן שגוי. יש לנסות שוב.</string>
-    <string name="badPuk2">‏PUK2 שגוי. יש לנסות שוב.</string>
     <string name="abc_action_bar_home_description">ניווט לדף הבית</string>
     <string name="abc_action_bar_up_description">ניווט למעלה</string>
-    <string name="abc_action_menu_overflow_description">עוד אפשרויות</string>
+    <string name="badPin">קוד האימות הישן שהקלדת שגוי. יש לנסות שוב.</string>
     <string name="abc_action_mode_done">סיום</string>
-    <string name="abc_activity_chooser_view_see_all">הצגת הכול</string>
-    <string name="abc_activitychooserview_choose_application">בחירת אפליקציה</string>
+    <string name="badPin2">קוד אימות 2 הישן שגוי. יש לנסות שוב.</string>
+    <string name="badPuk2">‏PUK2 שגוי. יש לנסות שוב.</string>
     <string name="abc_capital_off">כבוי</string>
     <string name="abc_capital_on">מופעל</string>
     <string name="abc_menu_alt_shortcut_label">Alt+</string>
@@ -57,12 +60,9 @@
     <string name="abc_prepend_shortcut_label">תפריט+</string>
     <string name="abc_search_hint">חיפוש…</string>
     <string name="abc_searchview_description_clear">מחיקת השאילתה</string>
-    <string name="abc_searchview_description_query">שאילתת חיפוש</string>
     <string name="abc_searchview_description_search">חיפוש</string>
     <string name="abc_searchview_description_submit">שליחת שאילתה</string>
     <string name="abc_searchview_description_voice">חיפוש קולי</string>
-    <string name="abc_shareactionprovider_share_with">שיתוף עם</string>
-    <string name="abc_shareactionprovider_share_with_application">שיתוף עם %s</string>
     <string name="abc_toolbar_collapse_description">כיווץ</string>
     <string name="band_mode_failed">נכשל</string>
     <string name="band_mode_loading">הטעינה של רשימת התדרים מתבצעת…</string>
@@ -151,6 +151,13 @@
     <string name="call_category">שיחות</string>
     <string name="call_forwarding_settings">הגדרות של העברת שיחות</string>
     <string name="call_forwarding_settings_with_label">הגדרות של העברת שיחות (%s)</string>
+    <string name="call_notification_answer_action">מענה</string>
+    <string name="call_notification_answer_video_action">וידאו</string>
+    <string name="call_notification_decline_action">דחייה</string>
+    <string name="call_notification_hang_up_action">ניתוק</string>
+    <string name="call_notification_incoming_text">שיחה נכנסת</string>
+    <string name="call_notification_ongoing_text">שיחה פעילה</string>
+    <string name="call_notification_screening_text">סינון שיחה נכנסת</string>
     <string name="call_quality_notification_bluetooth_details">‏הקליטה של ה-Bluetooth חלשה. כדאי לעבור לדיבורית.</string>
     <string name="call_quality_notification_name">התראה על איכות השיחה</string>
     <string name="call_settings">הגדרות שיחה</string>
@@ -174,13 +181,6 @@
     <string name="cb_sms_settings">‏הגדרות SMS בשידור סלולרי</string>
     <string name="cbrs_data_switch_string">‏נתוני CBRS</string>
     <string name="cdma_activate_device">הפעלת המכשיר</string>
-    <string name="call_notification_answer_action">מענה</string>
-    <string name="call_notification_answer_video_action">וידאו</string>
-    <string name="call_notification_decline_action">דחייה</string>
-    <string name="call_notification_hang_up_action">ניתוק</string>
-    <string name="call_notification_incoming_text">שיחה נכנסת</string>
-    <string name="call_notification_ongoing_text">שיחה פעילה</string>
-    <string name="call_notification_screening_text">סינון שיחה נכנסת</string>
     <string name="cdma_call_waiting">רוצה להפעיל את השיחה הממתינה?</string>
     <string name="cdma_call_waiting_in_ims_off">‏השיחה הממתינה ברשת CDMA ב-IMS מושבתת</string>
     <string name="cdma_call_waiting_in_ims_on">‏השיחה הממתינה ברשת CDMA ב-IMS פועלת</string>
@@ -301,10 +301,10 @@
     <string name="description_dialpad_overflow">אפשרויות נוספות</string>
     <string name="description_image_button_plus">פלוס</string>
     <string name="description_voicemail_button">דואר קולי</string>
+    <string name="copy">העתקה</string>
     <string name="dialFailed_low_battery">אי אפשר לבצע את שיחת הווידאו מכיוון שהסוללה חלשה.</string>
     <string name="dial_emergency_calling_not_available">אי אפשר לבצע שיחות חירום</string>
     <string name="dial_emergency_empty_error">לא ניתן להתקשר. יש לחייג למספר חירום.</string>
-    <string name="copy">העתקה</string>
     <string name="dial_emergency_error">לא ניתן להתקשר. %s אינו מספר חירום.</string>
     <string name="dialerKeyboardHintText">שימוש במקלדת כדי לחייג</string>
     <string name="dialog_alert_title">זהירות</string>
@@ -606,10 +606,10 @@
     <string name="onHold">בהמתנה</string>
     <string name="onscreenAddCallText">שיחה חדשה</string>
     <string name="onscreenAudioText">אודיו</string>
+    <string name="not_set">לא מוגדרת</string>
     <string name="onscreenEndCallText">סיום</string>
     <string name="onscreenHoldText">השהיה</string>
     <string name="onscreenManageCallsText">ניהול שיחות</string>
-    <string name="not_set">לא מוגדרת</string>
     <string name="onscreenManageConferenceText">ניהול שיחת ועידה</string>
     <string name="onscreenMergeCallsText">מיזוג שיחות</string>
     <string name="onscreenMuteText">השתקה</string>
@@ -693,6 +693,7 @@
     <string name="playing_tone_for_outgoing_call_accepted_title">צלילים כשהשיחה מתחברת</string>
     <string name="police_type_description">משטרה</string>
     <string name="preference_category_ringtone">רינגטון ורטט</string>
+    <string name="preference_copied">\"%1$s\" הועתק ללוח.</string>
     <string name="preferred_network_mode_cdma_evdo_gsm_wcdma_summary">‏מצב רשת מועדפת: CDMA/EvDo/GSM/WCDMA</string>
     <string name="preferred_network_mode_cdma_evdo_summary">‏מצב רשת מועדפת: CDMA / EvDo</string>
     <string name="preferred_network_mode_cdma_only_summary">‏מצב רשת מועדפת: CDMA בלבד</string>
@@ -730,7 +731,6 @@
     <string name="preferred_network_mode_tdscdma_gsm_summary">‏מצב רשת מועדפת: TDSCDMA / GSM</string>
     <string name="preferred_network_mode_tdscdma_gsm_wcdma_summary">‏מצב רשת מועדפת: TDSCDMA/GSM/WCDMA</string>
     <string name="preferred_network_mode_tdscdma_summary">‏מצב רשת מועדפת: TDSCDMA</string>
-    <string name="preference_copied">\"%1$s\" הועתק ללוח.</string>
     <string name="preferred_network_mode_tdscdma_wcdma_summary">‏מצב רשת מועדפת: TDSCDMA / WCDMA</string>
     <string name="preferred_network_mode_title">סוג רשת מועדף</string>
     <string name="preferred_network_mode_wcdma_only_summary">‏מצב רשת מועדפת: WCDMA בלבד</string>
@@ -884,6 +884,7 @@ Voice over Wi-Fi:‏ %3$s
     <string name="satellite_setting_enabled_summary">שליחה וקבלה של הודעות טקסט באמצעות לוויין. השירות נכלל בחשבון שלך.</string>
     <string name="satellite_setting_title">העברת הודעות באמצעות לוויין</string>
     <string name="save">שמירה</string>
+    <string name="search_menu_title">חיפוש</string>
     <string name="selectContact">בחירת איש קשר</string>
     <string name="select_automatically">בחירה אוטומטית של הרשת</string>
     <string name="send_button">שליחה</string>
@@ -891,7 +892,6 @@ Voice over Wi-Fi:‏ %3$s
     <string name="send_from_work_profile_cancel">ביטול</string>
     <string name="send_from_work_profile_description">בארגון שלך מאפשרים לשלוח הודעות רק מאפליקציות לעבודה</string>
     <string name="send_from_work_profile_title">אי אפשר לשלוח הודעות מאפליקציות לשימוש אישי</string>
-    <string name="search_menu_title">חיפוש</string>
     <string name="settings_label">הגדרות רשת</string>
     <string name="simContacts_airplaneMode">‏יש לבטל את מצב טיסה כדי לייבא אנשי קשר מכרטיס ה-SIM.</string>
     <string name="simContacts_empty">‏אין אנשי קשר בכרטיס ה-SIM.</string>
@@ -918,6 +918,7 @@ Voice over Wi-Fi:‏ %3$s
     <string name="smart_forwarding_settings_menu_summary">כשאי אפשר יהיה להשיג אותך במספר אחד, השיחות תמיד יועברו למספר השני</string>
     <string name="sports_news_settings">חדשות הספורט</string>
     <string name="starlink_satellite_band_string">Starlink_US</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
     <string name="status_hint_label_incoming_wifi_call">‏שיחת Wi-Fi מאת</string>
     <string name="status_hint_label_wifi_call">‏שיחת Wi-Fi</string>
     <string name="stk_cc_ss_to_dial_error">‏בקשת SS שונתה לשיחה רגילה</string>
@@ -952,7 +953,6 @@ Voice over Wi-Fi:‏ %3$s
     <string name="sum_voicemail_choose_provider">בחירת שירות דואר קולי</string>
     <string name="supp_service_additional_call_forwarded">שיחה נוספת הועברה.</string>
     <string name="supp_service_additional_ect_connected">העברת השיחה שנבחרה הסתיימה.</string>
-    <string name="status_bar_notification_info_overflow">999+</string>
     <string name="supp_service_additional_ect_connecting">אנחנו מעבירים את השיחה שנבחרה.</string>
     <string name="supp_service_call_forwarding_active">העברת השיחות פעילה.</string>
     <string name="supp_service_call_on_hold">השיחה הועברה להמתנה.</string>
@@ -978,8 +978,8 @@ Voice over Wi-Fi:‏ %3$s
     <string name="tab_title_ims">IMS</string>
     <string name="tab_title_satellite">לוויין</string>
     <string name="technology_news_disable">חדשות טכנולוגיה מושבתות</string>
-    <string name="technology_news_enable">קטגוריית חדשות טכנולוגיה מופעלת</string>
     <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="technology_news_enable">קטגוריית חדשות טכנולוגיה מופעלת</string>
     <string name="throttle_current_usage">נתונים שנעשה בהם שימוש בתקופה הנוכחית</string>
     <string name="throttle_data_rate_reduced_subtext">"‏%1$s חריגה מהמקסימום
 קצב הנתונים ירד ל-‏‎%2$dKb לשנייה"</string>
@@ -1033,10 +1033,10 @@ Voice over Wi-Fi:‏ %3$s
     <string name="voicemail_abbreviated">דואר קולי:</string>
     <string name="voicemail_change_pin_dialog_title">שינוי קוד הגישה</string>
     <string name="voicemail_default">הספק שלך</string>
-    <string name="voicemail_notifications_preference_title">עדכונים</string>
-    <string name="voicemail_number_not_set">&lt;לא מוגדר></string>
     <string name="v7_preference_off">כבוי</string>
     <string name="v7_preference_on">מופעל</string>
+    <string name="voicemail_notifications_preference_title">עדכונים</string>
+    <string name="voicemail_number_not_set">&lt;לא מוגדר></string>
     <string name="voicemail_provider">שירות</string>
     <string name="voicemail_set_pin_dialog_title">הגדרת קוד גישה</string>
     <string name="voicemail_settings">הגדרות</string>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Ασθενές</string>
-    <string name="UVI_level_1">Μέτριο</string>
-    <string name="UVI_level_2">Δυνατό</string>
-    <string name="UVI_level_3">Πολύ δυνατό</string>
-    <string name="UVI_level_4">Πολύ σοβαρό</string>
+    <string name="UVI_level_0">Χαμηλή</string>
+    <string name="UVI_level_1">Μέτρια</string>
+    <string name="UVI_level_2">Υψηλή</string>
+    <string name="UVI_level_3">Πολύ υψηλή</string>
+    <string name="UVI_level_4">Εξαιρετικά δυνατή</string>
     <string name="abandon">Απόρριψη</string>
     <string name="abc_action_bar_home_description">Πλοήγηση στην αρχική σελίδα</string>
     <string name="abc_action_bar_up_description">Πλοήγηση προς τα επάνω</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Δεν είναι δυνατή η δημιουργία αυτής της εφαρμογής</string>
     <string name="ai_apply_wallpaper">Εφαρμογή</string>
     <string name="ai_cannot_scrolling_with_the_screen">Δεν είναι δυνατή η ενεργοποίηση της κύλισης για αυτήν την ταπετσαρία</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Όλα τα άλμπουμ</string>
     <string name="ai_creativity_local_album_pictures">Εικόνα από Συλλογή</string>
     <string name="ai_creativity_my_doppelganger">Τα avatar μου</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Αδυναμία δημιουργίας</string>
     <string name="ai_generate_forbid">Αναβαθμίζουμε αυτήν τη δυνατότητα. Μείνετε συντονισμένοι!</string>
     <string name="ai_generate_latter">Περιμένετε ένα με δύο λεπτά και προσπαθήστε ξανά.</string>
-    <string name="ai_generate_loading">Γίνεται δημιουργία δυναμικής ταπετσαρίας…</string>
+    <string name="ai_generate_loading">Δημιουργία ταπετσαρίας με AI…</string>
     <string name="ai_generate_message">Αν δημιουργήσετε δυναμική ταπετσαρία, οι αλλαγές σας στη στατική ταπετσαρία δεν θα αποθηκευτούν. Θέλετε να συνεχίσετε με τη δημιουργία;</string>
     <string name="ai_generate_text">Δημιουργία δυναμικής ταπετσαρίας</string>
     <string name="ai_generate_title">Δημιουργία δυναμικής ταπετσαρίας;</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Εφαρμογή ταπετσαρίας?</string>
     <string name="ai_is_calculating_segment">Δημιουργία εφέ βάθους με AI…</string>
     <string name="ai_moving_your_wallpaper">Δείτε πώς η τεχνητή νοημοσύνη μπορεί να ζωντανέψει τις ταπετσαρίες σας</string>
+    <string name="ai_phone_case_aspect_ratio_message">Επιλέξτε μια εικόνα με αναλογία διαστάσεων μεταξύ 1:2.5 και 2.5:1.</string>
+    <string name="ai_phone_case_generate_error">Αδυναμία δημιουργίας</string>
+    <string name="ai_phone_case_notify_complete">Δημιουργήθηκε επιτυχώς</string>
+    <string name="ai_phone_case_notify_title">Θήκη Τηλεφώνου AI</string>
     <string name="ai_select_again">Επιλογή</string>
     <string name="ai_select_images_in_the_following_formats">Επιλέξτε μία από τις ακόλουθες υποστηριζόμενες μορφές αρχείων: JPG, JPEG, PNG, BMP, WEBP, HEIC ή HEIF.</string>
     <string name="ai_select_message">Δεν ήταν δυνατή η δημιουργία δυναμικής ταπετσαρίας για τις φωτογραφίες που επιλέξατε. Για καλύτερα αποτελέσματα, επιλέξτε ευκρινείς φωτογραφίες τοπίων, πόλεων, φυτών ή αυτοκινήτων.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Μη διαθέσιμη υπηρεσία</string>
     <string name="ai_service_unavailable_content">Παραβιάσατε τις οδηγίες μας και ο λογαριασμός σας έχει ανασταλεί. Προσπαθήστε ξανά αργότερα.</string>
     <string name="ai_waiting_in_line_please_wait">Ο διακομιστής είναι απασχολημένος. Αυτό μπορεί να διαρκέσει ένα λεπτό.</string>
-    <string name="ai_wallpaper">Δυναμικές Ταπετσαρίες AI</string>
+    <string name="ai_wallpaper">Δημιουργία δυναμικής ταπετσαρίας με AI</string>
     <string name="ai_wallpaper_account_exception">Φαίνεται ότι υπάρχει πρόβλημα με τον λογαριασμό σας. Δοκιμάστε ξανά αργότερα ή αλλάξτε λογαριασμό.</string>
     <string name="ai_wallpaper_cancel">Ακύρωση</string>
     <string name="ai_wallpaper_click_to">Πατήστε για προβολή</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Δεν είναι δυνατή η δημιουργία ταπετσαρίας για αυτήν την εικόνα</string>
     <string name="ai_wallpaper_notification_title">Θέματα</string>
     <string name="ai_wallpaper_retry">Προσπαθήστε ξανά</string>
+    <string name="ai_wallpaper_select_generation_type">Τύπος εικόνας</string>
     <string name="ai_wallpaper_select_picture">Επιλογή φωτογραφιών</string>
     <string name="ai_wallpaper_selection_prompt">Επιλογή φωτογραφίας</string>
     <string name="ai_wallpaper_selection_prompt_message">Για καλύτερα αποτελέσματα, επιλέξτε ευκρινείς φωτογραφίες που ταιριάζουν στις ακόλουθες κατηγορίες.</string>
@@ -609,10 +624,25 @@
     <string name="friday_shortest">Παρ</string>
     <string name="function_introduction">Εισαγωγή</string>
     <string name="gallery">Συλλογή</string>
+    <string name="generation_time">Αυτό θα διαρκέσει περίπου %d δευτερόλεπτα</string>
     <string name="get_more_times">Αποκτήστε περισσότερα</string>
     <string name="get_points">Λήψη %1$s βαθμών</string>
     <string name="go_login">Σύνδεση</string>
     <string name="go_upgrade_push">Ενημέρωση</string>
+    <string name="group_photo_all_images_invalid">Οι επιλεγμένες εικόνες πορτρέτου και παρασκηνίου δεν πληρούν τις προδιαγραφές. Δοκιμάστε διαφορετικές φωτογραφίες.</string>
+    <string name="group_photo_bg_image_invalid">Αυτή η φωτογραφία παραβιάζει τις οδηγίες μας. Δοκιμάστε μια άλλη.</string>
+    <string name="group_photo_generation">Δημιουργία με AI</string>
+    <string name="group_photo_history_entry">Ιστορικό ομαδικών φωτογραφιών</string>
+    <string name="group_photo_image_invalid">Αυτή η φωτογραφία παραβιάζει τις οδηγίες μας. Δοκιμάστε μια άλλη.</string>
+    <string name="group_photo_image_review_failed">Ο έλεγχος της εικόνας απέτυχε</string>
+    <string name="group_photo_image_verify_failed">Η επαλήθευση της εικόνας απέτυχε</string>
+    <string name="group_photo_network_error">Ελέγξτε τις ρυθμίσεις του δικτύου σας</string>
+    <string name="group_photo_optional">(Προαιρετικό)</string>
+    <string name="group_photo_required">(Υποχρεωτικό)</string>
+    <string name="group_photo_result_description">Ανεβάστε φωτογραφίες για να δημιουργήσετε μια εξατομικευμένη ομαδική φωτογραφία με τη βοήθεια του AI</string>
+    <string name="group_photo_sensitive_content_detected">Εντοπίστηκε ευαίσθητο περιεχόμενο στην εικόνα. Δοκιμάστε μια άλλη φωτογραφία.</string>
+    <string name="group_photo_template_section">Πρότυπα για ομαδικές φωτογραφίες</string>
+    <string name="group_photo_title">Ομαδική Φωτογραφία AI</string>
     <string name="have_no_pay_method_toast">Δεν ήταν δυνατή η εύρεση μεθόδου πληρωμής</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Θερμίδες</string>
@@ -1242,6 +1272,10 @@ mm"</string>
     <string name="pet_waive_payment">Εάν εγκαταλείψετε τώρα, η πληρωμή σας δεν θα ολοκληρωθεί. Έξοδος ούτως ή άλλως;</string>
     <string name="peyment_pay_now_btn">Πληρωμή</string>
     <string name="peyment_theme_detail_buy_btn">Αγοράστε %1s</string>
+    <string name="phone_case_ensure_clear_case">Βεβαιωθείτε ότι η επιλεγμένη εικόνα δείχνει καθαρά τη θήκη του τηλεφώνου.</string>
+    <string name="phone_case_select_from_album">Συλλογή</string>
+    <string name="phone_case_select_photo">Επιλογή φωτογραφίας</string>
+    <string name="phone_case_take_photo">Κάμερα</string>
     <string name="phone_ringtone">Κουδούνισμα</string>
     <string name="picker_more_theme">Ξεκλειδώστε την Οθόνη κλειδώματος για να ανοίξετε τα Θέματα</string>
     <string name="please_input_signature">Εισαγάγετε την υπογραφή σας</string>
@@ -1251,6 +1285,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Έχετε ερωτήσεις για τους βαθμούς σας;</string>
     <string name="points_detail_reward_download_desc">Αμοιβή για λήψη εφαρμογής</string>
     <string name="points_detail_reward_video_desc">Αμοιβή για παρακολούθηση βίντεο</string>
+    <string name="points_exchange_current_points_label">Τρέχοντες βαθμοί: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Όλες οι εργασίες για σήμερα ολοκληρώθηκαν. Επιστρέψτε αύριο!</string>
+    <string name="points_exchange_permanent_desc">Μόνιμη</string>
+    <string name="points_exchange_shortage_desc">Απαιτούνται ακόμη %1$s %2$d</string>
     <string name="points_insufficient">Δεν υπάρχουν αρκετοί βαθμοί</string>
     <string name="points_mall_activity_rules">Λεπτομέρειες</string>
     <string name="points_mall_my_points_label">Οι βαθμοί μου</string>
@@ -1316,9 +1354,9 @@ mm"</string>
     <string name="read_write_file">Πρόσβαση και αποθήκευση αρχείων σε αυτή τη συσκευή</string>
     <string name="read_write_file_a">Πρόσβαση και αποθήκευση αρχείων και φωτογραφιών που είναι αποθηκευμένα στη συσκευή σας (για την αποθήκευση του περιεχομένου που έχετε λάβει)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Επιλέξτε έως και %d εικόνες</string>
-    <string name="rear_ai_app_upper_limit_toast">Δεν είναι δυνατή η προσθήκη περισσότερων εφαρμογών. Διαγράψτε μερικές και δοκιμάστε ξανά.</string>
+    <string name="rear_ai_app_upper_limit_toast">Δεν είναι δυνατή η προσθήκη περισσότερων καρτών εφαρμογών. Διαγράψτε μερικές και δοκιμάστε ξανά.</string>
     <string name="rear_edit_abandon">Απόρριψη αλλαγών;</string>
-    <string name="rear_screen_ai_app">Δημιουργήστε εφαρμογές lite με AI</string>
+    <string name="rear_screen_ai_app">Εφαρμογές GenAI</string>
     <string name="rear_screen_ai_app_add_image">Προσθήκη εικόνας</string>
     <string name="rear_screen_ai_app_added_list_title">Προστέθηκε στην πίσω οθόνη</string>
     <string name="rear_screen_ai_app_added_to_screen">Προστέθηκε στην πίσω οθόνη</string>
@@ -1327,25 +1365,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Διαγραφή επιλεγμένων εφαρμογών;</string>
     <string name="rear_screen_ai_app_delete_failed">Αδυναμία διαγραφής. Προσπαθήστε ξανά.</string>
     <string name="rear_screen_ai_app_deleted">Επιτυχής διαγραφή</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Εισαγάγετε την ιδέα σας:</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Εισαγάγετε λέξεις-κλειδιά ή περιγράψτε την ιδέα σας με μια εικόνα για να δημιουργήσετε γρήγορα μια εφαρμογή</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Εισαγάγετε την ιδέα σας και βελτιώστε τη με τη βοήθεια της τεχνητής νοημοσύνης για καλύτερα αποτελέσματα</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Περιγράψτε την ιδέα σας με λέξεις-κλειδιά για να δημιουργήσετε γρήγορα μια εφαρμογή</string>
     <string name="rear_screen_ai_app_featured_title">Προτεινόμενα</string>
     <string name="rear_screen_ai_app_generate">Δημιουργία</string>
     <string name="rear_screen_ai_app_generate_failed">Αδυναμία δημιουργίας</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Αδυναμία δημιουργίας. Προσπαθήστε ξανά.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Αδυναμία δημιουργίας κάρτας εφαρμογής. Περιμένετε ένα με δύο λεπτά και προσπαθήστε ξανά.</string>
     <string name="rear_screen_ai_app_generating">"Δημιουργία…
 Εκτιμώμενος χρόνος: %1$d–%2$d λεπ"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Αδυναμία διαγραφής εργασιών που βρίσκονται σε εξέλιξη</string>
     <string name="rear_screen_ai_app_my_gen_title">Δημιουργήθηκε από εμένα</string>
-    <string name="rear_screen_ai_app_notification_completed">Η εφαρμογή lite σας είναι έτοιμη</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Εφαρμογή lite για την πίσω οθόνη</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Δημιουργία εφαρμογής lite (%1$d-%2$d λεπ)</string>
+    <string name="rear_screen_ai_app_notification_completed">Η κάρτα εφαρμογής σας είναι έτοιμη</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Κάρτα εφαρμογής για την πίσω οθόνη</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Δημιουργία κάρτας εφαρμογής (%1$d-%2$d λεπ)</string>
     <string name="rear_screen_ai_app_polish">Βελτίωση</string>
     <string name="rear_screen_ai_app_polishing">Βελτίωση…</string>
     <string name="rear_screen_ai_app_re_edit">Επεξεργασία ξανά</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Αφαίρεση επιλεγμένων εφαρμογών από την πίσω οθόνη;</string>
     <string name="rear_screen_ai_app_remove_from_screen">Αφαίρεση</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Δεν είναι δυνατή η διαγραφή όλων των εφαρμογών lite ταυτόχρονα</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Δεν είναι δυνατή η διαγραφή όλων των καρτών εφαρμογών ταυτόχρονα</string>
     <string name="rear_screen_ai_app_review_failed">Δεν πέρασε τον έλεγχο</string>
     <string name="rear_screen_ai_app_review_failed_alert">Επεξεργαστείτε και μετά προσπαθήστε ξανά</string>
     <string name="rear_screen_ai_app_review_pending">Υπό αξιολόγηση</string>
@@ -1357,9 +1395,14 @@ mm"</string>
     <string name="rear_screen_ai_app_usage_limit_message">Δεν είναι δυνατή η δημιουργία περισσότερων σήμερα. Δοκιμάστε ξανά αύριο.</string>
     <string name="rear_screen_ai_app_usage_limit_title">Δεν είναι δυνατή η δημιουργία περισσότερων</string>
     <string name="rear_screen_aod_setting">Πάντα ενεργή οθόνη</string>
-    <string name="rear_screen_aod_setting_title">AOD Πίσω οθόνης</string>
+    <string name="rear_screen_aod_setting_title">AOD πίσω οθόνης</string>
     <string name="rear_screen_apply_fail">Αδυναμία εφαρμογής</string>
     <string name="rear_screen_brightness_adjustment">Φωτεινότητα πίσω οθόνης</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Έχετε χρησιμοποιήσει %d φορά δωρεάν. Αν διαγράψετε αυτό το στοιχείο, δεν θα επαναφερθεί.</string>
+    <string name="rear_screen_delete_confirm_message">Τα διαγραμμένα στοιχεία θα αφαιρεθούν από όλες τις συσκευές σας και το σύννεφο.</string>
+    <string name="rear_screen_delete_confirm_title">Διαγραφή επιλεγμένων εφαρμογών;</string>
+    <string name="rear_screen_demo_device_unsupported">Αυτή η λειτουργία δεν υποστηρίζεται σε συσκευές επίδειξης.</string>
+    <string name="rear_screen_device_untrusted">Επαληθεύστε τη συσκευή για να μπορείτε να χρησιμοποιήσετε αυτήν τη δυνατότητα</string>
     <string name="rear_screen_edit_color_hsl_title">Προσαρμογή χρώματος</string>
     <string name="rear_screen_edit_color_hue">Απόχρωση</string>
     <string name="rear_screen_edit_color_lightness">Φωτεινότητα</string>
@@ -1367,21 +1410,27 @@ mm"</string>
     <string name="rear_screen_edit_title_color">Χρώμα</string>
     <string name="rear_screen_edit_title_font_size">Μέγεθος γραμματοσειράς</string>
     <string name="rear_screen_edit_title_font_thickness">Πάχος γραμματοσειράς</string>
+    <string name="rear_screen_free_usage_limit_title">Δεν είναι δυνατή η δημιουργία περισσότερων</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Μπορείτε να δημιουργήσετε στις %2$d/%1$d δωρεάν.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Μπορείτε να δημιουργήσετε τη μέρα %d του ερχόμενου μήνα δωρεάν.</string>
     <string name="rear_screen_list_title">Πίσω οθόνη</string>
     <string name="rear_screen_more_suggestion">Περισσότερα</string>
     <string name="rear_screen_notice">Ειδοποιήσεις πίσω οθόνης</string>
     <string name="rear_screen_pocket_musician">Εξομοιωτής τσέπης</string>
     <string name="rear_screen_screenshot">Στιγμιότυπο πίσω οθόνης</string>
     <string name="rear_screen_service_assistant">Διαχείριση πίσω οθόνης</string>
-    <string name="rear_screen_settings_entry_widget">Lite εφαρμογές</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Δημιουργημένο από AI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Οι lite εφαρμογές μου</string>
-    <string name="rear_screen_settings_entry_widget_store">Κατάστημα Εφαρμογών Lite</string>
+    <string name="rear_screen_settings_entry_widget">Κάρτες εφαρμογών</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Εφαρμογές GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Οι κάρτες εφαρμογών μου</string>
+    <string name="rear_screen_settings_entry_widget_store">Κατάστημα καρτών εφαρμογών</string>
     <string name="rear_screen_smart_display_description">Όταν χρησιμοποιείται η μπροστινή οθόνη, η πίσω οθόνη θα απενεργοποιηθεί αυτόματα μετά από λίγο για εξοικονόμηση μπαταρίας</string>
     <string name="rear_screen_smart_display_title">Έξυπνη οθόνη</string>
+    <string name="rear_screen_stop_generate_confirm_message">Έχετε δημιουργήσει %d στοιχείο δωρεάν. Αν σταματήσετε τώρα, δεν θα επαναφερθεί.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Διακοπή δημιουργίας;</string>
     <string name="rear_screen_sunlight_mode">Λειτουργία ηλιακού φωτός</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Προσαρμόστε τη φωτεινότητα σε έντονο φως περιβάλλοντος για να αποτρέψετε το πολύ σκοτείνιασμα της οθόνης</string>
     <string name="rear_screen_template_upper_limit">Δεν είναι δυνατή η προσθήκη περισσότερων. Διαγράψτε μία στις Ρυθμίσεις > Πίσω οθόνη και δοκιμάστε ξανά.</string>
+    <string name="rear_screen_unsupported_tip">Αδυναμία χρήσης της λειτουργίας</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Συλλογή</string>
     <string name="rear_screen_wallpaper_empty">Τίποτα</string>
@@ -1691,6 +1740,8 @@ mm"</string>
     <string name="status_purchased">Αγοράστηκε</string>
     <string name="status_redeemed">Έγινε εξαργύρωση</string>
     <string name="still_apply">Εφαρμογή</string>
+    <string name="stop">Διακοπή</string>
+    <string name="stop_generation">Διακοπή</string>
     <string name="storage_file">Για αποθήκευση ληφθέντων στοιχείων</string>
     <string name="submission_successfully">Επιτυχής υποβολή</string>
     <string name="subscription_service_shutdown_tip">Οι εγγεγραμμένες ταπετσαρίες δεν εμφανίζονται πλέον επειδή χρησιμοποιείτε άλλη υπηρεσία. Μπορείτε να εφαρμόσετε ξανά μια εγγεγραμμένη ταπετσαρία.</string>
@@ -1726,6 +1777,7 @@ mm"</string>
     <string name="tab">Καρτέλα</string>
     <string name="talkback_contact_preview_image">Προεπισκόπηση Επαφών</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Εικόνα</string>
     <string name="talkback_launcher_preview_image">Προεπισκόπηση Αρχικής οθόνης</string>
     <string name="talkback_live_preview_image">Ζωντανή επισκόπηση</string>
     <string name="talkback_lockscreen_preview_image">Προεπισκόπηση Οθόνης κλειδώματος</string>

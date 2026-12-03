@@ -16,7 +16,7 @@
     <string name="HIPS_Perm_External_Storage">Acessar e salvar itens no armazenamento</string>
     <string name="HIPS_Perm_External_Storage_Desc">Acessar e salvar fotos no armazenamento interno</string>
     <string name="HIPS_Perm_External_Storage_Group">Gerenciar permissões de armazenamento</string>
-    <string name="HIPS_Perm_External_Storage_Group_Desc">Selecione quais apps têm permissão para acessar</string>
+    <string name="HIPS_Perm_External_Storage_Group_Desc">Selecione quais itens os apps têm permissão para acessar</string>
     <string name="HIPS_Perm_GetInstall_Desc">Acessar a lista de apps instalados neste dispositivo</string>
     <string name="HIPS_Perm_Intl_group_name_calendar">Agenda</string>
     <string name="HIPS_Perm_Intl_group_name_call_log">Histórico de chamadas</string>
@@ -217,7 +217,7 @@
     <string name="anti_peeping_notification_channel_name">Detectar o olhar de outra pessoa</string>
     <string name="anti_peeping_notification_got_it">Entendido</string>
     <string name="anti_peeping_notification_protect_content">Não lembrar novamente</string>
-    <string name="anti_peeping_notification_title">Proteja sua privacidade</string>
+    <string name="anti_peeping_notification_title">Alerta de privacidade</string>
     <string name="anti_peeping_privacy_auto_close_des">Esse recurso pode aumentar ligeiramente o consumo de energia e será desativado quando o modo de economia de bateria estiver ativado.</string>
     <string name="anti_peeping_privacy_auto_close_title">Desliga automaticamente quando o modo de economia de bateria está ativado</string>
     <string name="anti_peeping_privacy_statement_des">"Depois de ativar esse recurso, este dispositivo usará a câmera frontal para verificar se alguém além de você está olhando para a tela quando os apps selecionados forem exibidos em tela cheia. Se for detectada a presença de outra pessoa, você receberá um aviso de privacidade.
@@ -693,7 +693,7 @@ Se você ainda não definiu um bloqueio de tela, siga as instruções para defin
     <string name="auto_start_close">Restringir</string>
     <string name="auto_start_hint">Atenção</string>
     <string name="auto_start_hint_desc">%1$s não poderá receber mensagens em tempo real se você desativar o início automático. Desativar mesmo assim?</string>
-    <string name="auto_start_tips">Este recurso otimizará a permissão de início automático para apps que você não utiliza com frequência para melhorar o desempenho do dispostiivo.</string>
+    <string name="auto_start_tips">Este recurso otimizará a permissão de início automático para apps que você não utiliza com frequência para melhorar o desempenho do dispositivo.</string>
     <string name="auto_task_condition_choose_battery_level_down">Quando a bateria atingir um certo nível</string>
     <string name="auto_task_condition_choose_end_time">Hora de término</string>
     <string name="auto_task_condition_choose_ontime">Timer</string>
@@ -2654,7 +2654,7 @@ mas também aumenta o consumo de energia e permite que seu dispositivo superaque
     <string name="gb_shoulder_key_settings_title">Usar botões pop-up para o Game Turbo</string>
     <string name="gb_shoulder_key_settings_title_new">Início rápido do Game Turbo</string>
     <string name="gb_shoulder_set_left_right">Configurar [%s]</string>
-    <string name="gb_shoulder_set_title">Ative os botões pop-up para confirmá-los</string>
+    <string name="gb_shoulder_set_title">Ative os botões pop-up para configurá-los</string>
     <string name="gb_shoulder_set_title2">Mova [%s] para qualquer posição funcional e use-o pelos botões pop-up</string>
     <string name="gb_shoulder_single_trigger">Ação</string>
     <string name="gb_shoulder_subsection_down">Pressionar</string>
@@ -2712,7 +2712,7 @@ mas também aumenta o consumo de energia e permite que seu dispositivo superaque
     <string name="gb_voice_changer_dlg_button_refuse">Restringir</string>
     <string name="gb_voice_changer_dlg_title">Alterador de voz</string>
     <string name="gb_voice_changer_free">Grátis</string>
-    <string name="gb_voice_changer_gender_female">Femininio</string>
+    <string name="gb_voice_changer_gender_female">Feminino</string>
     <string name="gb_voice_changer_gender_man">Masculino</string>
     <string name="gb_voice_changer_headset">Conecte os fones de ouvido para usar o retorno em tempo real</string>
     <string name="gb_voice_changer_lady">Mulher</string>
@@ -3639,7 +3639,7 @@ Você pode desativar a opção \"Ajustar estatísticas de dados automaticamente\
     <string name="net_free_booster_new_user_tip">Obtenha um game booster gratuito e concorra a um tyelefone Xiaomi!</string>
     <string name="net_free_booster_new_user_title">Presente para novos usuários</string>
     <string name="net_overdue">Sessão encerrada</string>
-    <string name="network_assistant_privacy">Para acompanhar o uso de dados por app, coletamos informações tais como nomes de pacotes, uso de WLAN e dados móveis, uso de dados em pico e fora de pico, e quando WLAN e dados móveis estão ativados. Estas informações são armazenadas localmente em seu dispositivo.</string>
+    <string name="network_assistant_privacy"><Data>Com o Uso de dados, você pode gerenciar seu consumo de dados móveis, corrigir seu consumo, comprar dados e visualizar os rankings de uso de dados. Este app precisa se conectar à rede e requer permissão de localização para fornecer serviços como dados móveis, saldo, cartão SIM e compras de assinaturas.&lt;br/>Leia e concorde com a &lt;a href=%1$s>Política de Privacidade e Segurança&lt;/a>.</Data></string>
     <string name="network_assistant_privacy_title">Enviar dados de diagnóstico de uso de apps e de rede</string>
     <string name="network_blocked_connected_open_wifi">Conectado a uma rede pública</string>
     <string name="network_blocked_notification_summary">Testar a rede</string>
@@ -4341,6 +4341,7 @@ a Ultra economia de bateria"</string>
     <string name="peep_protection_v2_category_suggest">Recomendado</string>
     <string name="peep_protection_v2_category_tip_dismiss">Não, obrigado</string>
     <string name="peep_protection_v2_category_tip_message">Deixe o Xiaomi Hyper XiaoAi te ajudar a criar grupos personalizados de apps. Por exemplo, você pode adicionar Galeria, Senhas e Notas a um grupo de exibição de privacidade chamado “Metrô”. Você também pode dizer ao Xiaomi Hyper XiaoAi como deseja que seus apps sejam agrupados e adicionar outras regras de ativação inteligentes.</string>
+    <string name="peep_protection_v2_category_tip_message_v2">Deixe o Xiaomi Hyper XiaoAi te ajudar a criar grupos personalizados de apps. Por exemplo, você pode adicionar Galeria, Senhas e Notas a um grupo de exibição de privacidade chamado “Trabalho”. Você também pode dizer ao Xiaomi Hyper XiaoAi como deseja que seus apps sejam agrupados e adicionar outras regras de ativação inteligentes.</string>
     <string name="peep_protection_v2_category_tip_prompt">Crie um grupo de apps para a Tela de privacidade. Adicione %1$s a este grupo, nomeie-o como \"Privado\", e ative a Tela de privacidade para estes apps.</string>
     <string name="peep_protection_v2_category_tip_title">Crie seu próprio grupo</string>
     <string name="peep_protection_v2_color_inversion_closed_msg">Este recurso não funciona com a inversão de cores. A Tela de Privacidade da Xiaomi está desativada.</string>
@@ -4456,6 +4457,7 @@ Como complemento à visibilidade reduzida em ângulos laterais, o sistema pode a
     <string name="peep_protection_v2_peep_island_action_dismiss_v2">Ignorar</string>
     <string name="peep_protection_v2_peep_island_subtitle_v2">Não lembrar novamente</string>
     <string name="peep_protection_v2_privacy_statement">Este recurso utiliza dados faciais para detectar o olhar. Todos os dados são processados no seu dispositivo e não serão compartilhados.</string>
+    <string name="peep_protection_v2_recommend_skip">Agora não</string>
     <string name="peep_protection_v2_recommend_title">Apps recomendados</string>
     <string name="peep_protection_v2_search_app">Tela de privacidade de app;tela de privacidade para apps;Apps selecionados</string>
     <string name="peep_protection_v2_search_empty_hint">Os resultados de pesquisa aparecerão aqui</string>
@@ -4480,8 +4482,10 @@ Como complemento à visibilidade reduzida em ângulos laterais, o sistema pode a
     <string name="peep_protection_v2_smart_enable_no_strategy_hint_v2">Ainda não há regras. Você pode criar regras de ativação inteligente baseadas na localização no (click)Xiaomi Hyper XiaoAi(/click).</string>
     <string name="peep_protection_v2_smart_enable_page_desc">No (click)Xiaomi Hyper XiaoAi(/click), você pode configurar regras inteligentes baseadas na localização, como ativar automaticamente a Tela de privacidade em tela cheia quando estiver no metrô. Quando chegar ao local especificado, a Tela de privacidade será ativada conforme a sua regra.</string>
     <string name="peep_protection_v2_smart_enable_page_desc_v2">No modo Pro do (click)Xiaomi Hyper XiaoAi(/click), você pode definir regras de ativação inteligente baseadas na localização, como “Ativar automaticamente a tela de privacidade em tela cheia quando eu estiver no metrô”. Ao chegar a um local especificado, a tela de privacidade será ativada automaticamente de acordo com suas regras.</string>
+    <string name="peep_protection_v2_smart_enable_page_desc_v4">No modo Pro do (click)Xiaomi Hyper XiaoAi(/click), você pode definir regras de ativação inteligente baseadas na localização, como “Ativar automaticamente a tela de privacidade em tela cheia quando eu estiver no trabalho”. Ao chegar a um local especificado, a tela de privacidade será ativada automaticamente de acordo com suas regras.</string>
     <string name="peep_protection_v2_smart_enable_prompt">Me ajude a criar uma regra da Tela de privacidade: costumo usar meu telefone no metrô e em cafés. Crie regras para essas situações e ative automaticamente a Tela de privacidade para as redes sociais e grupos financeiros quando eu chegar a esses locais.</string>
     <string name="peep_protection_v2_smart_enable_prompt_copied">Copiado com sucesso</string>
+    <string name="peep_protection_v2_smart_enable_prompt_v2">Ajude-me a criar uma regra de exibição de privacidade: sempre que eu estiver a menos de %d metros do escritório, ative a exibição de privacidade para o grupo de redes sociais e desative-a quando eu sair. Além disso, crie um grupo de apps chamado “Exibição por categoria” que inclua o Galeria e o Mensagens. Quando eu estiver em um café, ative a exibição de privacidade para esse grupo e desative-a quando eu sair.</string>
     <string name="peep_protection_v2_smart_enable_sio_unavailable">Permita o acesso para poder usar este recurso</string>
     <string name="peep_protection_v2_smart_enable_switch_desc">Identificar cenários e ativar ou desativar automaticamente a Tela de privacidade</string>
     <string name="peep_protection_v2_smart_enable_wifi_tip">Mantenha o Wi-Fi ativado para ajudar a acionar as regras inteligentes com mais precisão. Alguns locais podem ser reconhecidos com atraso ou não reconhecidos quando o Wi-Fi estiver desativado.</string>
@@ -4490,7 +4494,7 @@ Como complemento à visibilidade reduzida em ângulos laterais, o sistema pode a
     <string name="peep_protection_v2_smart_page_header_title">Ativado automaticamente para páginas específicas sensíveis</string>
     <string name="peep_protection_v2_smart_page_intro">Mesmo que você se esqueça de adicionar alguns apps, o modo de privacidade será ativado automaticamente quando você abrir páginas confidenciais, como as de inserção de senha, pagamentos, transferências e mensagens.</string>
     <string name="peep_protection_v2_smart_page_switch_title">Tela de privacidade para página</string>
-    <string name="peep_protection_v2_status_off">Gravação de chamadas desativada</string>
+    <string name="peep_protection_v2_status_off">Desativado</string>
     <string name="peep_protection_v2_status_on">Ativar</string>
     <string name="peep_protection_v2_strategy_action_disable_category">Desativar a Tela de privacidade para %s</string>
     <string name="peep_protection_v2_strategy_action_disable_deep">Desativar a Privacidade aprimorada</string>
@@ -4676,6 +4680,7 @@ Como complemento à visibilidade reduzida em ângulos laterais, o sistema pode a
     <string name="permission_instruction_write_contacts">Essa permissão permite que os apps adicionem, excluam e editem contatos.</string>
     <string name="permission_instruction_write_settings">Esta permissão permite que os apps possam modificar as configurações do sistema. Apps maliciosos podem usar esta permissão para modificar as configurações de seu sistema e afetar o uso normal de seu dispositivo.</string>
     <string name="permission_legacy_storage">Acessar fotos, vídeos, áudio e arquivos</string>
+    <string name="permission_modify_selected_media">Gerenciar conteúdo permitido</string>
     <string name="permission_oaid_desc">Permitir que %1$s rastreie as suas atividades em outros apps e sites da web?</string>
     <string name="permission_only_opening_screen">Restringir acesso durante a abertura do app</string>
     <string name="permission_permission_control_closed_desc_dialog_msg">Apps não solicitarão sua permissão antes de ler seus contatos, ver seu histórico de chamadas, alterar configurações do sistema, ou acessar a câmera e outras funções do dispositivo. Você pode ativar esta função nas Configurações de permissões.</string>
@@ -5181,7 +5186,7 @@ Como complemento à visibilidade reduzida em ângulos laterais, o sistema pode a
     <string name="privacy_apps_shield_message_title">Ocultar notificações</string>
     <string name="privacy_apps_tutorial">Gestos</string>
     <string name="privacy_apps_tutorial_dlg_message_1">Afaste dois dedos na Tela inicial para ver os apps ocultos</string>
-    <string name="privacy_apps_tutorial_dlg_message_2">Osbervação: Quando você oculta um app, apenas o seu atalho da Tela inicial é oculto.</string>
+    <string name="privacy_apps_tutorial_dlg_message_2">Observação: Quando você oculta um app, apenas o seu atalho da Tela inicial é oculto.</string>
     <string name="privacy_apps_tutorial_dlg_title">Como encontrar apps ocultos</string>
     <string name="privacy_apps_tutorial_prompt_pageone">Este recurso permite que você oculte ícones de apps para que eles não apareçam na sua Tela inicial.</string>
     <string name="privacy_apps_tutorial_prompt_pagethree">Depois de inserir a senha, a pasta com os apps ocultos aparecerá.</string>
@@ -6310,7 +6315,7 @@ A formatação apagará o conteúdo existente no ^2. Para evitar a perda de dado
     <string name="sunday_shortest">Dom</string>
     <string name="superpower_dialog_button_disable_dialog">Não mostrar novamente</string>
     <string name="superpower_dialog_button_ok">OK</string>
-    <string name="superpower_dialog_massage">A Ultra economia de bateria restringe os recursos com grande consumo de energia e diminui o desempenho do dispositivo para manter as funcionalidades básicas (ex.: chamadas, SMS e conexão de rede) funcionando pelo máximo de tempo possível. Ativar a Ultra economia de energia?</string>
+    <string name="superpower_dialog_massage">A Ultra economia de bateria restringe os recursos com grande consumo de energia e diminui o desempenho do dispositivo para manter as funcionalidades básicas (ex.: chamadas, SMS e conexão de rede) funcionando pelo máximo de tempo possível. Ativar a Ultra economia de bateria?</string>
     <string name="superpower_dialog_title">Ultra economia de bateria</string>
     <string name="superpower_notification_low_temp_btn_txt">Ativar</string>
     <string name="superpower_notification_low_temp_summary">O Modo de resistência a frio pode economizar mais bateria quando a Ultra economia de bateria está ativada e a temperatura ambiente está extremamente baixa</string>
@@ -6371,7 +6376,7 @@ A formatação apagará o conteúdo existente no ^2. Para evitar a perda de dado
     <string name="system_permission_declare_no_say_no_analytics">Se você não quiser conceder estas permissões, você pode cancelar sua inscrição em Configurações > Configurações adicionais > Privacidade > Programa de Experiência do Usuário.</string>
     <string name="system_permission_declare_no_say_no_non_mandatory">Se você optar por não conceder as permissões requeridas ou não permitir que coletemos e usemos os seus dados, você não poderá usar os recursos relacionados.</string>
     <string name="system_permission_declare_optional">Para lhe fornecer serviços adicionais durante o uso do app, podemos precisar das seguintes permissões: %s. Você pode ajustar suas preferências de permissões a qualquer momento nas Configurações.</string>
-    <string name="system_permission_declare_optional_default_grant"><Data>Para fornecer uma melhor experiência ao usuário, este app precisa das seguintes permissões adicionais: %1s. Para mais detalhes sobre como processamos as suas informações pessoais, toque &lt;a href=\"test\">aqui&lt;/a>. Você pode gerencias as suas permissões a qualquer momento nas Configurações.</Data></string>
+    <string name="system_permission_declare_optional_default_grant"><Data>Para fornecer uma melhor experiência ao usuário, este app precisa das seguintes permissões adicionais: %1s. Para mais detalhes sobre como processamos as suas informações pessoais, toque &lt;a href=\"test\">aqui&lt;/a>. Você pode gerenciar as suas permissões a qualquer momento nas Configurações.</Data></string>
     <string name="system_permission_declare_perm_separator">", "</string>
     <string name="system_permission_declare_privacy_declare">Este app precisa se conectar à internet e requer as seguintes permissões para funcionar normalmente:</string>
     <string name="system_permission_declare_privacy_no_network">Este app precisa das seguintes permissões para poder funcionar normalmente:</string>
@@ -6561,7 +6566,7 @@ A formatação apagará o conteúdo existente no ^2. Para evitar a perda de dado
     <string name="title_flow_rank">Uso de dados móveis</string>
     <string name="title_flow_verify">Comparar contagem</string>
     <string name="title_flow_verify_failed">Não foi possível ajustar por 5 dias seguidos</string>
-    <string name="title_flow_verify_failed_new">Não foi possível ajustar por %d diias seguidos</string>
+    <string name="title_flow_verify_failed_new">Não foi possível ajustar por %d dias seguidos</string>
     <string name="title_garbage_clean">O tamanho do cache de apps atingiu %s</string>
     <string name="title_garbage_less">Cache do app pequeno</string>
     <string name="title_garbage_lib">Atualizar def. de limpeza</string>
@@ -6785,7 +6790,7 @@ Os dados restantes incluem dados remanescentes do mês anterior."</string>
     <string name="unknown_operator">Você pode ligar para %2$s para confirmar os detalhes do seu plano com %1$s.</string>
     <string name="unknown_package">Não tem certeza sobre qual é o seu plano?</string>
     <string name="unlike">Não, obrigado</string>
-    <string name="unlimited_cellular_data_monthly">Plano iliminato</string>
+    <string name="unlimited_cellular_data_monthly">Plano ilimitado</string>
     <string name="unlock_failed">Erro interno</string>
     <string name="unlock_pattern"><u>Padrão</u></string>
     <string name="unlock_pattern_to_bind_fingerprint">Insira a senha para ativar a impressão digital</string>
@@ -6833,7 +6838,7 @@ Os dados restantes incluem dados remanescentes do mês anterior."</string>
     <string name="use_for_open_applock">Para ativar o bloqueio de apps</string>
     <string name="use_immediately">Usar</string>
     <string name="use_lock_screen_password_type">Senha da Tela de bloqueio</string>
-    <string name="use_other_ime_warn">Taclados de terceiros podem gravar tudo o que você digita, incluindo senhas e outras informações confidenciais.</string>
+    <string name="use_other_ime_warn">Teclados de terceiros podem gravar tudo o que você digita, incluindo senhas e outras informações confidenciais.</string>
     <string name="use_private_password_type">Senha de proteção de privacidade</string>
     <string name="user_define_title">Adicionar regras</string>
     <string name="user_guide">Deslize para cima para descobrir novos jogos</string>

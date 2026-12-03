@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">အပျော့</string>
+    <string name="UVI_level_0">နိမ့်</string>
     <string name="UVI_level_1">အသင့်အတင့်</string>
-    <string name="UVI_level_2">အပြင်း</string>
-    <string name="UVI_level_3">အလွန်ပြင်း</string>
-    <string name="UVI_level_4">ပြင်းထန်</string>
+    <string name="UVI_level_2">မြင့်</string>
+    <string name="UVI_level_3">အလွန်မြင့်</string>
+    <string name="UVI_level_4">အလွန်အကဲ</string>
     <string name="abandon">ဖျက်ရန်</string>
     <string name="about_ai_wallpaper">အကြောင်း</string>
     <string name="accessibility_sliding_button_state_description_off">ပိတ်ခဲ့သည်</string>
@@ -34,6 +34,16 @@
     <string name="ai_app_unsupported_type_generation">ဤအက်(ပ်)ကို ထုတ်မရပါ</string>
     <string name="ai_apply_wallpaper">သုံးရန်</string>
     <string name="ai_cannot_scrolling_with_the_screen">ဤနောက်ခံပုံအတွက် လှိမ့်ခြင်းကို ဖွင့်မရပါ</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">အယ်လဘမ်အားလုံး</string>
     <string name="ai_creativity_local_album_pictures">ပြခန်းမှပုံ</string>
     <string name="ai_creativity_my_doppelganger">ကျွန်ုပ်၏အဗာတာများ</string>
@@ -54,7 +64,7 @@
     <string name="ai_generate_fail">ထုတ်မရပါ</string>
     <string name="ai_generate_forbid">ဤအင်္ဂါရပ်ကို အဆင့်မြှင့်နေသည်။ စောင့်မျှော်ပါ။</string>
     <string name="ai_generate_latter">တစ်မိနစ်၊ နှစ်မိနစ်စောင့်ပြီး ပြန်လုပ်ကြည့်ပါ။</string>
-    <string name="ai_generate_loading">ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်နေသည်…</string>
+    <string name="ai_generate_loading">AI နှင့် ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်နေသည်…</string>
     <string name="ai_generate_message">ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်ပါက အငြိမ်နောက်ခံပုံအပေါ် အပြောင်းအလဲများကို သိမ်းမည်မဟုတ်ပါ။ ယခုထုတ်လိုသလား။</string>
     <string name="ai_generate_text">ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်ရန်</string>
     <string name="ai_generate_title">ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်လိုသလား။</string>
@@ -74,6 +84,10 @@
     <string name="ai_inquire_apply_wallpaper">နောက်ခံပုံသုံးလိုသလား။</string>
     <string name="ai_is_calculating_segment">အတိမ်အနက်အထူးပြုလုပ်ချက်ကို AI နှင့် ထုတ်နေသည်…</string>
     <string name="ai_moving_your_wallpaper">သင့်နောက်ခံပုံများကို AI က အသက်သွင်းပေးပုံကို ကြည့်ပါ</string>
+    <string name="ai_phone_case_aspect_ratio_message">ပုံစံအချိုး 1:2.5 နှင့် 2.5:1 ကြား ပုံတစ်ပုံရွေးပါ။</string>
+    <string name="ai_phone_case_generate_error">ထုတ်မရပါ</string>
+    <string name="ai_phone_case_notify_complete">အောင်မြင်စွာထုတ်ပြီးပါပြီ</string>
+    <string name="ai_phone_case_notify_title">AI ဖုန်းဘူးခွံ</string>
     <string name="ai_select_again">ရွေးရန်</string>
     <string name="ai_select_images_in_the_following_formats">အောက်ပါ ပံ့ပိုးသောဖောမတ်တစ်ခုကို ရွေးပါ - JPG၊ JPEG၊ PNG၊ BMP၊ WEBP၊ HEIC သို့မဟုတ် HEIF</string>
     <string name="ai_select_message">သင်ရွေးထားသောပုံများအတွက် ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်မရပါ။ အကောင်းဆုံးရလဒ်အတွက် ရှုခင်း၊ မြို့၊ အပင် သို့မဟုတ် ကားများ၏ ရှင်းလင်းသောပုံများကို ရွေးပါ။</string>
@@ -83,7 +97,7 @@
     <string name="ai_service_unavailable">ဝန်ဆောင်မှု မရနိုင်ပါ</string>
     <string name="ai_service_unavailable_content">ကျွန်ုပ်တို့၏စံညွှန်းများကို ချိုးဖောက်ထား၍ သင့်အကောင့်ကို ဆိုင်းငံ့ထားသည်။ နောက်မှပြန်လုပ်ကြည့်ပါ။</string>
     <string name="ai_waiting_in_line_please_wait">ဆာဗာအလုပ်များနေသည်။ တစ်မိနစ်ခန့်ကြာနိုင်သည်။</string>
-    <string name="ai_wallpaper">AI ဒိုင်းနမစ် နောက်ခံပုံများ</string>
+    <string name="ai_wallpaper">AI နှင့် ဒိုင်းနမစ်နောက်ခံပုံ ထုတ်ရန်</string>
     <string name="ai_wallpaper_account_exception">သင့်အကောင့်တွင် ပြဿနာရှိပုံရသည်။ နောက်မှပြန်လုပ်ကြည့်ပါ သို့မဟုတ် အကောင့်ပြောင်းပါ။</string>
     <string name="ai_wallpaper_cancel">မလုပ်တော့</string>
     <string name="ai_wallpaper_click_to">ကြည့်ရန်တို့ပါ</string>
@@ -109,6 +123,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">ဤပုံအတွက် နောက်ခံပုံထုတ်မရပါ</string>
     <string name="ai_wallpaper_notification_title">သင်း(မ်)များ</string>
     <string name="ai_wallpaper_retry">ပြန်လုပ်ကြည့်ရန်</string>
+    <string name="ai_wallpaper_select_generation_type">ပုံအမျိုးအစား</string>
     <string name="ai_wallpaper_select_picture">ဓာတ်ပုံများရွေးရန်</string>
     <string name="ai_wallpaper_selection_prompt">ဓာတ်ပုံရွေးရန်</string>
     <string name="ai_wallpaper_selection_prompt_message">အကောင်းဆုံးရလဒ်အတွက် အောက်ပါအမျိုးအစားများနှင့် ကိုက်ညီသော ရှင်းလင်းသောပုံများကို ရွေးပါ။</string>
@@ -446,10 +461,25 @@
     <string name="friday_shortest">သောကြာ</string>
     <string name="function_introduction">မိတ်ဆက်</string>
     <string name="gallery">ပြခန်း</string>
+    <string name="generation_time">၎င်းက %d စက္ကန့်ခန့် ကြာပါမည်</string>
     <string name="get_more_times">ပိုရယူရန်</string>
     <string name="get_points">%1$s မှတ် ရယူရန်</string>
     <string name="go_login">အကောင့်ဝင်ရန်</string>
     <string name="go_upgrade_push">အပ်ပဒိတ်လုပ်ရန်</string>
+    <string name="group_photo_all_images_invalid">ရွေးထားသောပုံတူနှင့် နောက်ခံပုံများက လိုအပ်ချက်နှင့် မကိုက်ပါ။ အခြားပုံများစမ်းကြည့်ပါ။</string>
+    <string name="group_photo_bg_image_invalid">ဤဓာတ်ပုံက ကျွန်ုပ်တို့၏စည်းမျဉ်းများကို ချိုးဖောက်သည်။ နောက်တစ်ပုံစမ်းကြည့်ပါ။</string>
+    <string name="group_photo_generation">AI နှင့် ထုတ်ရန်</string>
+    <string name="group_photo_history_entry">အုပ်စုပုံမှတ်တမ်း</string>
+    <string name="group_photo_image_invalid">ဤဓာတ်ပုံက ကျွန်ုပ်တို့၏စည်းမျဉ်းများကို ချိုးဖောက်သည်။ နောက်တစ်ပုံစမ်းကြည့်ပါ။</string>
+    <string name="group_photo_image_review_failed">ပုံသုံးသပ်ချက်မအောင်ပါ</string>
+    <string name="group_photo_image_verify_failed">ပုံအတည်ပြုခြင်းမအောင်ပါ</string>
+    <string name="group_photo_network_error">ကွန်ရက်ဆက်တင်စစ်ပါ</string>
+    <string name="group_photo_optional">(ချန်လှပ်နိုင်သည်)</string>
+    <string name="group_photo_required">(လိုအပ်သည်)</string>
+    <string name="group_photo_result_description">AI နှင့် စိတ်ကြိုက်အုပ်စုပုံထုတ်ရန် ဓာတ်ပုံများတင်ပါ</string>
+    <string name="group_photo_sensitive_content_detected">ပုံတွင် ထိရှလွယ်သောအကြောင်းအရာ တွေ့ထားသည်။ နောက်တစ်ပုံစမ်းကြည့်ပါ။</string>
+    <string name="group_photo_template_section">အုပ်စုပုံတန်းပလိတ်</string>
+    <string name="group_photo_title">AI အုပ်စုပုံ</string>
     <string name="have_no_pay_method_toast">ငွေပေးချေနည်းလမ်း မတွေ့ပါ</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s၊ %2$s</string>
     <string name="health_chart_calories_unit">ကယ်လိုရီများ</string>
@@ -1009,6 +1039,10 @@ mm"</string>
     <string name="pet_waive_payment">ယခုထွက်လျှင် ငွေပေးချေမှု ပြီးမြောက်မည်မဟုတ်ပါ။ မဖြစ်မနေထွက်လိုသလား။</string>
     <string name="peyment_pay_now_btn">ပေးချေရန်</string>
     <string name="peyment_theme_detail_buy_btn">%1s ကို ဝယ်ရန်</string>
+    <string name="phone_case_ensure_clear_case">ရွေးထားသောပုံတွင် ဖုန်းဘူးခွံကို ရှင်းလင်းစွာပြထားကြောင်း သေချာပါစေ။</string>
+    <string name="phone_case_select_from_album">ပြခန်း</string>
+    <string name="phone_case_select_photo">ဓာတ်ပုံရွေးပါ</string>
+    <string name="phone_case_take_photo">ကင်မရာ</string>
     <string name="phone_ringtone">ဖုန်းမြည်သံ</string>
     <string name="picker_more_theme">သင်း(မ်)များဖွင့်ရန် သော့ခတ်မျက်နှာပြင်ကို သော့ဖွင့်ပါ</string>
     <string name="please_input_signature">လက်မှတ်ထည့်ရန်</string>
@@ -1018,6 +1052,10 @@ mm"</string>
     <string name="points_detail_feedback_label">သင့်အမှတ်များအကြောင်း မေးခွန်းများရှိသလား။</string>
     <string name="points_detail_reward_download_desc">အက်(ပ်)ဒေါင်းလုဒ်လုပ်ခြင်းအတွက် ဆု</string>
     <string name="points_detail_reward_video_desc">ဗီဒီယိုကြည့်ခြင်းအတွက် ဆု</string>
+    <string name="points_exchange_current_points_label">လက်ရှိအမှတ် - %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">ယနေ့အတွက် အလုပ်တာဝန်အားလုံး ပြီးပါပြီ။ မနက်ဖြန်ပြန်လာပါ။</string>
+    <string name="points_exchange_permanent_desc">ရာသက်ပန်</string>
+    <string name="points_exchange_shortage_desc">%1$s %2$d ထပ်လိုသည်</string>
     <string name="points_insufficient">အမှတ်မလုံလောက်ပါ</string>
     <string name="points_mall_activity_rules">အသေးစိတ်</string>
     <string name="points_mall_my_points_label">ကျွန်ုပ်၏အမှတ်များ</string>
@@ -1080,9 +1118,9 @@ mm"</string>
     <string name="read_write_file">ဤစက်ပေါ်မှ ဖိုင်များကို ဝင်ရောက်သိမ်းဆည်းမည်</string>
     <string name="read_write_file_a">သင့်စက်တွင်သိမ်းထားသော ဖိုင်များနှင့် ဓာတ်ပုံများကို ဖတ်ရန်နှင့် သိမ်းရန် (ဒေါင်းလုဒ်လုပ်ထားသောအရာများကို သိမ်းရန်)</string>
     <string name="rear_ai_app_pic_count_limit_toast">အများဆုံး %d ပုံအထိ ရွေးပါ</string>
-    <string name="rear_ai_app_upper_limit_toast">အက်(ပ်)များထပ်ထည့်မရပါ။ အချို့ကိုဖျက်ပြီး ထပ်လုပ်ကြည့်ပါ။</string>
+    <string name="rear_ai_app_upper_limit_toast">အက်(ပ်)ကတ်များထပ်ထည့်မရပါ။ အချို့ကိုဖျက်ပြီး ထပ်လုပ်ကြည့်ပါ။</string>
     <string name="rear_edit_abandon">အပြောင်းအလဲများ ဖျက်လိုသလား။</string>
-    <string name="rear_screen_ai_app">ပေါ့ပါးအက်(ပ်)များကို AI နှင့် ထုတ်ရန်</string>
+    <string name="rear_screen_ai_app">GenAI အက်(ပ်)များ</string>
     <string name="rear_screen_ai_app_add_image">ပုံထည့်ပါ</string>
     <string name="rear_screen_ai_app_added_list_title">နောက်ဖက်မျက်နှာပြင်သို့ ထည့်ထားသည်</string>
     <string name="rear_screen_ai_app_added_to_screen">နောက်ဖက်မျက်နှာပြင်သို့ ထည့်ထားသည်</string>
@@ -1091,25 +1129,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">ရွေးထားသောအက်(ပ်)များကို ဖျက်လိုသလား။</string>
     <string name="rear_screen_ai_app_delete_failed">ဖျက်မရပါ။ ထပ်လုပ်ကြည့်ပါ။</string>
     <string name="rear_screen_ai_app_deleted">အောင်မြင်စွာဖျက်ပြီးပါပြီ</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">သင့်အိုင်ဒီယာကိုထည့်ပါ</string>
-    <string name="rear_screen_ai_app_edit_subtitle">အက်(ပ်)တစ်ခုအမြန် ဖန်တီးရန် သော့ချက်စကားလုံးများထည့်ပါ သို့မဟုတ် သင့်အိုင်ဒီယာကို ပုံနှင့်ဖော်ပြပါ</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">ရလဒ်များပိုကောင်းရန် သင့်အိုင်ဒီယာကိုထည့်ပြီး AI နှင့် အချောသတ်ပါ</string>
+    <string name="rear_screen_ai_app_edit_subtitle">အက်(ပ်)တစ်ခု အမြန်ဖန်တီးရန် သင့်အိုင်ဒီယာကို သော့ချက်စကားလုံးများနှင့် ဖော်ပြပါ</string>
     <string name="rear_screen_ai_app_featured_title">အထူးပြုလုပ်ထားသည်</string>
     <string name="rear_screen_ai_app_generate">ထုတ်ရန်</string>
     <string name="rear_screen_ai_app_generate_failed">ထုတ်မရပါ</string>
-    <string name="rear_screen_ai_app_generate_failed_content">ထုတ်မရပါ။ ထပ်လုပ်ကြည့်ပါ။</string>
+    <string name="rear_screen_ai_app_generate_failed_content">အက်(ပ်)ကတ်ထုတ်မရပါ။ တစ်မိနစ်၊ နှစ်မိနစ်စောင့်ပြီး ပြန်လုပ်ကြည့်ပါ။</string>
     <string name="rear_screen_ai_app_generating">"ထုတ်နေသည်…
 ခန့်မှန်းကြာချိန် - %1$d–%2$d မိနစ်"</string>
     <string name="rear_screen_ai_app_item_not_deletable">ဆောင်ရွက်ဆဲအလုပ်တာဝန်များကို ဖျက်မရပါ</string>
     <string name="rear_screen_ai_app_my_gen_title">ကျွန်ုပ်ဖန်တီးထားသည်</string>
-    <string name="rear_screen_ai_app_notification_completed">သင့်ပေါ့ပါးအက်(ပ်)အသင့်ဖြစ်ပါပြီ</string>
-    <string name="rear_screen_ai_app_notification_generate_content">နောက်ဖက်မျက်နှာပြင်အတွက် ပေါ့ပါးအက်(ပ်)</string>
-    <string name="rear_screen_ai_app_notification_generate_title">ပေါ့ပါးအက်(ပ်)ထုတ်နေသည် (%1$d-%2$d မိနစ်)</string>
+    <string name="rear_screen_ai_app_notification_completed">သင့်အက်(ပ်)ကတ် အသင့်ဖြစ်ပါပြီ</string>
+    <string name="rear_screen_ai_app_notification_generate_content">နောက်ဖက်မျက်နှာပြင်အတွက် အက်(ပ်)ကတ်</string>
+    <string name="rear_screen_ai_app_notification_generate_title">အက်(ပ်)ကတ်ထုတ်နေသည် (%1$d-%2$d မိနစ်)</string>
     <string name="rear_screen_ai_app_polish">အချောသတ်ရန်</string>
     <string name="rear_screen_ai_app_polishing">အချောသတ်နေသည်…</string>
     <string name="rear_screen_ai_app_re_edit">ပြန်ပြင်ရန်</string>
     <string name="rear_screen_ai_app_remove_confirm_title">ရွေးထားသောအက်(ပ်)များကို နောက်ဖက်မျက်နှာပြင်မှ ဖျက်လိုသလား။</string>
     <string name="rear_screen_ai_app_remove_from_screen">ဖြုတ်ရန်</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">တစ်ကြိမ်တည်းနှင့် ပေါ့ပါးအက်(ပ်)အားလုံးကို ဖျက်မရပါ</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">တစ်ကြိမ်တည်းနှင့် အက်(ပ်)ကတ်အားလုံးကို ဖျက်မရပါ</string>
     <string name="rear_screen_ai_app_review_failed">သုံးသပ်မှုမအောင်ပါ</string>
     <string name="rear_screen_ai_app_review_failed_alert">ပြင်ပြီးထပ်လုပ်ကြည့်ပါ</string>
     <string name="rear_screen_ai_app_review_pending">သုံးသပ်နေသည်</string>
@@ -1124,6 +1162,11 @@ mm"</string>
     <string name="rear_screen_aod_setting_title">နောက်ဖက်မျက်နှာပြင် AOD</string>
     <string name="rear_screen_apply_fail">သုံးမရပါ</string>
     <string name="rear_screen_brightness_adjustment">နောက်ဖက်မျက်နှာပြင်တောက်ပမှု</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">%d ကြိမ် အခမဲ့ထုတ်ထားသည်။ ဤအရာကိုဖျက်လျှင် ၎င်းကို ပြန်ယူမရပါ။</string>
+    <string name="rear_screen_delete_confirm_message">ဖျက်ထားသောအရာများကို သင့်စက်အားလုံးနှင့် ကလောက်မှ ဖြုတ်လိုက်ပါမည်။</string>
+    <string name="rear_screen_delete_confirm_title">ရွေးထားသောအက်(ပ်)များကို ဖျက်လိုသလား။</string>
+    <string name="rear_screen_demo_device_unsupported">ဤအင်္ဂါရပ်ကို ဒီမိုအစမ်းသုံးစက်များတွင် မပံ့ပိုးပါ။</string>
+    <string name="rear_screen_device_untrusted">ဤအင်္ဂါရပ်သုံးနိုင်ရန် ဤစက်ကို အတည်ပြုပါ</string>
     <string name="rear_screen_edit_color_hsl_title">စိတ်ကြိုက်အရောင်</string>
     <string name="rear_screen_edit_color_hue">အရောင်အသွေး</string>
     <string name="rear_screen_edit_color_lightness">ဖျော့အား</string>
@@ -1131,21 +1174,27 @@ mm"</string>
     <string name="rear_screen_edit_title_color">အရောင်</string>
     <string name="rear_screen_edit_title_font_size">ဖောင့်အရွယ်အစား</string>
     <string name="rear_screen_edit_title_font_thickness">ဖောင့်အထူအပါး</string>
+    <string name="rear_screen_free_usage_limit_title">ထပ်ထုတ်မရပါ</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">%2$d/%1$d တွင် အခမဲ့ထုတ်နိုင်သည်။</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">နောက်လတွင် ရက် %d ၌ အခမဲ့ထုတ်နိုင်သည်။</string>
     <string name="rear_screen_list_title">နောက်ဖက်မျက်နှာပြင်</string>
     <string name="rear_screen_more_suggestion">အခြား</string>
     <string name="rear_screen_notice">နောက်ဖက်မျက်နှာပြင်အသိပေးချက်များ</string>
     <string name="rear_screen_pocket_musician">အိတ်ဆောင်ကြိုးမဲ့ဂစ်တာ</string>
     <string name="rear_screen_screenshot">နောက်ဖက်မျက်နှာပြင်မျက်နှာပြင်ရိုက်ချက်</string>
     <string name="rear_screen_service_assistant">နောက်ဖက်မျက်နှာပြင်ကို စီမံခန့်ခွဲရန်</string>
-    <string name="rear_screen_settings_entry_widget">ပေါ့ပါးအက်(ပ်)များ</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">AI နှင့် ထုတ်သည်</string>
-    <string name="rear_screen_settings_entry_widget_mine">ကျွန်ုပ်၏ပေါ့ပါးအက်(ပ်)များ</string>
-    <string name="rear_screen_settings_entry_widget_store">ပေါ့ပါးအက်(ပ်)စတိုး</string>
+    <string name="rear_screen_settings_entry_widget">အက်(ပ်)ကတ်များ</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI အက်(ပ်)များ</string>
+    <string name="rear_screen_settings_entry_widget_mine">ကျွန်ုပ်၏အက်(ပ်)ကတ်များ</string>
+    <string name="rear_screen_settings_entry_widget_store">အက်(ပ်)ကတ်စတိုး</string>
     <string name="rear_screen_smart_display_description">ရှေ့ဖက်မျက်နှာပြင်သုံးနေစဉ် ခေတ္တကြာလျှင် ဓာတ်ခဲချွေတာရန်အတွက် နောက်ဖက်မျက်နှာပြင် အလိုအလျောက်ပိတ်ပါမည်</string>
     <string name="rear_screen_smart_display_title">စမတ်မျက်နှာပြင်</string>
+    <string name="rear_screen_stop_generate_confirm_message">%d ခု အခမဲ့ထုတ်ထားသည်။ ယခုရပ်လျှင် ၎င်းကို ပြန်ယူမရပါ။</string>
+    <string name="rear_screen_stop_generate_confirm_title">ထုတ်ခြင်းကို ရပ်လိုသလား။</string>
     <string name="rear_screen_sunlight_mode">နေရောင်ခြည်မုဒ်</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">မျက်နှာပြင်အလွန်မှောင်ခြင်းမှ ကာကွယ်ရန် တောက်ပမှုကို ပတ်ဝန်ကျင်အလင်းအားအပြင်းနှင့် ညှိပါ</string>
     <string name="rear_screen_template_upper_limit">ထပ်ထည့်မရပါ။ ဆက်တင် > နောက်ဖက်မျက်နှာပြင်တွင် တစ်ခုဖြုတ်ပြီး ထပ်လုပ်ကြည့်ပါ။</string>
+    <string name="rear_screen_unsupported_tip">ဤအင်္ဂါရပ်ကိုသုံးမရပါ</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">ပြခန်း</string>
     <string name="rear_screen_wallpaper_empty">တစ်ခုမျှမရှိပါ</string>
@@ -1449,6 +1498,8 @@ mm"</string>
     <string name="status_purchased">ဝယ်ထားသည်</string>
     <string name="status_redeemed">လဲလှယ်ထားသည်</string>
     <string name="still_apply">သုံးရန်</string>
+    <string name="stop">ရပ်ရန်</string>
+    <string name="stop_generation">ရပ်ရန်</string>
     <string name="storage_file">ဒေါင်းလုဒ်လုပ်ထားသော အိုင်တမ်များကို သိမ်းဆည်းရန်အတွက်</string>
     <string name="submission_successfully">အောင်မြင်စွာတင်ပြီးပါပြီ</string>
     <string name="subscription_service_shutdown_tip">အခြားဝန်ဆောင်မှုသုံးနေသောကြောင့် စာရင်းသွင်းရယူထားသော နောက်ခံပုံများကို မပြတော့ပါ။ စာရင်းသွင်းရယူထားသော နောက်ခံပုံကို ပြန်သုံးနိုင်သည်။</string>
@@ -1482,6 +1533,7 @@ mm"</string>
     <string name="system_precust">ကြိုတင်ထည့်သွင်းမည်</string>
     <string name="talkback_contact_preview_image">အဆက်အသွယ်အစမ်းကြည့်</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">ပုံ</string>
     <string name="talkback_launcher_preview_image">ပင်မမျက်နှာပြင် အစမ်းကြည့်</string>
     <string name="talkback_live_preview_image">တိုက်ရိုက်အစမ်းကြည့်</string>
     <string name="talkback_lockscreen_preview_image">သော့ခတ်မျက်နှာပြင်အစမ်းကြည့်</string>

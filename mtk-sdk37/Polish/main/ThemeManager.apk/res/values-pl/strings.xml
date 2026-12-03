@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Nie można wygenerować tej aplikacji</string>
     <string name="ai_apply_wallpaper">Zastosuj</string>
     <string name="ai_cannot_scrolling_with_the_screen">W przypadku tej tapety nie można włączyć przewijania</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Wszystkie albumy</string>
     <string name="ai_creativity_local_album_pictures">Obraz z Galerii</string>
     <string name="ai_creativity_my_doppelganger">Moje awatary</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Nie udało się wygenerować</string>
     <string name="ai_generate_forbid">Pracujemy nad usprawnieniem funkcji. Więcej informacji wkrótce.</string>
     <string name="ai_generate_latter">Poczekaj minutę lub dwie i spróbuj ponownie.</string>
-    <string name="ai_generate_loading">Generowanie tapety dynamicznej…</string>
+    <string name="ai_generate_loading">Generowanie tapety za pomocą SI…</string>
     <string name="ai_generate_message">Jeśli wygenerujesz tapetę dynamiczną, zmiany w wersji statycznej nie zostaną zapisane. Wygenerować?</string>
     <string name="ai_generate_text">Wygeneruj tapetę dynamiczną</string>
     <string name="ai_generate_title">Wygenerować tapetę dynamiczną?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Zastosuj tapetę?</string>
     <string name="ai_is_calculating_segment">Generowanie efektu głębi za pomocą SI…</string>
     <string name="ai_moving_your_wallpaper">Ożyw tapety z pomocą sztucznej inteligencji</string>
+    <string name="ai_phone_case_aspect_ratio_message">Wybierz obraz o proporcjach mieszczących się w zakresie od 1:2,5 do 2,5:1.</string>
+    <string name="ai_phone_case_generate_error">Nie udało się wygenerować</string>
+    <string name="ai_phone_case_notify_complete">Wygenerowano pomyślnie</string>
+    <string name="ai_phone_case_notify_title">Etui na telefon SI</string>
     <string name="ai_select_again">Wybierz</string>
     <string name="ai_select_images_in_the_following_formats">Wybierz jeden z obsługiwanych formatów plików: JPG, JPEG, PNG, BMP, WEBP, HEIC lub HEIF.</string>
     <string name="ai_select_message">Nie można wygenerować dynamicznej tapety przy użyciu wybranych zdjęć. Aby uzyskać najlepsze wyniki, wybierz wyraźne zdjęcia krajobrazów, miast, roślin lub samochodów.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Usługa niedostępna</string>
     <string name="ai_service_unavailable_content">W wyniku naruszenia regulaminu Twoje konto zostało zawieszone. Spróbuj ponownie później.</string>
     <string name="ai_waiting_in_line_please_wait">Serwer jest zajęty. Może to chwilę potrwać.</string>
-    <string name="ai_wallpaper">Dynamiczne tapety SI</string>
+    <string name="ai_wallpaper">Wygeneruj dynamiczną tapetę za pomocą SI</string>
     <string name="ai_wallpaper_account_exception">Wygląda na to, że wystąpił problem z kontem. Spróbuj ponownie później lub przełącz się na inne konto.</string>
     <string name="ai_wallpaper_cancel">Anuluj</string>
     <string name="ai_wallpaper_click_to">Dotknij aby wyświetlić</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Nie można wygenerować tapety na podstawie wybranego obrazu</string>
     <string name="ai_wallpaper_notification_title">Motywy</string>
     <string name="ai_wallpaper_retry">Spróbuj ponownie</string>
+    <string name="ai_wallpaper_select_generation_type">Typ obrazu</string>
     <string name="ai_wallpaper_select_picture">Wybierz zdjęcia</string>
     <string name="ai_wallpaper_selection_prompt">Wybierz zdjęcie</string>
     <string name="ai_wallpaper_selection_prompt_message">Najlepsze wyniki uzyskasz, wybierając wyraźne zdjęcia pasujące do poniższych kategorii.</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Pt.</string>
     <string name="function_introduction">Wprowadzenie</string>
     <string name="gallery">Galeria</string>
+    <string name="generation_time">Proces zajmie ok. %d sek.</string>
     <string name="get_more_times">Uzyskaj więcej</string>
     <string name="get_points">Zdobądź %1$s punktów</string>
     <string name="go_login">Zaloguj się</string>
     <string name="go_upgrade_push">Zaktualizuj</string>
+    <string name="group_photo_all_images_invalid">Wybrany portret i tło nie spełniają wymagań. Wybierz inne zdjęcia.</string>
+    <string name="group_photo_bg_image_invalid">Zdjęcie jest niezgodne z naszymi wytycznymi. Wybierz inne.</string>
+    <string name="group_photo_generation">Wygeneruj za pomocą SI</string>
+    <string name="group_photo_history_entry">Historia zdjęć grupowych</string>
+    <string name="group_photo_image_invalid">Zdjęcie jest niezgodne z naszymi wytycznymi. Wybierz inne.</string>
+    <string name="group_photo_image_review_failed">Obraz nie przeszedł weryfikacji</string>
+    <string name="group_photo_image_verify_failed">Obraz nie przeszedł weryfikacji</string>
+    <string name="group_photo_network_error">Sprawdź ustawienia sieci</string>
+    <string name="group_photo_optional">(Opcjonalne)</string>
+    <string name="group_photo_required">(Wymagane)</string>
+    <string name="group_photo_result_description">Prześlij zdjęcia, aby wygenerować spersonalizowane zdjęcie grupowe za pomocą SI</string>
+    <string name="group_photo_sensitive_content_detected">Na zdjęciu wykryto wrażliwe treści. Wybierz inne zdjęcie.</string>
+    <string name="group_photo_template_section">Szablony zdjęć grupowych</string>
+    <string name="group_photo_title">Grupowe zdjęcie SI</string>
     <string name="have_no_pay_method_toast">Nie udało się znaleźć metody płatności</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s/%2$s</string>
     <string name="health_chart_calories_unit">Kalorie</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Jeśli wyjdziesz w tym momencie, Twoja płatność nie zostanie zrealizowana. Wyjść mimo to?</string>
     <string name="peyment_pay_now_btn">Zapłać</string>
     <string name="peyment_theme_detail_buy_btn">Kup %1s</string>
+    <string name="phone_case_ensure_clear_case">Upewnij się, że na wybranym zdjęciu wyraźnie widać etui telefonu.</string>
+    <string name="phone_case_select_from_album">Galeria</string>
+    <string name="phone_case_select_photo">Wybierz zdjęcie</string>
+    <string name="phone_case_take_photo">Aparat</string>
     <string name="phone_ringtone">Dzwonek</string>
     <string name="picker_more_theme">Odblokuj Ekran blokady, aby otworzyć Motywy</string>
     <string name="please_input_signature">Wprowadź swój podpis</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Masz pytania na temat punktów?</string>
     <string name="points_detail_reward_download_desc">Nagroda za pobranie aplikacji</string>
     <string name="points_detail_reward_video_desc">Nagroda za obejrzenie wideo</string>
+    <string name="points_exchange_current_points_label">Obecna liczba punktów: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Wszystkie zadania na dziś zostały wykonane. Wróć jutro!</string>
+    <string name="points_exchange_permanent_desc">Na stałe</string>
+    <string name="points_exchange_shortage_desc">Brakuje jeszcze %1$s %2$d</string>
     <string name="points_insufficient">Za mało punktów</string>
     <string name="points_mall_activity_rules">Szczegóły</string>
     <string name="points_mall_my_points_label">Moje punkty</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Dostęp i zapisywanie plików na tym urządzeniu</string>
     <string name="read_write_file_a">Dostęp oraz zapisywanie plików i zdjęć przechowywanych na Twoim urządzeniu (w celu przechowywania pobranych treści)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Wybierz maks. %d obrazów</string>
-    <string name="rear_ai_app_upper_limit_toast">Nie można dodać więcej aplikacji. Usuń część z nich i spróbuj ponownie.</string>
+    <string name="rear_ai_app_upper_limit_toast">Nie można dodać więcej kart aplikacji. Usuń niektóre i spróbuj ponownie.</string>
     <string name="rear_edit_abandon">Odrzucić zmiany?</string>
-    <string name="rear_screen_ai_app">Wygeneruj aplikacje Lite za pomocą SI</string>
+    <string name="rear_screen_ai_app">Aplikacje GenAI</string>
     <string name="rear_screen_ai_app_add_image">Dodaj obraz</string>
     <string name="rear_screen_ai_app_added_list_title">Dodano do tylnego wyświetlacza</string>
     <string name="rear_screen_ai_app_added_to_screen">Dodano do tylnego wyświetlacza</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Usunąć wybrane aplikacje?</string>
     <string name="rear_screen_ai_app_delete_failed">Nie udało się usunąć. Spróbuj ponownie.</string>
     <string name="rear_screen_ai_app_deleted">Usunięto pomyślnie</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Opisz swój pomysł</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Wpisz słowa kluczowe lub opisz swój pomysł za pomocą obrazu, aby stworzyć aplikację</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Opisz swój pomysł i dopracuj go za pomocą AI, aby uzyskać lepsze wyniki</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Opisz swój pomysł słowami kluczowymi, aby szybko stworzyć aplikację</string>
     <string name="rear_screen_ai_app_featured_title">Polecane</string>
     <string name="rear_screen_ai_app_generate">Generuj</string>
     <string name="rear_screen_ai_app_generate_failed">Nie udało się wygenerować</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Nie udało się wygenerować. Spróbuj ponownie.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Nie udało się wygenerować karty aplikacji. Poczekaj minutę lub dwie i spróbuj ponownie.</string>
     <string name="rear_screen_ai_app_generating">"Generowanie…
 Szacowany czas: %1$d–%2$d minut"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Nie można usunąć trwających zadań</string>
     <string name="rear_screen_ai_app_my_gen_title">Stworzone przeze mnie</string>
-    <string name="rear_screen_ai_app_notification_completed">Twoja aplikacja Lite jest gotowa</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Aplikacja Lite na tylny wyświetlacz</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Generowanie aplikacji Lite (%1$d-%2$d minut)</string>
+    <string name="rear_screen_ai_app_notification_completed">Twoja karta aplikacji jest gotowa</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Karta aplikacji na tylny wyświetlacz</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Generowanie karty aplikacji (%1$d-%2$d minut)</string>
     <string name="rear_screen_ai_app_polish">Dopracuj</string>
     <string name="rear_screen_ai_app_polishing">Dopracowywanie…</string>
     <string name="rear_screen_ai_app_re_edit">Edytuj ponownie</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Usuń wybrane aplikacje z tylnego wyświetlacza?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Usuń</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Nie można jednocześnie usunąć wszystkich aplikacji Lite</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Nie można jednocześnie usunąć wszystkich kart aplikacji</string>
     <string name="rear_screen_ai_app_review_failed">Aplikacja nie przeszła weryfikacji</string>
     <string name="rear_screen_ai_app_review_failed_alert">Edytuj, a następnie spróbuj ponownie</string>
     <string name="rear_screen_ai_app_review_pending">W trakcie weryfikacji</string>
@@ -1359,6 +1397,11 @@ Szacowany czas: %1$d–%2$d minut"</string>
     <string name="rear_screen_aod_setting_title">Ekran zawsze włączony na tylnym wyświetlaczu</string>
     <string name="rear_screen_apply_fail">Nie udało się zastosować</string>
     <string name="rear_screen_brightness_adjustment">Jasność tylnego wyświetlacza</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Wykorzystano %d raz za darmo. Jeśli usuniesz ten element, nie zostanie o przywrócony.</string>
+    <string name="rear_screen_delete_confirm_message">Wybrane pliki zostaną usunięte ze wszystkich urządzeń oraz chmury.</string>
+    <string name="rear_screen_delete_confirm_title">Usunąć wybrane aplikacje?</string>
+    <string name="rear_screen_demo_device_unsupported">Ta funkcja nie jest obsługiwana na urządzeniach demo.</string>
+    <string name="rear_screen_device_untrusted">Zweryfikuj urządzenie, aby móc korzystać z tej funkcji</string>
     <string name="rear_screen_edit_color_hsl_title">Kolor niestandardowy</string>
     <string name="rear_screen_edit_color_hue">Odcień</string>
     <string name="rear_screen_edit_color_lightness">Jasność</string>
@@ -1366,21 +1409,27 @@ Szacowany czas: %1$d–%2$d minut"</string>
     <string name="rear_screen_edit_title_color">Kolor</string>
     <string name="rear_screen_edit_title_font_size">Rozmiar czcionki</string>
     <string name="rear_screen_edit_title_font_thickness">Grubość czcionki</string>
+    <string name="rear_screen_free_usage_limit_title">Osiągnięto limit generowania</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Możesz bezpłatnie generować od %2$d.%1$d.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Możesz bezpłatnie generować %d. dnia następnego miesiąca.</string>
     <string name="rear_screen_list_title">Tylny wyświetlacz</string>
     <string name="rear_screen_more_suggestion">Więcej</string>
     <string name="rear_screen_notice">Powiadomienia na tylnym wyświetlaczu</string>
     <string name="rear_screen_pocket_musician">Kieszonkowy strummer</string>
     <string name="rear_screen_screenshot">Zrzut ekranu tylnego wyświetlacza</string>
     <string name="rear_screen_service_assistant">Zarządzaj tylnym wyświetlaczem</string>
-    <string name="rear_screen_settings_entry_widget">Aplikacje Lite</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Wygenerowane przez SI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Moje aplikacje Lite</string>
-    <string name="rear_screen_settings_entry_widget_store">Sklep z aplikacjami Lite</string>
+    <string name="rear_screen_settings_entry_widget">Karty aplikacji</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Aplikacje GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Moje karty aplikacji</string>
+    <string name="rear_screen_settings_entry_widget_store">Sklep kart aplikacji</string>
     <string name="rear_screen_smart_display_description">W przypadku korzystania z przedniego wyświetlacza tylny wyświetlacz wyłączy się automatycznie po pewnym czasie, aby oszczędzać baterię</string>
     <string name="rear_screen_smart_display_title">Inteligentne zarządzanie ekranami</string>
+    <string name="rear_screen_stop_generate_confirm_message">Wygenerowano bezpłatnie %d element. Jeśli zatrzymasz generowanie, nie zostanie on przywrócony.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Zatrzymać generowanie?</string>
     <string name="rear_screen_sunlight_mode">Tryb słoneczny</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Dostosuj jasność do silnego światła otoczenia, aby zapobiec zbytniemu ściemnianiu ekranu</string>
     <string name="rear_screen_template_upper_limit">Nie można dodać więcej. Usuń jeden z istniejących w: Ustawienia > Tylny wyświetlacz i spróbuj ponownie.</string>
+    <string name="rear_screen_unsupported_tip">Nie można skorzystać z tej funkcji</string>
     <string name="rear_screen_wallpaper_ai">SI</string>
     <string name="rear_screen_wallpaper_album">Galeria</string>
     <string name="rear_screen_wallpaper_empty">Brak</string>
@@ -1690,6 +1739,8 @@ Szacowany czas: %1$d–%2$d minut"</string>
     <string name="status_purchased">Zakupiono</string>
     <string name="status_redeemed">Wymieniono</string>
     <string name="still_apply">Zastosuj</string>
+    <string name="stop">Zatrzymaj</string>
+    <string name="stop_generation">Przerwij</string>
     <string name="storage_file">Do zapisywania pobranych elementów</string>
     <string name="submission_successfully">Przesłano pomyślnie</string>
     <string name="subscription_service_shutdown_tip">Subskrybowane tapety przestały się wyświetlać, ponieważ korzystasz z innej usługi. Masz jednak możliwość przywrócenia subskrypcji.</string>
@@ -1725,6 +1776,7 @@ Szacowany czas: %1$d–%2$d minut"</string>
     <string name="tab">Karta</string>
     <string name="talkback_contact_preview_image">Podgląd kontaktów</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Obraz</string>
     <string name="talkback_launcher_preview_image">Podgląd ekranu głównego</string>
     <string name="talkback_live_preview_image">Podgląd na żywo</string>
     <string name="talkback_lockscreen_preview_image">Podgląd Ekranu blokady</string>
@@ -2073,7 +2125,7 @@ W dowolnym momencie możesz wycofać swoją zgodę na Politykę Prywatności Mot
     <string name="wind_direction_6">Wiatr zach.</string>
     <string name="wind_direction_7">Wiatr płn.-zach.</string>
     <string name="wind_direction_7_f">Wiatr płn.-zach.</string>
-    <string name="wind_format">%1$s | Poziom %2$s</string>
+    <string name="wind_format">%1$s | Siła %2$s</string>
     <string name="xiaoai_speech_not_installed_download">Pobierz</string>
     <string name="xiaoai_speech_not_installed_message">Pobierz i zainstaluj asystenta głosowego Mi SI, aby kontynuować.</string>
     <string name="xiaoai_speech_not_installed_title">Asystent głosowy Mi SI nie jest zainstalowany.</string>
