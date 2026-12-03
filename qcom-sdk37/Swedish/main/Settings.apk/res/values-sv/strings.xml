@@ -2298,7 +2298,7 @@ När %2$s är ansluten tar den emot alla samtal till %3$s."</string>
     <string name="bluetooth_unpair_dialog_forget_confirm_button">Glöm enhet</string>
     <string name="bluetooth_unpair_dialog_title">Vill du glömma enheten?</string>
     <string name="bluetooth_unpair_dialog_with_associations_body">Telefonen kopplas bort från %1$s. %2$s hanterar inte längre enheten</string>
-    <string name="bluetooth_unpairing">Frånkopplar…</string>
+    <string name="bluetooth_unpairing">Tar bort parkoppling…</string>
     <string name="bluetooth_version">Bluetooth-version</string>
     <string name="bluetooth_version_message">Uppdatera</string>
     <string name="bluetooth_wake">Väck telefonen med Bluetoothljud</string>
@@ -2392,7 +2392,7 @@ Du kan stänga av den här funktionen i Inställningar > Bluetooth > Parkopplade
     <string name="bt_absVolume_open_dialog_title">Observera</string>
     <string name="bt_absVolume_option_diasbled">%1$s spelar ljud</string>
     <string name="bt_absVolume_pre_title">Behåll volymen konstant</string>
-    <string name="bt_absVolume_summary">Håll volymen för Bluetooth-enheter och telefonen strikt konsekvent. Du kan slå på denna funktion när media inte spelas upp i bakgrunden.</string>
+    <string name="bt_absVolume_summary">Håll volymen för Bluetooth-enheter och telefonen strikt konsekvent. Du kan slå på och av denna funktion när media inte spelas upp i bakgrunden.</string>
     <string name="bt_accessibility_description_heading">Rubrik</string>
     <string name="bt_accessibility_description_select">Vald</string>
     <string name="bt_accessibility_description_unselect">Inte vald</string>
@@ -2960,6 +2960,7 @@ Prestandapanelen för chipp"</string>
     <string name="color_led_summary">Fungerar inte i DND-läge</string>
     <string name="color_led_title">LED-ljus</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Blanda</string>
     <string name="color_mixed_light">Blandad färg %d</string>
     <string name="color_mode_all_apps">Alla appar</string>
     <string name="color_mode_option_automatic">Adaptiva</string>
@@ -3678,6 +3679,7 @@ Denna inställning påverkar alla användare av denna enhet."</string>
     <string name="device_display_layout_title">Specialfunktioner</string>
     <string name="device_edit_title">Byt namn på enhet</string>
     <string name="device_feedback">Skicka feedback om den här enheten</string>
+    <string name="device_finders_subpage_title">Skydd för borttappad enhet</string>
     <string name="device_id">Enhets-ID för personliga rekommendationer</string>
     <string name="device_ime_keyboard_fold">Tangentbord för vikbara enheter</string>
     <string name="device_ime_keyboard_pad">Tangentbord för surfplattor</string>
@@ -4347,6 +4349,7 @@ Starta om enheten och försök igen."</string>
     <string name="evening">Eftermiddag</string>
     <string name="every_day">Varje dag</string>
     <string name="ex_func_find_device">Säkerhet - Hitta enhet</string>
+    <string name="ex_func_light_app_title">Appkort för bakre skärm</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Kan inte redigera mer idag</string>
     <string name="exceptional_case">Undantag</string>
     <string name="expand_button_title">Avancerat</string>
@@ -4420,7 +4423,7 @@ Anslut en extern skärm för att komma igång eller testa med en annan kabel"</s
     <string name="external_source_untrusted">Tillåts inte</string>
     <string name="extreme_threats_summary">Ta emot varningar om extrema hot mot liv och egendom</string>
     <string name="extreme_threats_title">Extrema hot</string>
-    <string name="eye_care_adjust_mode">Justeringsformat</string>
+    <string name="eye_care_adjust_mode">Justeringsstil</string>
     <string name="eye_care_classic_mode">Klassisk</string>
     <string name="eye_care_learn_more">Läs mer om ögonbekvämlighet</string>
     <string name="eye_care_mode_description">”Rytm” justerar automatiskt färgtemperaturen baserat på tid och användningsscenario. Den håller sig mer naturlig på dagen och varmare på natten. ”Klassisk” använder en fast färgtemperatur och måste justeras manuellt.</string>
@@ -4763,6 +4766,7 @@ Kontakta långivaren om du vill veta mer."</string>
     <string name="floating_window_switch_label_disable">Avaktivera svävande fönster</string>
     <string name="fluency_mode">Systemanimationer</string>
     <string name="fluency_mode_confirm_and_reboot">Starta om nu</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5050,6 +5054,8 @@ När du aktiverar automatisk säkerhetskopiering fjärrsparas enhets- och appdat
     <string name="gesture_button_next">Nästa</string>
     <string name="gesture_button_restart">Starta om</string>
     <string name="gesture_button_skip">Hoppa över</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Fungerar bara när hemskärmen är inställd på ”Klassisk” eller ”Med applåda”</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Dubbeltryck på en tom plats på hemskärmen för att stänga av skärmen</string>
     <string name="gesture_function_dialog_message">%1$s används för \"%2$s\". Ersätt med \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Dubbeltryck på låsskärmen för att väcka</string>
     <string name="gesture_lockcreen_sleep_title">Dubbeltryck på Låsskärmen för att försätta den i viloläge</string>
@@ -5080,8 +5086,8 @@ När du aktiverar automatisk säkerhetskopiering fjärrsparas enhets- och appdat
     <string name="gesture_title_recent_apps">Visa de senaste apparna</string>
     <string name="gesture_title_switch_apps">Byt app</string>
     <string name="gesture_to_split_screen">Gester</string>
-    <string name="gesture_wakeup_summary">Du kan dubbeltrycka för att stänga av skärmen, endast i temat \"Klassisk\" eller \"Gränslös\"</string>
-    <string name="gesture_wakeup_summary_2">Du kan dubbeltrycka för att stänga av skärmen, endast när du använder temat \"klassisk\"</string>
+    <string name="gesture_wakeup_summary">Börjar endast att gälla när \"Standard\" eller \"Gränslöst\" tema används</string>
+    <string name="gesture_wakeup_summary_2">Börjar endast att gälla när \"Standard\"-tema används</string>
     <string name="gesture_wakeup_title">Dubbeltryck för att väcka eller stänga av skärmen när enheten är låst</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6264,7 +6270,7 @@ Om dim enhet är borta kommer den här extrakontrollen fortfarande att hjälpa t
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Lås upp automatiskt om du anger rätt pinkod på minst sex siffror. Detta är något mindre säkert än att trycka på Retur för att bekräfta.</string>
     <string name="lock_screen_auto_pin_confirm_title">Bekräfta upplåsning automatiskt</string>
-    <string name="lock_screen_display_category_name">Låsskärm</string>
+    <string name="lock_screen_display_category_name">Anpassa låsskärm</string>
     <string name="lock_screen_fingerprint_style">Alternativ för låsskärm</string>
     <string name="lock_screen_intro_skip_dialog_text">Enhetens skyddsfunktioner aktiveras inte. Du kan inte hindra andra från att använda mobilen om den blir stulen eller tappas bort.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">Enhetens skyddsfunktioner aktiveras inte. Du kan inte hindra andra från att använda mobilen om den blir stulen, tappas bort eller återställs.</string>
@@ -6343,7 +6349,8 @@ En pinkod skyddar telefonen om den kommer bort eller blir stulen."</string>
     <string name="lock_screen_pin_skip_message">En pinkod skyddar telefonen om den kommer bort eller blir stulen</string>
     <string name="lock_screen_pin_skip_title">Vill du hoppa över pinkod?</string>
     <string name="lock_screen_settings_title">Låsskärm</string>
-    <string name="lock_screen_shortcuts_subtitle">Börjar endast att gälla när \"Klassiskt\" eller \"Gränslöst\" tema används.</string>
+    <string name="lock_screen_shortcuts_subtitle">Börjar endast att gälla när \"Standard\" eller \"Gränslöst\" tema används</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Börjar endast att gälla när \"Standard\"-tema används</string>
     <string name="lock_screen_shortcuts_title">Anpassa genvägar</string>
     <string name="lock_screen_signature_summary">Detta meddelande kommer visas på Låsskärmen</string>
     <string name="lock_screen_signature_title">Ägarinfo på Låsskärmen</string>
@@ -6592,11 +6599,11 @@ Om behörigheten nekas begränsar systemet hur länge appen kan utföra sådana 
     <string name="low_light_display_behavior_summary_on">På/%1$s</string>
     <string name="low_storage_summary">Ont om lagringsutrymme. %1$s används, %2$s ledigt</string>
     <string name="lyra_account_ap_summary">Tillåt närliggande plattor och datorer som är inloggade på ditt Xiaomi-konto att aktivera internetdelningen på den här enheten, och ansluta till den</string>
-    <string name="lyra_account_ap_summary_v2">Närliggande plattor och datorer som är inloggade på samma konto kan direkt använda din telefons nätverk</string>
+    <string name="lyra_account_ap_summary_v2">Telefoner, surfplattor och datorer i närheten som är inloggade på samma konto kan använda den här enhetens nätverk direkt</string>
     <string name="lyra_account_ap_title">Nätverksassistans</string>
     <string name="lyra_account_ap_title_v2">Delad anslutning</string>
     <string name="lyra_auto_connect_summary">Aktivera internetdelning automatiskt och anslut närliggande enheter som är inloggade på ditt Xiaomi-konto, om de inte är anslutna till nätverket</string>
-    <string name="lyra_auto_connect_summary_v2">Närliggande plattor och datorer som är inloggade på samma konto kommer automatiskt att använda din telefons nätverk när inte något internet finns tillgängligt.</string>
+    <string name="lyra_auto_connect_summary_v2">Telefoner, surfplattor och datorer i närheten som är inloggade på samma konto kommer automatiskt att använda den här enhetens nätverk när inget Internet är tillgängligt</string>
     <string name="lyra_auto_connect_title">Aktivera internetdelning automatiskt</string>
     <string name="lyra_auto_connect_title_v2">Dela automatiskt</string>
     <string name="m3_loading_indicator_content_description">Läser in</string>
@@ -8446,7 +8453,7 @@ Läs och acceptera %s innan du använder den här tjänsten."</string>
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">Visa ikoner för inkommande notifikationer</string>
     <string name="peep_protection_v2_banner_summary">Prova sekretessvisningsfunktioner som är exklusiva för den här enhetsmodellen</string>
-    <string name="peep_protection_v2_main_tile_label">Smart sekretessvisning</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi sekretessvisning</string>
     <string name="performance_category">Prestanda</string>
     <string name="perm_toggle_description">För appar och tjänster</string>
     <string name="permission_action_prompt">Fråga</string>
@@ -9417,9 +9424,9 @@ Alla appar i ditt utrymme och tillhörande data tas även bort från telefonens 
     <string name="resetting_second_space_passwd">Återställer lösenordet för det Sekundära utrymmet</string>
     <string name="resident_timezone_summary">Andra klockan</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (sparar batteri)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (ökar tydlighet)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (sparar batteri)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (ökar tydlighet)</string>
     <string name="resolution_sub_title">Systemet kan stänga de appar som körs i bakgrunden medan upplösning byts</string>
     <string name="resolver_settings_label">Sortera</string>
     <string name="restore">Återställ</string>
@@ -9644,7 +9651,7 @@ Alla appar i ditt utrymme och tillhörande data tas även bort från telefonens 
     <string name="saturday_short">Lör</string>
     <string name="saturday_shortest">Lör</string>
     <string name="save">Spara</string>
-    <string name="save_battery_mode">Spara batteri med WQHD+</string>
+    <string name="save_battery_mode">2K Smart strömbesparing</string>
     <string name="save_battery_mode_summary">Växla upplösning automatiskt för att spara batteri</string>
     <string name="save_device_name_progress_message">Sparar…</string>
     <string name="saved_network">Sparades av %1$s</string>
@@ -10074,7 +10081,8 @@ Så här fäster du appar: \t
     <string name="search_status_bar_settings_toggle_position">Växla positioner;Växlas;växla;byt ändringar</string>
     <string name="search_storage_settings">Lagring;Minne</string>
     <string name="search_subscreen_aod">Skärm alltid på;AOD;bakre skärm AOD</string>
-    <string name="search_subscreen_title">Bakre display;bakre skärm;bakskärm</string>
+    <string name="search_subscreen_personality">Bakgrund;Bakre skärm;bakgrund</string>
+    <string name="search_subscreen_title">Bakre skärm;bakre display;bakdisplay</string>
     <string name="search_sync_settings">Synkronisera;Auto;Endast Wi-Fi</string>
     <string name="search_system_app_settings">Systemappar</string>
     <string name="search_system_personalize_title">bakgrundsbildspel;morgonhälsningar;bakgrundsbildskarusell;temastil;teman;temainställningar;Låsskärmsbakgrund;Hemskärmsbakgrundsbild;transparanta bakgrundsbilder;Hemskärm och bakgrundsbilder;Xiaomi-bakgrundsbilder;bakgrundsbild transparant;mina bakgrundsbilder;online-bakgrundsbilder;ringtoner;telefonrington;textrington;samtalsrington;ringtoninställningar;larmrington;skrolla bakgrundsbilder;bildspelsbakgrundsbilder;fotobildspel;Bakgrundsbildskarusellbildspel;onlineteman;laddningsljud; laddningsanimeringar; fungeravtryckeffekter;fingeravtryckstil;lås upp animering;teman;anpassa;anpassning;bakgrund;ikon;dynamisk bakgrund;Låsskärmeffekter;småikoner;läsläge;anime;officiella teman;valda teman;valda bakgrunder;försköna;favoritbakgrunder;videobakgrund;anpassa rington;återuppringning;varningsljud;notifikationsljud;textvarning;regnbågsbatteri;populära bakgrunder;bakgrunder isolid färg;dynamisk låsskärm;laddningseffekter;flerfunktionell låsskärm;gyro;rundade ikoner;linjära ikoner, musiklåsskärm;Hemskärmeffekter;dynamiska ikoner;handritade ikoner; fristil-Hemskärm;Låsskärmanimering;boot-animering;transparant tema;bildspellåsskärm</string>
@@ -11512,7 +11520,7 @@ Testa att använda en snabbare version av ^3, eller använd ^4 för bärbar lagr
     <string name="stylus_welcome">Möt Xiaomi Smart Pen</string>
     <string name="subscreen_aod">Skärm alltid på</string>
     <string name="subscreen_personality">Anpassning</string>
-    <string name="subscreen_title">Bakre display</string>
+    <string name="subscreen_title">Bakre skärm</string>
     <string name="subscription_available">Tillgängligt</string>
     <string name="sud_accessibility_button_label">Tillgänglighet</string>
     <string name="sud_back_button_label">Tillbaka</string>
@@ -12602,7 +12610,7 @@ Tryck på plus att lägga till ord."</string>
     <string name="user_grant_admin_button">Gör till administratör</string>
     <string name="user_grant_admin_message">Administratörer har särskilda behörigheter som andra användare inte har. En administratör kan hantera alla användare, uppdatera eller återställa den här enheten, ändra inställningar, se alla installerade appar och bevilja eller återkalla administratörsbehörigheter för andra.</string>
     <string name="user_grant_admin_title">Vill du göra denna användare till administratör?</string>
-    <string name="user_guide">Om bakre display</string>
+    <string name="user_guide">Om bakre skärm</string>
     <string name="user_image_photo_selector">Välj foto</string>
     <string name="user_info_settings_title">Användarinformation</string>
     <string name="user_installed_services_category_title">Nedladdade appar</string>
@@ -12878,7 +12886,7 @@ Det innebär att du inte kan använda internet eller vissa appar under röstsamt
     <string name="wait_for_debugger_summary">Felsökaren måste ansluta till appen först</string>
     <string name="wake_suppression_summary">Din enhet kommer att vara känsligare för oavsiktlig beröring, men kommer även att svara på de flesta gestkontrollerna nära kanterna</string>
     <string name="wake_suppression_title">Litet område</string>
-    <string name="wakeup_and_sleep_settings_category_name">Inställningar för låsskärm</string>
+    <string name="wakeup_and_sleep_settings_category_name">Väcka eller stänga av skärmen</string>
     <string name="wakeup_for_keyguard_notification_title">Väck Låsskärmen för notifikationer</string>
     <string name="wallet_header_title">Plånbok och betalningar</string>
     <string name="wallet_reset">Du kan enbart ta bort dina Mi Pay-bankkort, förflytta kort, och nyckelkort i Mi Wallet. Öppna Mi Wallet nu?</string>

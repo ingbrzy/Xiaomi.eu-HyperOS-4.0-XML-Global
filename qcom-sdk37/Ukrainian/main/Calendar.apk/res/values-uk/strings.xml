@@ -45,7 +45,7 @@
     <string name="account_manager_delete_dialog">Видалити цей акаунт зараз?</string>
     <string name="account_manager_delete_events">Видалити події</string>
     <string name="account_manager_install_email">Встановіть системний поштовий клієет</string>
-    <string name="account_manager_install_email_tips">Встановіть системний поштовий клієнт, щоб мати можливість відновлювати свої профілі та додавати нові</string>
+    <string name="account_manager_install_email_tips">Встановіть системний поштовий клієнт, щоб мати можливість відновлювати свої акаунти та додавати нові</string>
     <string name="account_manager_install_failed">Програма \"Пошта\" не встановлена. Ви можете завантажити її з GetApps.</string>
     <string name="account_manager_install_immediately">Встановити</string>
     <string name="account_manager_installing">Встановлення…</string>
@@ -133,7 +133,7 @@
     <string name="calendar_data_sharing_instruction">Заява про обмін даними з третіми сторонами</string>
     <string name="calendar_date_picker_a11y_next_month">Перейти до наступного місяця</string>
     <string name="calendar_date_picker_a11y_prev_month">Перейти до попереднього місяця</string>
-    <string name="calendar_desc_withdraw_consent">Відкликання згоди з Політикою кофіденційності програми \"Календар\"</string>
+    <string name="calendar_desc_withdraw_consent">Відкликання згоди з Політикою конфіденційності програми \"Календар\"</string>
     <string name="calendar_import_source">Джерело</string>
     <string name="calendar_privacy_policy">Політика конфіденційності</string>
     <string name="calendar_privacy_related">Конфіденційність</string>
@@ -175,9 +175,9 @@
     <string name="count_down_out_range_over">Неможна встановити зворотний відлік раніше %d години до початку події</string>
     <string name="count_down_reminder_status">Зворотний відлік почався</string>
     <string name="count_down_reminder_status_new">Нагадування про зворотний відлік увімкнено</string>
-    <string name="countdown_event_title">Подія: %1$s</string>
+    <string name="countdown_event_title">Зворотний відлік: %1$s</string>
     <string name="countdown_notify_before_3_day_title">Зворотній відлік: %1$s через %2$d дні</string>
-    <string name="countdown_notify_title">Подія: %1$s</string>
+    <string name="countdown_notify_title">Зворотний відлік: %1$s</string>
     <string name="countdown_secondary_tag">Зворотний відлік</string>
     <string name="countdown_today">Сьогодні</string>
     <string name="creating_event">Подію створено</string>
@@ -272,6 +272,10 @@
     <string name="edit_event_reminder_3_days_before">Та надати за %d дн</string>
     <string name="edit_event_reminder_summary">В той день о %1$s</string>
     <string name="edit_event_reminder_summary_3_days_before">За %2$d дн та у той день о %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">За %2$d дня (днів) і в той ранок о %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">За %2$d дня (днів) і в той день о %1$s</string>
+    <string name="edit_event_reminder_summary_am">У той ранок о %1$s</string>
+    <string name="edit_event_reminder_summary_pm">У той день о %1$s</string>
     <string name="edit_event_reminder_text">У %1$s о %2$s</string>
     <string name="edit_event_reminder_time">Час нагадування</string>
     <string name="edit_event_reminder_with_another_day_text">У %1$s, %2$s о %3$s</string>
@@ -311,7 +315,7 @@
     <string name="event_info_reminders_label">Нагадування</string>
     <string name="event_info_reminders_label_1">Нагадування</string>
     <string name="event_info_repeat">Повторювати</string>
-    <string name="event_info_title">Перегляд заходу</string>
+    <string name="event_info_title">Відомості про подію</string>
     <string name="event_info_title_anniversary">Річниця</string>
     <string name="event_info_title_birthday">День народження</string>
     <string name="event_info_title_countdown">Зворотний відлік</string>
@@ -330,7 +334,7 @@
     <string name="festival_detail_title">Фестивалі</string>
     <string name="flight_check_in">Реєстрація</string>
     <string name="flight_check_in_done">Зареєстрований(-а)</string>
-    <string name="flight_check_in_now">Реєстрація триває зараз</string>
+    <string name="flight_check_in_now">Зареєструватися зараз</string>
     <string name="flight_detail_tips">"Інші послуги, пов'язані з польотами: %1$s"</string>
     <string name="flight_detail_tips_url">VariFlight</string>
     <string name="flight_disclaimer">Відмова від відповідальності</string>
@@ -339,6 +343,7 @@
     <string name="flight_event_delete_successfully">Маршрут рейсу видалено</string>
     <string name="flight_seat_no">Місце %1$s</string>
     <string name="flight_state">Статус польоту</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -460,7 +465,7 @@
     <string name="loading_ics_files">Пошук файлів календаря…</string>
     <string name="local_account">Локальні акаунти</string>
     <string name="local_calendar_display_name">Локальний календар</string>
-    <string name="local_owner_account_name">Локальний акаунт</string>
+    <string name="local_owner_account_name">Збережено на цьому пристрої</string>
     <string name="login_caldav">Додати</string>
     <string name="login_failed_toast">Не вдалося увійти, оновіть та повторіть спробу</string>
     <string name="logining_caldav_account">Додавання…</string>
@@ -614,8 +619,8 @@
     <string name="no_network_btn">Спробувати знову</string>
     <string name="no_schedule_today">На сьогодні подій немає</string>
     <string name="no_title">Без назви</string>
-    <string name="no_visiable_calendar_message">Вам необхідно додати акаунт календаря. Натисніть \"Вибрати акаунт\" для продовження.</string>
-    <string name="no_visiable_calendar_message_only_for_xiaomi_account">Вам необхідно додати акаунт календаря. Натисніть \"Вибрати акаунт\" для продовження.</string>
+    <string name="no_visiable_calendar_message">Вам необхідно додати акаунт календаря. Натисніть \"Додати акаунт\" для продовження.</string>
+    <string name="no_visiable_calendar_message_only_for_xiaomi_account">Вам необхідно додати акаунт календаря. Натисніть \"Додати акаунт\" для продовження.</string>
     <string name="no_visiable_calendar_select_account">Додати акаунт</string>
     <string name="no_visiable_calendar_title">Додати акаунт</string>
     <string name="noon">Полудень</string>
@@ -813,7 +818,7 @@
     <string name="pref_title_countdown_remind">Нагадування із зворотним відліком</string>
     <string name="pref_title_no_remind">Не нагадувати</string>
     <string name="preference_copied">\"%1$s\": скопійовано в буфер обміну.</string>
-    <string name="preferences_alarms_category_title">Нагадувати мелодією</string>
+    <string name="preferences_alarms_category_title">Нагадування про будильники​</string>
     <string name="preferences_alarms_sound">Звук</string>
     <string name="preferences_alarms_vibrateWhen">Вібрація</string>
     <string name="preferences_alerts_vibrateWhen_title">Вібрація</string>
@@ -824,7 +829,7 @@
     <string name="preferences_home_tz_title">Мій часовий пояс</string>
     <string name="preferences_notification_ringtone_title">Звук</string>
     <string name="preferences_popup_alert_smart_summary_new">Залежні від часу події — це події з точним часом початку</string>
-    <string name="preferences_popup_alert_title">Нагадування про поповнення</string>
+    <string name="preferences_popup_alert_title">Спливаючі попередження</string>
     <string name="preferences_title">Календар</string>
     <string name="preferences_use_home_tz_descrip">Відображає календарі та час подій у вашому домашньому часовому поясі під час подорожей</string>
     <string name="preferences_use_home_tz_title">Використовувати домашній часовий пояс</string>
@@ -896,7 +901,7 @@
     <string name="repeat_interval_frequency_year_single">рік</string>
     <string name="repeat_label_choose_day">Виберіть день</string>
     <string name="repeat_label_choose_month">Виберіть місяць</string>
-    <string name="repeat_label_choose_time">Період нагадування</string>
+    <string name="repeat_label_choose_time">Виберіть час нагадування</string>
     <string name="repeat_label_choose_week">Виберіть тиждень</string>
     <string name="repeat_label_day">День</string>
     <string name="repeat_label_frequency">Частота</string>
@@ -1182,7 +1187,7 @@
     <string name="widget_edit_lunar_text">Традиційний китайський календар</string>
     <string name="widget_edit_no_subscribe_info">Ця інформація буде відображатися, коли у вас немає запланованих подій.</string>
     <string name="widget_edit_subscribe_info">Підписки</string>
-    <string name="widget_events">Наступний захід</string>
+    <string name="widget_events">Наступна подія</string>
     <string name="widget_get_weather_info">Отримати інформацію про погоду</string>
     <string name="widget_no_events">Немає заходів</string>
     <string name="widget_normal_agenda_tip_empty">Немає майбутніх подій</string>

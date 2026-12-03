@@ -1129,6 +1129,7 @@ Bu xüsusiyyəti Tənzimləmələr> Bluetooth > Cütləşdirilmiş cihazlar meny
     <string name="color_led_start_time">Başlanğıc vaxtı</string>
     <string name="color_led_summary">NE rejimində işləmir</string>
     <string name="color_led_title">LED işıq</string>
+    <string name="color_mixed">Qarışdır</string>
     <string name="color_mixed_light">Qarışıq rəng %d</string>
     <string name="color_mode_all_apps">Bütün tətbiqlər</string>
     <string name="color_mode_read_apps">Yalnız oxuma tətbiqləri</string>
@@ -1729,6 +1730,7 @@ Bu, itirilmiş və ya oğurlanmış cihazlarda məlumatları qorumağa kömək e
     <string name="evening">Günortadan sonra</string>
     <string name="every_day">Hər gün</string>
     <string name="ex_func_find_device">Təhlükəsizlik - Cihaz tapın</string>
+    <string name="ex_func_light_app_title">Arxa ekran üçün tətbiq kartları</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Bu gün daha redaktə etmək mümkün deyil</string>
     <string name="exceptional_case">İstisnalar</string>
     <string name="expand_card_action">Əlavə kartlar</string>
@@ -2003,6 +2005,7 @@ Bu, itirilmiş və ya oğurlanmış cihazlarda məlumatları qorumağa kömək e
     <string name="floating_window_switch_label_disable">Sürüşən pəncərələri bağla</string>
     <string name="fluency_mode">Sistem animasiyaları</string>
     <string name="fluency_mode_confirm_and_reboot">İndi yenidən başlat</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -2219,6 +2222,8 @@ Bu xüsusiyyət yalnız sistem naviqasiyası jestlərə təyin edildikdə işlə
     <string name="gemini_setting">Gemini Tənzimləmələri</string>
     <string name="general_text">Mətn sahəsi</string>
     <string name="general_time">Vaxt: %1$d:%2$d. Uzun titrəyişlər saatları, qısa titrəyişlər dəqiqələri təmsil edir.Saat və dəqiqə arasında qısa bir fasilə olacaq. Sınaq üçün iki dəfə toxunun.</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Yalnız Əsas ekran “Klassik” və ya “Tətbiq çəkməcəsi ilə” olaraq təyin edildikdə işləyir</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Ekranı söndürmək üçün Əsas Ekranda boş sahəyə iki dəfə toxunun</string>
     <string name="gesture_function_dialog_message">%1$s , \"%2$s\" üçün istifadə edilir. \"%3$s\" ilə dəyişdirilsin?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Oyatmaq üçün Kilid ekranına iki dəfə toxunun</string>
     <string name="gesture_lockcreen_sleep_title">Yatmaq üçün Kilid ekranına iki dəfə toxunun</string>
@@ -2229,8 +2234,8 @@ Bu xüsusiyyət yalnız sistem naviqasiyası jestlərə təyin edildikdə işlə
     <string name="gesture_settings_title">Jest qısayolları</string>
     <string name="gesture_supported_title">Mövcud jestlər</string>
     <string name="gesture_to_split_screen">Jestlər</string>
-    <string name="gesture_wakeup_summary">Siz yalnız \"Klassik\" və ya \"Limitsiz\" temadan istifadə edərkən ekranı söndürmək üçün iki dəfə toxuna bilərsiniz</string>
-    <string name="gesture_wakeup_summary_2">Yalnız \"Klassik\" mövzusundan istifadə edərkən ekranı söndürmək üçün iki dəfə toxuna bilərsiniz</string>
+    <string name="gesture_wakeup_summary">Yalnız “Standart” və ya “Limitsiz” temadan istifadə edildikdə qüvvəyə minir</string>
+    <string name="gesture_wakeup_summary_2">Yalnız “Standart” temadan istifadə edildikdə qüvvəyə minir</string>
     <string name="gesture_wakeup_title">Cihaz kilidləndikdə ekranı oyandırmaq və ya söndürmək üçün iki dəfə toxunun</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -2898,7 +2903,7 @@ Başqalarının müdafiədən yan keçərək bu üsuldan istifadə etməsinin qa
     <string name="lock_screen_action">Aşağı sürüşdürdükdən sonra Kilid ekranında göstərilən elementlər</string>
     <string name="lock_screen_after_fold_screen_summary">"The device will be locked after you fold it, except for the cases when you're using the front camera or speaker."</string>
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
-    <string name="lock_screen_display_category_name">Kilid ekranı</string>
+    <string name="lock_screen_display_category_name">Kilid ekranını fərdiləşdir</string>
     <string name="lock_screen_fingerprint_style">Kilid ekranı seçimləri</string>
     <string name="lock_screen_notifications_summary_hide">Bütün bildirişləri göstər, lakin məzmunları gizlət</string>
     <string name="lock_screen_notifications_summary_show">Bütün bildirişləri və bildiriş məzmunlarını göstər</string>
@@ -2906,7 +2911,8 @@ Başqalarının müdafiədən yan keçərək bu üsuldan istifadə etməsinin qa
     <string name="lock_screen_password">Ekran kilidi</string>
     <string name="lock_screen_password_protection">Ekran kilidi qorunması</string>
     <string name="lock_screen_settings_title">Kilid ekranı</string>
-    <string name="lock_screen_shortcuts_subtitle">Yalnız \"Klassik\" və ya \"Limitsiz\" temadan istifadə edildikdə qüvvəyə minir</string>
+    <string name="lock_screen_shortcuts_subtitle">Yalnız “Standart” və ya “Limitsiz” temadan istifadə edildikdə qüvvəyə minir</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Yalnız “Standart” temadan istifadə edildikdə qüvvəyə minir</string>
     <string name="lock_screen_shortcuts_title">Qısayolları fərdiləşdir</string>
     <string name="lock_screen_signature_summary">Bu mesaj kilid ekranında görünəcək</string>
     <string name="lock_screen_signature_title">Kilid ekranı sahibi məlumatları</string>
@@ -3015,11 +3021,11 @@ Birinci sahə PIN-i ilə eyni uzunluqda olmalıdır."</string>
     <string name="long_press_volume_down">Səs səviyyəsini azaltmaq üçün uzun bas</string>
     <string name="low_dc_light_title">Zəif işıq titrəşimsiz rejim</string>
     <string name="lyra_account_ap_summary">Yaxınlıqdakı planşetlərə və Xiaomi Hesabınıza daxil olmuş kompüterlərə bu cihazda giriş nöqtəsini açmağa və ona qoşulmağa icazə verin</string>
-    <string name="lyra_account_ap_summary_v2">Eyni hesaba daxil olmuş yaxınlıqdakı planşetlər və kompüterlər birbaşa telefonunuzun şəbəkəsindən istifadə edə bilər</string>
+    <string name="lyra_account_ap_summary_v2">Eyni hesaba daxil olmuş yaxınlıqdakı telefonlar, planşetlər və kompüterlər birbaşa bu cihazın şəbəkəsindən istifadə edə bilər</string>
     <string name="lyra_account_ap_title">Şəbəkə yardımı</string>
     <string name="lyra_account_ap_title_v2">Paylaşılan əlaqə</string>
     <string name="lyra_auto_connect_summary">Giriş nöqtəsini avtomatik açın və şəbəkəyə qoşulu deyilsə, Xiaomi Hesabınıza daxil olan yaxınlıqdakı cihazları ona qoşun</string>
-    <string name="lyra_auto_connect_summary_v2">Eyni hesaba daxil olmuş yaxınlıqdakı planşetlər və kompüterlər internet mövcud olmadıqda avtomatik olaraq telefonunuzun şəbəkəsindən istifadə edəcək</string>
+    <string name="lyra_auto_connect_summary_v2">Eyni hesaba daxil olmuş yaxınlıqdakı telefonlar, planşetlər və kompüterlər internet olmadıqda avtomatik olaraq bu cihazın şəbəkəsindən istifadə edəcək</string>
     <string name="lyra_auto_connect_title">Giriş nöqtəsini avtomatik aç</string>
     <string name="lyra_auto_connect_title_v2">Avtomatik olaraq paylaşın</string>
     <string name="magic_list_empty_text_pad">Paralel pəncərələri dəstəkləyən tətbiqlər tapılmadı</string>
@@ -4017,7 +4023,7 @@ Bu xidmətdən istifadə etməzdən əvvəl %s-i oxuyun və qəbul edin."</strin
     <string name="pc_power_mode_has_performance_chip">Performans artırılıb (saat tezliyinin artırılması)</string>
     <string name="peek_notification_icon_title">Gələn bildirişlər üçün ikonları göstər</string>
     <string name="peep_protection_v2_banner_summary">Bu cihaz modelinə məxsus gizlilik ekranı funksiyalarını sınayın</string>
-    <string name="peep_protection_v2_main_tile_label">Ağıllı gizlilik ekranı</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi Gizlilik Ekranı</string>
     <string name="performance_category">Performans</string>
     <string name="permission_action_prompt">Soruş</string>
     <string name="permission_control">İcazələr</string>
@@ -4459,9 +4465,9 @@ Ekran kilidi quraşdırmamısınızsa, əvvəlcə onu quraşdırmanız xahiş ol
     <string name="resetting_second_space_passwd">İkinci sahə şifrəsi sıfırlanır</string>
     <string name="resident_timezone_summary">İkinci saat</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (batareya qənaəti)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (aydınlıq əlavə edir)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (batareyaya qənaət edir)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (aydınlıq əlavə edir)</string>
     <string name="resolution_sub_title">Sistem, dəqiqlik dəyişdirərkən arxa planda işləyən tətbiqləri bağlaya bilər</string>
     <string name="resolver_settings_label">Sırala</string>
     <string name="restore_device_id_content">Şəxsiləşdirilmiş tövsiyələr sıfırlancaq</string>
@@ -4542,7 +4548,7 @@ Ekran kilidi quraşdırmamısınızsa, əvvəlcə onu quraşdırmanız xahiş ol
     <string name="saturday">Şənbə</string>
     <string name="saturday_short">Ş.</string>
     <string name="saturday_shortest">Ş.</string>
-    <string name="save_battery_mode">WQHD+ ilə batareyadan qənaət edin</string>
+    <string name="save_battery_mode">2K Ağıllı enerji qənaəti</string>
     <string name="save_battery_mode_summary">Enerjiyə qənaət etmək üçün dəqiqliyi avtomatik olaraq dəyişdirin</string>
     <string name="save_device_name_progress_message">Saxlanılır…</string>
     <string name="saved_wifi">Yaddaşda saxlanmış şəbəkələri idarə et</string>
@@ -4896,6 +4902,7 @@ Bu cihazı başqaları ilə paylaşarkən bu funksiyadan ehtiyatla istifadə edi
     <string name="search_status_bar_settings_toggle_position">Keçid mövqeləri;Keçidlər;keçid;keçidləri dəyişdir</string>
     <string name="search_storage_settings">Yaddaş sahəsi;Yaddaş</string>
     <string name="search_subscreen_aod">Həmişə açıq ekran;AOD;arxa ekran AOD</string>
+    <string name="search_subscreen_personality">Divar kağızı;arxa ekran divar kağızı</string>
     <string name="search_subscreen_title">Arxa ekran;arxa ekran;arxa ekran</string>
     <string name="search_sync_settings">Sinxronlaşdırma;Avtomatik;Yalnız Wi-Fi</string>
     <string name="search_system_app_settings">Sistem tətbiqləri</string>
@@ -6076,7 +6083,7 @@ Söz əlavə etmək üçün toplama işarəsinə toxunun."</string>
     <string name="vr_listeners_title">VR köməkçi xidmətləri</string>
     <string name="wake_suppression_summary">Cihazınız təsadüfi toxunuşa daha çox reaksiya göstərəcək, eyni zamanda kənarların yaxınlığında bir çox jest idarəetmələrinə reaksiya göstərəcəkdir</string>
     <string name="wake_suppression_title">Kiçik sahə</string>
-    <string name="wakeup_and_sleep_settings_category_name">Kilid ekranı tənzimləmələri</string>
+    <string name="wakeup_and_sleep_settings_category_name">Ekranı oyat və ya söndür</string>
     <string name="wakeup_for_keyguard_notification_title">Bildiriş alındığında kilid ekranını oyandır</string>
     <string name="wallet_header_title">Pul kisəsi &amp; ödənişlər</string>
     <string name="wallet_reset">Mi Pay bank kartlarınızı, nəqliyyat kartlarınızı və açar kartlarınızı yalnız Mi Pul kisəsindən çıxara bilərsiniz. Mi Wallet indi açılsın?</string>

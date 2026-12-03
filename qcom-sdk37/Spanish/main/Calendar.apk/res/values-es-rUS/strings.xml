@@ -270,6 +270,10 @@
     <string name="edit_event_reminder_3_days_before">Y recordarme %d días antes</string>
     <string name="edit_event_reminder_summary">Ese día a las %1$s</string>
     <string name="edit_event_reminder_summary_3_days_before">%2$d días antes y ese día a las %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">%2$d días antes y esa mañana a las %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">%2$d días antes y esa tarde a las %1$s</string>
+    <string name="edit_event_reminder_summary_am">Esta mañana a las %1$s</string>
+    <string name="edit_event_reminder_summary_pm">Esta tarde a las %1$s</string>
     <string name="edit_event_reminder_text">En %1$s a las %2$s</string>
     <string name="edit_event_reminder_time">Hora del recordatorio</string>
     <string name="edit_event_reminder_with_another_day_text">En %1$s, %2$s a las %3$s</string>
@@ -332,11 +336,12 @@
     <string name="flight_detail_tips">Más servicios relacionados al vuelo: %1$s</string>
     <string name="flight_detail_tips_url">VariFlight</string>
     <string name="flight_disclaimer">Exención de responsabilidad</string>
-    <string name="flight_disclaimer_content">Información y servicios del vuelo son proporcionados por VariFlight. Todas las responsabilidades relacionas son del tercero. Contacte el servicio al cliente de VariFlight si tiene alguna duda. La información del vuelo es proporcionada para únicamente para su referencia. Refiérase a los anuncios de la compañía aerea para más información precisa y actualizada.</string>
+    <string name="flight_disclaimer_content">Información y servicios del vuelo son proporcionados por VariFlight. Todas las responsabilidades relacionadas son del tercero. Contacte el servicio al cliente de VariFlight si tiene alguna duda. La información del vuelo es proporcionada para únicamente para su referencia. Refiérase a los anuncios de la compañía aérea para más información precisa y actualizada.</string>
     <string name="flight_disclaimer_dialog_ok">Entendido</string>
     <string name="flight_event_delete_successfully">Itinerario de vuelo eliminado con éxito</string>
     <string name="flight_seat_no">Asiento %1$s</string>
     <string name="flight_state">Estado del vuelo</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -425,8 +430,8 @@
     <string name="icon_remove_description_content">Calendario es una aplicación del sistema. Le permite comprobar fechas y gestionar eventos. Podrá usar Calendario por medio del widget de la Pantalla de inicio o la Bóveda de aplicaciones después de eliminar el acceso directo a la Pantalla de inicio.</string>
     <string name="icon_remove_description_content_global">Calendario es una aplicaciones del sistema. Esta permite crear eventos y administrarlos. Podrá seguir usando algunas funciones de Calendario después de eliminar el acceso directo a la Pantalla de inicio.</string>
     <string name="icon_remove_description_title">¿Eliminar \"Calendario\" de la Pantalla de inicio?</string>
-    <string name="icon_uninstall_description_content">Calendario es una aplicaciones del sistema. No podrá adiministrar eventos y usar el widgets de calendario después de desintalarla.</string>
-    <string name="icon_uninstall_description_content_global">Calendario es una aplicaciones del sistema. No podrá adiministrar eventos y obtener recordatorios de eventos después de desintalarla.</string>
+    <string name="icon_uninstall_description_content">Calendario es una aplicaciones del sistema. No podrá administrar eventos y usar el widgets de calendario después de desinstalarla.</string>
+    <string name="icon_uninstall_description_content_global">Calendario es una aplicaciones del sistema. No podrá administrar eventos y obtener recordatorios de eventos después de desinstalarla.</string>
     <string name="icon_uninstall_description_title">¿Desinstalar Calendario?</string>
     <string name="ics_file_not_found">No hay archivos de calendario para importar</string>
     <string name="ics_import_from_local_file">Importar archivos del calendario</string>
@@ -981,7 +986,7 @@ Para ofrecerle una mejor experiencia, ahora puede seleccionar una ubicación al 
     <string name="still_num">%s empieza en</string>
     <string name="stop_ringing">Desactivar</string>
     <string name="subscribe_card">Suscribirse ahora</string>
-    <string name="subscribe_card_success">¡Suscrito con éxito! Revise los detalles en la página de inico.</string>
+    <string name="subscribe_card_success">¡Suscrito con éxito! Revise los detalles en la página de inicio.</string>
     <string name="subscribe_card_success_for_homepage">Se suscribió a “%1$s”</string>
     <string name="subscribe_channel_subscribe">Suscribirse</string>
     <string name="subscribe_channel_subscribing">Suscrito</string>
@@ -1109,7 +1114,7 @@ Para ofrecerle una mejor experiencia, ahora puede seleccionar una ubicación al 
     <string name="train_event_arrive_station_saved">Destino guardado con éxito</string>
     <string name="train_event_choose_arrive_station">Seleccione el destino</string>
     <string name="train_event_delete_successfully">Itinerario de tren eliminado con éxito</string>
-    <string name="train_event_disclaimer">Exención de responsabilidad: Toda la información de trenes y servicios es proporcionada por la compañía ferrioviaria. Puede contactar el servicio al cliente de la compañía si tiene alguna pregunta. La información del tren es dada solo para su referencia. Visite la página web oficial de la compañía ferrioviaria para ver las últimas actualizaciones y ajustes.</string>
+    <string name="train_event_disclaimer">Exención de responsabilidad: Toda la información de trenes y servicios es proporcionada por la compañía ferroviaria. Puede contactar el servicio al cliente de la compañía si tiene alguna pregunta. La información del tren es dada solo para su referencia. Visite la página web oficial de la compañía ferrioviaria para ver las últimas actualizaciones y ajustes.</string>
     <string name="train_event_error_toast">No se pudo cargar la información</string>
     <string name="train_event_error_train_info">No se pudo verificar el tiquete</string>
     <string name="train_event_more_info">Horario, Wi-Fi, etc.</string>
@@ -1163,7 +1168,7 @@ Para ofrecerle una mejor experiencia, ahora puede seleccionar una ubicación al 
     <string name="wednesday_shortest">Mié</string>
     <string name="weekly">Semanalmente (cada %s)</string>
     <string name="weekly_plain">Semanalmente</string>
-    <string name="when_label">Cuando</string>
+    <string name="when_label">Cuándo</string>
     <string name="widget_edit_background">Fondo</string>
     <string name="widget_edit_lunar_text">Calendario chino tradicional</string>
     <string name="widget_edit_no_subscribe_info">Esta información se mostrará cuando no tenga eventos</string>

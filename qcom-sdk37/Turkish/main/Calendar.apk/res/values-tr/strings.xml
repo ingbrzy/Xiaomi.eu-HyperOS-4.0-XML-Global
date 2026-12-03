@@ -138,7 +138,7 @@
     <string name="calendar_privacy_policy">Gizlilik Politikası</string>
     <string name="calendar_privacy_related">Gizlilik</string>
     <string name="calendar_subscription_group_title">Takvim aboneliği</string>
-    <string name="calendar_sync_frequency">Takvim seknronizasyonu sıklığı</string>
+    <string name="calendar_sync_frequency">Takvim senkronizasyonu sıklığı</string>
     <string name="calendar_user_agreement">Kullanıcı Sözleşmesi</string>
     <string name="can_not_create_long_event">Etkinlik adı çok uzun</string>
     <string name="can_not_modify_allday_event">Tüm gün etkinliği değiştirilemiyor</string>
@@ -194,7 +194,7 @@
     <string name="date_interval_tab">Aralık</string>
     <string name="date_interval_text_to">%1$s tarihine</string>
     <string name="date_jump_title">Tarihe atla</string>
-    <string name="date_of_birth">%s kişisinin doğumgünü</string>
+    <string name="date_of_birth">%s kişisinin doğum günü</string>
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />
@@ -207,7 +207,7 @@
     <string name="days_left">Kalan</string>
     <string name="default_reminder_labels_day">%d gün önce</string>
     <string name="default_reminder_labels_days">%d gün önce</string>
-    <string name="default_reminder_labels_hour">%d-saatlik tahmin</string>
+    <string name="default_reminder_labels_hour">%d saat önce</string>
     <string name="default_reminder_labels_minutes">%d dakika önce</string>
     <string name="default_reminder_labels_start">Etkinlik zamanında</string>
     <string name="default_reminder_labels_week">%d hafta önce</string>
@@ -270,6 +270,10 @@
     <string name="edit_event_reminder_3_days_before">Ve %d gün önce hatırlat</string>
     <string name="edit_event_reminder_summary">Aynı gün %1$s saatinde</string>
     <string name="edit_event_reminder_summary_3_days_before">%2$d gün öncesinde ve %1$s gününde</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">%2$d gün önce ve o günün sabahında: %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">%2$d gün önce ve o günün öğleden sonrasında: %1$s</string>
+    <string name="edit_event_reminder_summary_am">O sabah: %1$s</string>
+    <string name="edit_event_reminder_summary_pm">O öğleden sonra: %1$s</string>
     <string name="edit_event_reminder_text">%1$s tarihinde %2$s saatinde</string>
     <string name="edit_event_reminder_time">Hatırlatıcı zamanı</string>
     <string name="edit_event_reminder_with_another_day_text">%1$s, %2$s tarihinde, %3$s saatinde</string>
@@ -337,6 +341,7 @@
     <string name="flight_event_delete_successfully">Uçuş güzergahı başarıyla silindi</string>
     <string name="flight_seat_no">Koltuk %1$s</string>
     <string name="flight_state">Uçuş durumu</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -628,7 +633,7 @@ Ağ ayarlarını kontrol edin ve tekrar deneyin."</string>
     <string name="notification_open_setting_message">"Bildirim göndermesi için Takvim'e izin vermezseniz etkinlikler hakkında bildirim alamayacaksınız."</string>
     <string name="notification_open_setting_title">Takvim bildirimlerine izin verilsin mi?</string>
     <string name="panel_title_end">Bitir</string>
-    <string name="panel_title_start">Başlat</string>
+    <string name="panel_title_start">Başlangıç</string>
     <string name="pasport_register_dialog_message">Şimdi %s telefon numaranız ile bir Xiaomi Hesabı oluşturulsun mu?</string>
     <string name="pass_day">Geçen</string>
     <string name="passenger">Yolcu</string>
@@ -974,7 +979,7 @@ Size daha iyi bir deneyim sunmak adına artık etkinlik oluştururken bir konum 
     <string name="solar_to_lunar_chinese_calendar">"Miladi'den Çin'e"</string>
     <string name="spec_agenda_day_and_month">%1$s/%2$s</string>
     <string name="spec_agenda_view">Etkinlikler</string>
-    <string name="start_at">Başlat: %s</string>
+    <string name="start_at">Başlangıç: %s</string>
     <string name="start_date_calculate">Hesapla</string>
     <string name="start_string">Başlangıç: %s</string>
     <string name="status_bar_notification_info_overflow">999+</string>
@@ -990,7 +995,7 @@ Size daha iyi bir deneyim sunmak adına artık etkinlik oluştururken bir konum 
     <string name="suggestions_and_feedback">Geri bildirim</string>
     <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="summary_import_by_caldav_v1">iCloud dahil CalDAV hesaplarını destekler</string>
-    <string name="summary_import_by_dingd_v1">"Takvimi DingTalk'dan içe aktar"</string>
+    <string name="summary_import_by_dingd_v1">"Takvimi DingTalk'tan içe aktar"</string>
     <string name="summary_import_by_email_v1">Exchange protokolünü destekleyen QQ, Outlook ve diğer kurumsal e-posta hesapları</string>
     <string name="summary_import_by_feishu_v1">Lark takvimi senkronize et</string>
     <string name="summary_import_by_local_v1">*.ics takvim dosyalarını destekler</string>
@@ -1109,7 +1114,7 @@ Size daha iyi bir deneyim sunmak adına artık etkinlik oluştururken bir konum 
     <string name="train_event_arrive_station_saved">Hedef başarıyla kaydedildi</string>
     <string name="train_event_choose_arrive_station">Hedef seçin</string>
     <string name="train_event_delete_successfully">Tren güzergahı başarıyla silindi</string>
-    <string name="train_event_disclaimer">Sorumluluk reddi: Tren ve hizmtleri hakkındaki tüm bilgiler demiryolu şirketi tarafından sağlanmaktadır. Herhangi bir sorunuz varsa demiryolu şirketinin müşteri desteğiyle iletişime geçebilirsiniz. Bu bilgiler yalnızca referans içindir. Son güncellemeler ve değişiklikler için demiryolu şirketinin resmî internet sitesine bakınız.</string>
+    <string name="train_event_disclaimer">Sorumluluk reddi: Tren ve hizmetleri hakkındaki tüm bilgiler demiryolu şirketi tarafından sağlanmaktadır. Herhangi bir sorunuz varsa demiryolu şirketinin müşteri desteğiyle iletişime geçebilirsiniz. Bu bilgiler yalnızca referans içindir. Son güncellemeler ve değişiklikler için demiryolu şirketinin resmî internet sitesine bakınız.</string>
     <string name="train_event_error_toast">Bilgi yüklenemedi</string>
     <string name="train_event_error_train_info">Bilet doğrulanamadı</string>
     <string name="train_event_more_info">Planlama, Wi-Fi, vb.</string>

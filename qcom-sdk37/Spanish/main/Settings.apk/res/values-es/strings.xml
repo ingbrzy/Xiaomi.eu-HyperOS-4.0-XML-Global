@@ -2412,8 +2412,8 @@ Puedes desactivar esta función en los Ajustes > Bluetooth> Dispositivos vincula
     <string name="bt_absVolume_open_dialog_summary">Debido a problemas de compatibilidad, algunos dispositivos Bluetooth pueden tener un nivel de volumen anormal, que puede resolverse desactivando esta función.</string>
     <string name="bt_absVolume_open_dialog_title">Atención</string>
     <string name="bt_absVolume_option_diasbled">%1$s está reproduciendo audio</string>
-    <string name="bt_absVolume_pre_title">Mantener un volumen constante</string>
-    <string name="bt_absVolume_summary">Mantén el volumen de los dispositivos Bluetooth y del teléfono estrictamente constante. Puedes activar y desactivar esta función cuando no se reproduzcan elementos multimedia en segundo plano.</string>
+    <string name="bt_absVolume_pre_title">Mantener el volumen sincronizado</string>
+    <string name="bt_absVolume_summary">Mantén sincronizado el volumen de los dispositivos Bluetooth y del teléfono. Puedes activar o desactivar esta función cuando no se reproduzcan elementos multimedia en segundo plano.</string>
     <string name="bt_accessibility_description_heading">Título</string>
     <string name="bt_accessibility_description_select">Seleccionado</string>
     <string name="bt_accessibility_description_unselect">No seleccionado</string>
@@ -2984,6 +2984,7 @@ Panel de rendimiento del chip"</string>
     <string name="color_led_summary">No funciona en el Modo no molestar</string>
     <string name="color_led_title">Luz LED</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Mezcla</string>
     <string name="color_mixed_light">Colores mezclados %d</string>
     <string name="color_mode_all_apps">Todas las aplicaciones</string>
     <string name="color_mode_option_automatic">Adaptativos</string>
@@ -3702,6 +3703,7 @@ Este ajuste afecta a todos los usuarios de este dispositivo."</string>
     <string name="device_display_layout_title">Funciones especiales</string>
     <string name="device_edit_title">Renombrar dispositivo</string>
     <string name="device_feedback">Enviar comentarios sobre el dispositivo</string>
+    <string name="device_finders_subpage_title">Protección de dispositivo perdido</string>
     <string name="device_id">ID del dispositivo para recomendaciones personalizadas</string>
     <string name="device_ime_keyboard_fold">Teclados para dispositivos plegables</string>
     <string name="device_ime_keyboard_pad">Teclados para tablets</string>
@@ -4371,6 +4373,7 @@ Reinicia el dispositivo y vuelve a intentarlo."</string>
     <string name="evening">Tarde</string>
     <string name="every_day">Cada día</string>
     <string name="ex_func_find_device">Seguridad - Encontrar dispositivo</string>
+    <string name="ex_func_light_app_title">Tarjetas de aplicaciones para la pantalla trasera</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Hoy no se puede editar más</string>
     <string name="exceptional_case">Excepciones</string>
     <string name="expand_button_title">Ajustes avanzados</string>
@@ -4792,6 +4795,7 @@ Para obtener más información, consulta con tu entidad de crédito."</string>
     <string name="floating_window_switch_label_disable">Desactivar ventanas flotantes</string>
     <string name="fluency_mode">Animaciones del sistema</string>
     <string name="fluency_mode_confirm_and_reboot">Reiniciar ahora</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5084,6 +5088,8 @@ Al activar la copia de seguridad automática, los datos del dispositivo y de las
     <string name="gesture_button_next">Siguiente</string>
     <string name="gesture_button_restart">Reiniciar</string>
     <string name="gesture_button_skip">Saltar</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Solo funciona cuando la Pantalla de inicio está configurada en \"Clásico\" o \"Con cajón de aplicaciones\"</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Toca dos veces sobre un lugar vacío en la Pantalla de inicio para apagar la pantalla</string>
     <string name="gesture_function_dialog_message">%1$s se utiliza para %2$s\". ¿Reemplazar con \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Doble toque en la Pantalla de bloqueo para activar</string>
     <string name="gesture_lockcreen_sleep_title">Doble toque en la Pantalla de bloqueo para suspender</string>
@@ -5114,8 +5120,8 @@ Al activar la copia de seguridad automática, los datos del dispositivo y de las
     <string name="gesture_title_recent_apps">Ver apps recientes</string>
     <string name="gesture_title_switch_apps">Cambiar de aplicación</string>
     <string name="gesture_to_split_screen">Gestos</string>
-    <string name="gesture_wakeup_summary">Puedes pulsar dos veces para apagar la pantalla solo cuando usas el tema \"Clásico\" o \"Sin límites\"</string>
-    <string name="gesture_wakeup_summary_2">Puedes pulsar dos veces para apagar la pantalla solo cuando usas el tema \"Clásico\"</string>
+    <string name="gesture_wakeup_summary">Surte efecto solo cuando se usa el tema \"Predeterminado\" o \"Sin límites\"</string>
+    <string name="gesture_wakeup_summary_2">Surte efecto solo cuando se usa el tema \"Predeterminado\"</string>
     <string name="gesture_wakeup_title">Pulsa dos veces para encender o apagar la pantalla cuando el dispositivo está bloqueado</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6305,7 +6311,7 @@ Para evitar que otros usen este método para eludir la protección de inmediato,
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Desbloquea automáticamente si introduces un PIN correcto de 6 dígitos o más. Esta opción es un poco menos segura que tocar Intro para confirmar</string>
     <string name="lock_screen_auto_pin_confirm_title">Desbloqueo con confirmación automática</string>
-    <string name="lock_screen_display_category_name">Pantalla de bloqueo</string>
+    <string name="lock_screen_display_category_name">Personalizar Pantalla de bloqueo</string>
     <string name="lock_screen_fingerprint_style">Opciones de Pantalla de bloqueo</string>
     <string name="lock_screen_intro_skip_dialog_text">No se activarán las funciones de protección del dispositivo. No podrás evitar que otras personas utilicen este teléfono si lo pierdes o te lo roban.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">No se activarán las funciones de protección del dispositivo. No podrás evitar que otras personas utilicen este teléfono si lo pierdes, te lo roban o restablecen su estado de fábrica.</string>
@@ -6384,7 +6390,8 @@ El PIN protege tu teléfono si lo pierdes o te lo roban."</string>
     <string name="lock_screen_pin_skip_message">El PIN protege tu teléfono si lo pierdes o te lo roban</string>
     <string name="lock_screen_pin_skip_title">¿No quieres configurar un PIN?</string>
     <string name="lock_screen_settings_title">Pantalla de bloqueo</string>
-    <string name="lock_screen_shortcuts_subtitle">Surte efecto solo cuando se usa el tema \"Clásico\" o \"Sin límites\"</string>
+    <string name="lock_screen_shortcuts_subtitle">Surte efecto solo cuando se usa el tema \"Predeterminado\" o \"Sin límites\"</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Surte efecto solo cuando se usa el tema \"Predeterminado\"</string>
     <string name="lock_screen_shortcuts_title">Personalizar accesos directos</string>
     <string name="lock_screen_signature_summary">Este mensaje aparecerá en la Pantalla de bloqueo</string>
     <string name="lock_screen_signature_title">Información del propietario en la Pantalla de bloqueo</string>
@@ -6633,11 +6640,11 @@ Si se rechaza este permiso, el sistema limitará el tiempo que puede tardar una 
     <string name="low_light_display_behavior_summary_on">Activado / %1$s</string>
     <string name="low_storage_summary">Queda poco espacio. %1$s usado - %2$s libre</string>
     <string name="lyra_account_ap_summary">Permitir a las tablets y ordenadores cercanos iniciar sesión en tu Cuenta Xiaomi para activar el punto de acceso en este dispositivo y conectarlo</string>
-    <string name="lyra_account_ap_summary_v2">Las tablets y ordenadores cercanos que hayan iniciado sesión en la misma cuenta pueden usar directamente la red de tu teléfono</string>
+    <string name="lyra_account_ap_summary_v2">Los teléfonos, tablets y ordenadores cercanos que hayan iniciado sesión en la misma cuenta pueden utilizar directamente la red de este dispositivo</string>
     <string name="lyra_account_ap_title">Asistencia de red</string>
     <string name="lyra_account_ap_title_v2">Conectividad compartida</string>
     <string name="lyra_auto_connect_summary">Activa el punto de acceso automáticamente y conecta los dispositivos cercanos que hayan iniciado sesión en tu Cuenta Xiaomi si no están conectados a la red</string>
-    <string name="lyra_auto_connect_summary_v2">Las tablets y ordenadores cercanos que hayan iniciado sesión en la misma cuenta usarán automáticamente la red de tu teléfono cuando no haya internet disponible</string>
+    <string name="lyra_auto_connect_summary_v2">Los teléfonos, tablets y ordenadores cercanos que hayan iniciado sesión en la misma cuenta utilizarán automáticamente la red de este dispositivo cuando no haya conexión a internet</string>
     <string name="lyra_auto_connect_title">Activar punto de acceso automáticamente</string>
     <string name="lyra_auto_connect_title_v2">Compartir automáticamente</string>
     <string name="m3_loading_indicator_content_description">Cargando</string>
@@ -8521,7 +8528,7 @@ Ajustes > Seguridad y emergencia > Alertas de emergencia inalámbricas"</string>
     <string name="peak_refresh_rate_title">Pantalla fluida</string>
     <string name="peek_notification_icon_title">Mostrar iconos de las notificaciones entrantes</string>
     <string name="peep_protection_v2_banner_summary">Prueba las funciones de visualización privada exclusivas de este modelo de dispositivo</string>
-    <string name="peep_protection_v2_main_tile_label">Visualización de privacidad inteligente</string>
+    <string name="peep_protection_v2_main_tile_label">Visualización privada de Xiaomi</string>
     <string name="performance_category">Rendimiento</string>
     <string name="perm_toggle_description">Para aplicaciones y servicios</string>
     <string name="permission_action_prompt">Preguntar</string>
@@ -9501,9 +9508,9 @@ Todas las aplicaciones de tu espacio privado y sus datos también se eliminarán
     <string name="resetting_second_space_passwd">Restableciendo la contraseña del Segundo espacio</string>
     <string name="resident_timezone_summary">Segundo reloj</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (ahorra batería)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (añade claridad)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (ahorra batería)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (añade claridad)</string>
     <string name="resolution_sub_title">El sistema podría cerrar las aplicaciones que se ejecutan en segundo plano mientras cambias la resolución</string>
     <string name="resolver_settings_label">Ordenar</string>
     <string name="restore">Restaurar</string>
@@ -9728,7 +9735,7 @@ Todas las aplicaciones de tu espacio privado y sus datos también se eliminarán
     <string name="saturday_short">Sáb</string>
     <string name="saturday_shortest">Sáb</string>
     <string name="save">Guardar</string>
-    <string name="save_battery_mode">Ahorra batería con WQHD+</string>
+    <string name="save_battery_mode">Ahorro de energía inteligente 2K</string>
     <string name="save_battery_mode_summary">Cambia la resolución automáticamente para ahorrar energía</string>
     <string name="save_device_name_progress_message">Guardando…</string>
     <string name="saved_network">Guardada por %1$s</string>
@@ -10165,9 +10172,9 @@ Para fijar una aplicación, sigue estos pasos: \t
     <string name="search_status_bar_settings_toggle_collapse_after_clicked">Cerrar al tocar;cerrar;ocultar</string>
     <string name="search_status_bar_settings_toggle_position">Cambiar posiciones;Interruptores;Cambiar;Cambiar interruptores</string>
     <string name="search_storage_settings">Almacenamiento;Memoria</string>
-    <string name="search_subscreen_aod">Pantalla siempre activa; AOD; AOD de pantalla trasera</string>
+    <string name="search_subscreen_aod">Pantalla siempre activa; AOD; pantalla siempre activa de la pantalla trasera</string>
     <string name="search_subscreen_personality">Fondo de pantalla; fondo de pantalla de pantalla trasera</string>
-    <string name="search_subscreen_title">Pantalla trasera; monitor trasero; pantalla de atrás</string>
+    <string name="search_subscreen_title">Pantalla trasera; visualización trasera; pantalla de atrás</string>
     <string name="search_sync_settings">Sincronizar;Automático;Solo Wi-Fi</string>
     <string name="search_system_app_settings">Aplicaciones del sistema</string>
     <string name="search_system_personalize_title">presentación de diapositivas de fondo de pantalla; saludos matutinos; carrusel de fondos de pantalla; estilo de tema; temas; configuración de tema; fondo de pantalla de bloqueo; fondo de pantalla de inicio; fondos de pantalla transparentes; pantalla de inicio y fondos de pantalla; fondos de pantalla de Xiaomi; fondo de pantalla transparente; mis fondos de pantalla; fondos de pantalla online; tonos de llamada; tono de llamada de teléfono; tono de llamada de texto; tono de llamada de llamada; configuración de tono de llamada; tono de llamada de alarma; fondo de pantalla desplazable; fondo de pantalla de presentación de diapositivas; fondo de pantalla de presentación de diapositivas de fotos; presentación de diapositivas de carrusel de fondos de pantalla; temas online; sonido de carga; animaciones de carga; efectos de huellas dactilares; estilo de huella dactilar; animación de desbloqueo; tema; personalizar; personalización; fondo de pantalla; icono; fondo de pantalla dinámico; efectos de pantalla de bloqueo; iconos pequeños; modo de lectura; anime; temas oficiales; temas seleccionados; fondos de pantalla seleccionados; embellecer; fondos de pantalla favoritos; fondo de pantalla de video; tono de llamada personalizado; devolución de llamada; sonidos de alerta; sonidos de notificación; alerta de texto; batería de arco iris; fondos de pantalla populares; fondos de pantalla de color sólido; pantalla de bloqueo dinámica; cargando efectos;pantalla de bloqueo multifuncional;giroscopio;iconos redondeados;iconos lineales;pantalla de bloqueo de música;efectos de pantalla de inicio;iconos dinámicos;iconos dibujados a mano;pantalla de inicio de estilo libre;animación de pantalla de bloqueo;animación de arranque;tema transparente;pantalla de bloqueo de presentación de diapositivas</string>
@@ -12975,7 +12982,7 @@ Durante las llamadas de voz, no podrás utilizar Internet y es posible que algun
     <string name="wait_for_debugger_summary">La aplicación depurada espera a que se active el depurador antes de ejecutarse</string>
     <string name="wake_suppression_summary">Tu dispositivo podría ser más sensible a toques accidentales pero también responderá a los controles por gestos cerca de los bordes</string>
     <string name="wake_suppression_title">Área pequeña</string>
-    <string name="wakeup_and_sleep_settings_category_name">Ajustes de la pantalla de bloqueo</string>
+    <string name="wakeup_and_sleep_settings_category_name">Encender o apagar la pantalla</string>
     <string name="wakeup_for_keyguard_notification_title">Activar Pantalla de bloqueo para notificaciones</string>
     <string name="wallet_header_title">Monedero y pagos</string>
     <string name="wallet_reset">Puedes eliminar tus tarjetas bancarias de Mi Pay, tarjetas de transporte y tarjetas principales solo en el Monedero Mi. ¿Abrir ahora el Monedero Mi?</string>

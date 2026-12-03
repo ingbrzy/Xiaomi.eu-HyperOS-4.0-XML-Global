@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">قطع النقل</string>
     <string name="appcirculate_alert_busy_text">يبدو أن الجهاز الآخر يقوم بنقل الملفات الآن. هل ترغب في قطع النقل للمتابعة؟</string>
     <string name="appcirculate_alert_busy_title">انقطع النقل</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">جارٍ نقل العناصر. انتظر دقيقة أو دقيقتين وحاول مرة أخرى.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">معاينة: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">تشغيل</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">عرض المساعدة</string>
@@ -117,6 +117,7 @@
     <string name="bottomsheet_action_expand_halfway">توسيع البطاقة السفلية</string>
     <string name="bottomsheet_drag_handle_clicked">تم النقر مرّتين على مقبض السحب.</string>
     <string name="bottomsheet_drag_handle_content_description">مقبض السحب</string>
+    <string name="btn_exit_send">خروج</string>
     <string name="button_cancel">إلغاء</string>
     <string name="button_confirm">حدد</string>
     <string name="calendar_date_picker_a11y_next_month">التغيير إلى الشهر التالي</string>
@@ -197,7 +198,12 @@
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">المكيف</string>
     <string name="car_device_camera_name">كاميرا %1$s الأمامية</string>
+    <string name="car_seat_adjust_position">التحرك للأمام/للخلف</string>
+    <string name="car_seat_adjust_recline">خفض</string>
     <string name="car_seat_can_not_use">غير متوفر</string>
+    <string name="car_seat_control_unavailable">أدوات التحكم في المقعد غير متوفرة</string>
+    <string name="car_seat_tab_heating_vent">مناخ</string>
+    <string name="car_seat_tab_massage">تدليك</string>
     <string name="cast_ad_label">إعلان</string>
     <string name="cast_auth_count_down">أدخل الرمز من \"%1$s\" لبدء البث (%2$dث)</string>
     <string name="cast_auth_title">أدخل الرمز</string>
@@ -272,6 +278,12 @@
     <string name="circulate_card_audio_change_phone_title">التبديل إلى صوت الهاتف</string>
     <string name="circulate_card_audio_playing_pad_title">استخدام صوت الجهاز اللوحي</string>
     <string name="circulate_card_audio_playing_phone_title">استخدام صوت الهاتف</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">انقر على منطقة التحكم للتأكيد</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">اسحب للتحكم لأعلى أو لأسفل أو لليسار أو لليمين</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">انقر للتأكيد</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">اسحب منطقة التحكم للتبديل</string>
     <string name="circulate_card_disconnect">قطع الاتصال</string>
     <string name="circulate_card_loading_title_audio_stereo">نظام ستيريو</string>
     <string name="circulate_card_loading_title_band">السوار</string>
@@ -309,6 +321,9 @@
     <string name="circulate_card_sticker_control_contentDescription">لوحة التحكم. يمكنك الخروج من هنا.</string>
     <string name="circulate_card_sticker_dressing_equipment">تخصيص الجهاز</string>
     <string name="circulate_card_sticker_expend_contentDescription">عرض الإعدادات المخصصة</string>
+    <string name="circulate_card_sticker_input_alert_cancel">إلغاء</string>
+    <string name="circulate_card_sticker_input_alert_confirm">موافق</string>
+    <string name="circulate_card_sticker_input_alert_title">مزامنة الإدخال</string>
     <string name="circulate_card_sticker_no">بدون</string>
     <string name="circulate_card_sticker_remote_control">ريموت التلفزيون</string>
     <string name="circulate_card_sticker_remote_control_bottom">أسفل</string>
@@ -336,6 +351,10 @@
     <string name="circulate_card_tv_gesture_return">رجوع</string>
     <string name="circulate_card_tv_gesture_slide">حرك لتحريك المؤشر</string>
     <string name="circulate_card_tv_gesture_slide_title">اسحب للتحكم</string>
+    <string name="circulate_card_tv_keyboard_no_focus">لم تدخل قناة التلفزيون في حالة البحث</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">يرجى فتح مربع البحث على الصفحة الرئيسية للتلفزيون ثم المحاولة مرة أخرى.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">إدخال المزامنة غير متاح الآن</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">يرجى المحاولة لاحقا.</string>
     <string name="circulate_card_tv_my_app">مزيد من التطبيقات</string>
     <string name="circulate_card_tv_notes_button_cancel">إلغاء</string>
     <string name="circulate_card_tv_notes_button_confirm">إرسال</string>
@@ -381,7 +400,6 @@
     <string name="circulate_cta_premission_storage_title">الوصول إلى الذاكرة وحفظ العناصر</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">لنقل البيانات بين الأجهزة المتصلة</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">لنقل العناصر وتوصيل الأجهزة عبر WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">بيان الخصوصية</string>
     <string name="circulate_cta_user_agreement">يجب عليك قراءة والموافقة على&lt;txt href=\"%1$s\">اتفاقية المستخدم&lt;/txt> و&lt;txt href=\"%2$s\">سياسة الخصوصية&lt;/txt> قبل استخدام خدماتنا.</string>
     <string name="circulate_device_control_button_description">التبديل من Xiaomi Smart Hub إلى عناصر التحكم في الجهاز</string>
@@ -548,8 +566,7 @@
     <string name="circulate_ringfind_title">تشغيل الصوت</string>
     <string name="circulate_ringfind_title_stop">إيقاف تشغيل الصوت</string>
     <string name="circulate_sound_group_title">مجموعة المتحدثين</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">من %1$s</string>
     <string name="circulate_sport_device_find_band">ابحث عن هذا السوار</string>
     <string name="circulate_sport_device_find_start">جارٍ البحث عن هذا الجهاز…</string>
     <string name="circulate_sport_device_find_start_failed">لا يمكن العثور على هذا الجهاز. حاول مجددا.</string>
@@ -1394,6 +1411,9 @@
     <string name="mtrl_picker_toggle_to_year_selection">يمكنك النقر للتبديل إلى عرض السنة.</string>
     <string name="mtrl_timepicker_cancel">إلغاء</string>
     <string name="mtrl_timepicker_confirm">حسنًا</string>
+    <string name="near_share_cta_dialog_message">قم بتشغيل \"المس للمشاركة\" من الإعدادات > الربط بين الأجهزة > Xiaomi Share، ثم حاول مرة أخرى.</string>
+    <string name="near_share_cta_dialog_positive_button_text">حسناً</string>
+    <string name="near_share_cta_dialog_title">تعذر الاتصال</string>
     <string name="nearby_device">الأجهزة المتاحة</string>
     <string name="nfc_connect_failed_toast">لا يمكن بث الشاشة. حاول مجددا.</string>
     <string name="night">المساء</string>
@@ -1452,6 +1472,9 @@
     <string name="notify_wifiap_dialog_negative">حسنا</string>
     <string name="notify_wifiap_dialog_title">تهيئة الشبكة</string>
     <string name="ok_button">حسنا</string>
+    <string name="onehop_car_reject_tips">لم توافق على شروط خدمة \"نظام ربط المركبة\". أكمل إجراءات التفويض على الشاشة الرئيسية وحاول مرة أخرى.</string>
+    <string name="onehop_connected_fail">لم أتمكن من الاتصال</string>
+    <string name="onehop_connecting_tips">جارٍ الاتصال بنقطة اتصال السيارة...</string>
     <string name="onehop_mirror_guide_message_button">حسنا</string>
     <string name="onehop_mirror_guide_message_text_1">انقل شاشة هاتفك إلى كمبيوترك بنقرة واحدة.</string>
     <string name="onehop_mirror_guide_message_text_2">حدد الصور ومقاطع الفيديو والملفات الأخرى من المعرض أو مدير الملفات لنقلها إلى جهاز كمبيوترك.</string>
@@ -1648,6 +1671,8 @@
     <string name="permission_allowed">ممنوح</string>
     <string name="permission_label_access_app_meta">يمكنك الوصول إلى معلومات التطبيق عند استخدام التطبيقات على مختلف الأجهزة.</string>
     <string name="permission_uballowed">غير ممنوح</string>
+    <string name="phone_car_upgrade_notification_content_system">الإصدار %1$s متوفر الآن</string>
+    <string name="phone_car_upgrade_notification_title">تتوفر تحديثات لتطبيقات Xiaomi EV Interconnectivity</string>
     <string name="picker_view_description">كاميرا متعددة الأجهزة. يمكنك النقر داخل البطاقة لتحديد الكاميرات الموجودة على الأجهزة القريبة.</string>
     <string name="picker_view_outside_description">انقر لإغلاق هذه البطاقة.</string>
     <string name="pin_device_header">الأجهزة المثبتة</string>
@@ -1887,6 +1912,8 @@
     <string name="talkback_stream_resume">زر الاستئناف</string>
     <string name="talkback_stream_stop">زر الإيقاف. انقر لإيقاف التصوير.</string>
     <string name="talkback_stream_switch">التبديل بين الكاميرات الأمامية والخلفية</string>
+    <string name="taptop_toast_not_support">افصل الاتصال بالمركبة وحاول مرة أخرى.</string>
+    <string name="taptop_toast_relayed">تم نقل الصوت إلى المركبة.</string>
     <string name="temperature_warning_dialog_message">هذا الجهاز جدا ساخن. انتظر حتى يبرد قبل مشاركة بث الكاميرا.</string>
     <string name="temperature_warning_dialog_positive_button">حسنا</string>
     <string name="temperature_warning_dialog_title">لا يمكن استخدام الكاميرات عبر الأجهزة</string>
@@ -1998,7 +2025,7 @@
     <string name="upgrade_error_no_enough_space_before_download">لا توجد مساحة كافية. قم بتفريغ بعض المساحة وأعد المحاولة.</string>
     <string name="upgrade_help_menu">المساعدة</string>
     <string name="upgrade_help_title">تعليمات التحديث</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">ما الجديد</string>
     <string name="upgrade_login_dialog_message">سجل الدخول إلى حساب Mi لعرض الأجهزة المتصلة.</string>
     <string name="upgrade_login_dialog_sure">تسجيل الدخول</string>
     <string name="upgrade_login_dialog_title">تسجيل الدخول باستخدام حساب Mi</string>
@@ -2012,7 +2039,7 @@
     <string name="upgrade_start">تحديث</string>
     <string name="upgrade_start_all">تحديث</string>
     <string name="upgrade_title">تحديث الأجهزة المتصلة</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">لا يمكن إيقاف التثبيت</string>
     <string name="upgrade_toast_login_error">قم بتشغيل \"تعيين المنطقة الزمنية تلقائيًا\" في الإعدادات وحاول مرة أخرى</string>
     <string name="upgrade_toast_no_wifi">تعذر الاتصال</string>
     <string name="upgrade_tv_device_tip">*التحديثات مقدمة من تلفزيون Xiaomi</string>

@@ -2894,6 +2894,7 @@ Chip performance dashboard"</string>
     <string name="color_led_summary">"Doesn't work in DND mode"</string>
     <string name="color_led_title">LED light</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Blend</string>
     <string name="color_mixed_light">Mixed colour %d</string>
     <string name="color_mode_all_apps">All apps</string>
     <string name="color_mode_option_automatic">Adaptive</string>
@@ -3605,6 +3606,7 @@ This setting affects all users of this device."</string>
     <string name="device_display_layout_title">Special features</string>
     <string name="device_edit_title">Rename device</string>
     <string name="device_feedback">Send feedback about this device</string>
+    <string name="device_finders_subpage_title">Lost device protection</string>
     <string name="device_ime_keyboard_fold">Keyboards for foldable devices</string>
     <string name="device_ime_keyboard_pad">Keyboards for tablets</string>
     <string name="device_info_default">Unknown</string>
@@ -4251,6 +4253,7 @@ Restart your device and try again."</string>
     <string name="ethernet_tethering_subtext">"Share phone's network connection via Ethernet"</string>
     <string name="every_day">Every day</string>
     <string name="ex_func_find_device">Security - Find device</string>
+    <string name="ex_func_light_app_title">App cards for back display</string>
     <string name="exceeded_times_hotspot_name_modification_notification">"Can't edit any more today"</string>
     <string name="exceptional_case">Exceptions</string>
     <string name="expand_button_title">Advanced</string>
@@ -4644,6 +4647,7 @@ To learn more, contact your credit provider."</string>
     <string name="floating_window_switch_label_disable">Turn off floating windows</string>
     <string name="fluency_mode">System animations</string>
     <string name="fluency_mode_confirm_and_reboot">Reboot now</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -4927,6 +4931,8 @@ When you turn on automatic backup, device and app data is periodically saved rem
     <string name="gesture_button_next">Next</string>
     <string name="gesture_button_restart">Restart</string>
     <string name="gesture_button_skip">Skip</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Works only when the Home screen is set to \"Classic\" or \"With App drawer\"</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Double tap an empty spot on the Home screen to turn off the screen</string>
     <string name="gesture_function_dialog_message">%1$s is used for \"%2$s\". Replace with \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Double tap Lock screen to wake</string>
     <string name="gesture_lockcreen_sleep_title">Double tap Lock screen to sleep</string>
@@ -4957,8 +4963,8 @@ When you turn on automatic backup, device and app data is periodically saved rem
     <string name="gesture_title_recent_apps">View recent apps</string>
     <string name="gesture_title_switch_apps">Switch apps</string>
     <string name="gesture_to_split_screen">Gestures</string>
-    <string name="gesture_wakeup_summary">You can double tap to turn the screen off only when using either the \"Classic\" or \"Limitless\" theme</string>
-    <string name="gesture_wakeup_summary_2">You can double tap to turn the screen off only when using the \"Classic\" theme</string>
+    <string name="gesture_wakeup_summary">Takes effect only when using the \"Default\" or \"Limitless\" theme</string>
+    <string name="gesture_wakeup_summary_2">Takes effect only when using the \"Default\" theme</string>
     <string name="gesture_wakeup_title">Double tap to wake or turn off screen when device is locked</string>
     <string name="giga_hertz">GHz</string>
     <string name="glasses_app">Xiaomi Smart Glasses</string>
@@ -6120,7 +6126,7 @@ If your device is lost, this extra check can still help prevent others from chan
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Unlock automatically if you input a correct PIN of 6 digits or more. This is slightly less secure than tapping Enter to confirm.</string>
     <string name="lock_screen_auto_pin_confirm_title">Auto-confirm unlock</string>
-    <string name="lock_screen_display_category_name">Lock screen</string>
+    <string name="lock_screen_display_category_name">Customise Lock screen</string>
     <string name="lock_screen_fingerprint_style">Lock screen options</string>
     <string name="lock_screen_intro_skip_dialog_text">Device protection features won’t be turned on. You won’t be able to prevent others from using this phone if it’s lost or stolen.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">Device protection features won’t be turned on. You won’t be able to prevent others from using this phone if it’s lost, stolen or reset.</string>
@@ -6199,7 +6205,8 @@ A PIN protects the phone if it’s lost or stolen."</string>
     <string name="lock_screen_pin_skip_message">A PIN protects the phone if it’s lost or stolen</string>
     <string name="lock_screen_pin_skip_title">Skip PIN setup?</string>
     <string name="lock_screen_settings_title">Lock screen</string>
-    <string name="lock_screen_shortcuts_subtitle">Takes effect only when using the \"Classic\" or \"Limitless\" theme</string>
+    <string name="lock_screen_shortcuts_subtitle">Takes effect only when using the \"Default\" or \"Limitless\" theme</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Takes effect only when using the \"Default\" theme</string>
     <string name="lock_screen_shortcuts_title">Customise shortcuts</string>
     <string name="lock_screen_signature_summary">This message will be displayed on the Lock screen</string>
     <string name="lock_screen_signature_title">Lock screen owner info</string>
@@ -6448,11 +6455,11 @@ If this permission is denied, the system will limit how long the app can perform
     <string name="low_light_display_behavior_summary_on">On/%1$s</string>
     <string name="low_storage_summary">Storage is low. %1$s used – %2$s free</string>
     <string name="lyra_account_ap_summary">Allow nearby tablets and computers signed in to your Xiaomi Account to turn on the hotspot on this device and connect to it</string>
-    <string name="lyra_account_ap_summary_v2">"Nearby tablets and computers signed in to the same account can directly use your phone's network"</string>
+    <string name="lyra_account_ap_summary_v2">"Nearby phones, tablets, and computers signed in to the same account can directly use this device's network"</string>
     <string name="lyra_account_ap_title">Network assistance</string>
     <string name="lyra_account_ap_title_v2">Shared connectivity</string>
     <string name="lyra_auto_connect_summary">"Turn on the hotspot automatically and connect nearby devices signed in to your Xiaomi Account to it if they aren't connected to the network"</string>
-    <string name="lyra_auto_connect_summary_v2">"Nearby tablets and computers signed in to the same account will automatically use your phone's network when no internet is available"</string>
+    <string name="lyra_auto_connect_summary_v2">"Nearby phones, tablets, and computers signed in to the same account will automatically use this device's network when no internet is available"</string>
     <string name="lyra_auto_connect_title">Turn on hotspot automatically</string>
     <string name="lyra_auto_connect_title_v2">Share automatically</string>
     <string name="m3c_bottom_sheet_collapse_description">Collapse bottom sheet</string>
@@ -8095,7 +8102,7 @@ Read and agree to %s before using this service."</string>
     <string name="peak_refresh_rate_title">Smooth display</string>
     <string name="peek_notification_icon_title">Show icons for incoming notifications</string>
     <string name="peep_protection_v2_banner_summary">Try privacy display features exclusive to this device model</string>
-    <string name="peep_protection_v2_main_tile_label">Smart privacy display</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi Privacy Display</string>
     <string name="performance_category">Performance</string>
     <string name="perm_toggle_description">For apps and services</string>
     <string name="permission_control">Permissions</string>
@@ -9040,9 +9047,9 @@ All apps in your space and their data will also be permanently deleted from your
     <string name="resetting_second_space_passwd">Resetting Second space password</string>
     <string name="resident_timezone_summary">Second clock</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (saves battery)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (adds clarity)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (saves battery)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (adds clarity)</string>
     <string name="resolution_sub_title">The system might close the apps running in the background while switching resolution</string>
     <string name="resolver_settings_label">Sort</string>
     <string name="restore">Restore</string>
@@ -9252,7 +9259,7 @@ All apps in your space and their data will also be permanently deleted from your
     <string name="satellite_warning_dialog_title">"Can't turn on %1$s"</string>
     <string name="saturday_first_day_of_week">Saturday</string>
     <string name="save">Save</string>
-    <string name="save_battery_mode">Save battery with WQHD+</string>
+    <string name="save_battery_mode">2K Smart power saving</string>
     <string name="save_battery_mode_summary">Switch resolution automatically to save power</string>
     <string name="save_device_name_progress_message">Saving…</string>
     <string name="saved_network">Saved by %1$s</string>
@@ -9680,8 +9687,9 @@ To use app pinning: \t
     <string name="search_status_bar_settings_toggle_collapse_after_clicked">Collapse after touch;collapse;hide</string>
     <string name="search_status_bar_settings_toggle_position">Toggle positions;Toggles;toggle;change toggles</string>
     <string name="search_storage_settings">Storage;Memory</string>
-    <string name="search_subscreen_aod">Always-on display;AOD;rear display AOD</string>
-    <string name="search_subscreen_title">Rear display;rear screen;back screen</string>
+    <string name="search_subscreen_aod">Always-on display;AOD;back display AOD</string>
+    <string name="search_subscreen_personality">Wallpaper;back display wallpaper</string>
+    <string name="search_subscreen_title">Back display;rear screen;back screen</string>
     <string name="search_sync_settings">Sync;Auto;Wi-Fi only</string>
     <string name="search_system_app_settings">System apps</string>
     <string name="search_system_personalize_title">wallpaper slideshow;morning greetings;Wallpaper Carousel;theme style;themes;theme settings;Lock screen wallpaper;Home screen wallpaper;transparent wallpapers;Home screen and wallpapers;Xiaomi wallpapers;wallpaper transparent;my wallpapers;online wallpapers;ringtones;phone ringtone;text ringtone;call ringtone;ringtone settings;alarm ringtone;scrolling wallpaper;slideshow wallpaper;photo slideshow wallpaper;Wallpaper Carousel slideshow;online themes;charging sound;charging animations;fingerprint effects;fingerprint style;unlock animation;theme;personalise;personalisation;wallpaper;icon;dynamic wallpaper;Lock screen effects;small icons;reading mode;anime;official themes;selected themes;selected wallpapers;beautify;favourite wallpapers;video wallpaper;custom ringtone;ringback;alert sounds;notification sounds;text alert;rainbow battery;popular wallpapers;solid colour wallpapers;dynamic Lock screen;charging effects;multifunctional Lock screen;gyro;rounded icons;linear icons;music Lock screen;Home screen effects;dynamic icons;hand-drawn icons;freestyle Home screen;Lock screen animation;boot animation;transparent theme;slideshow Lock screen</string>
@@ -9695,7 +9703,7 @@ To use app pinning: \t
     <string name="search_usb_tethering_button_text">USB tethering;Tethering;USB</string>
     <string name="search_user_agreement">Terms of Service;User Agreement</string>
     <string name="search_user_dict_settings_title">Personal dictionary;Dictionary</string>
-    <string name="search_user_guide">About rear display;user guide;tutorial</string>
+    <string name="search_user_guide">About back display;user guide;tutorial</string>
     <string name="search_vibrate_in_silent_title">Vibrate when silent;vibrate;vibration</string>
     <string name="search_vibrate_on_touch_title">Turn on Vibrate on touch;Vibrate on touch;vibrate;vibration</string>
     <string name="search_vibrate_when_ringing_title">Also vibrate for calls;vibrate;vibration</string>
@@ -11070,7 +11078,7 @@ Try using a faster ^3, or use this ^4 for portable storage instead."</string>
     <string name="stylus_welcome">Meet Xiaomi Smart Pen</string>
     <string name="subscreen_aod">Always-on display</string>
     <string name="subscreen_personality">Personalisation</string>
-    <string name="subscreen_title">Rear display</string>
+    <string name="subscreen_title">Back display</string>
     <string name="subscription_available">Available</string>
     <string name="sud_accessibility_button_label">Accessibility</string>
     <string name="sud_back_button_label">Back</string>
@@ -12098,7 +12106,7 @@ Tap the plus to add words."</string>
     <string name="user_grant_admin_button">Make admin</string>
     <string name="user_grant_admin_message">"Admins have special privileges that other users don't. An admin can manage all users, update or reset this device, modify settings, see all installed apps and grant or revoke admin privileges for others."</string>
     <string name="user_grant_admin_title">Make this user an admin?</string>
-    <string name="user_guide">User guide</string>
+    <string name="user_guide">About back display</string>
     <string name="user_image_photo_selector">Select photo</string>
     <string name="user_info_settings_title">User info</string>
     <string name="user_installed_services_category_title">Downloaded apps</string>
@@ -12374,7 +12382,7 @@ During a voice call, you can’t use the Internet and some apps may not work."</
     <string name="wait_for_debugger_summary">Debugged application waits for debugger to attach before executing</string>
     <string name="wake_suppression_summary">Your device will be more responsive to accidental touch, but will also react to most gesture controls near the edges</string>
     <string name="wake_suppression_title">Small area</string>
-    <string name="wakeup_and_sleep_settings_category_name">Lock screen settings</string>
+    <string name="wakeup_and_sleep_settings_category_name">Wake or turn off screen</string>
     <string name="wakeup_for_keyguard_notification_title">Wake Lock screen for notifications</string>
     <string name="wallet_header_title">Wallet &amp; payments</string>
     <string name="wallet_reset">You can remove your Mi Pay bank cards, transport cards, and key cards only in Mi Wallet. Open Mi Wallet now?</string>

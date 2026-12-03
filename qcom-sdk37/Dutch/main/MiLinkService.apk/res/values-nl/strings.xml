@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Onderbreken</string>
     <string name="appcirculate_alert_busy_text">Het lijkt erop dat het andere apparaat nu bestanden aan het overzetten is. De overdracht onderbreken om door te gaan?</string>
     <string name="appcirculate_alert_busy_title">Overdracht onderbreken</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Items overzetten. Wacht een minuut of twee en probeer het opnieuw.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Voorbeeld: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Inschakelen</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Bekijk help</string>
@@ -117,6 +117,7 @@ uw apparaten niet vinden?"</string>
     <string name="bottomsheet_action_expand_halfway">Half uitvouwen</string>
     <string name="bottomsheet_drag_handle_clicked">Dubbelgetikt op handgreep voor slepen</string>
     <string name="bottomsheet_drag_handle_content_description">Handgreep voor slepen</string>
+    <string name="btn_exit_send">Afsluiten</string>
     <string name="button_cancel">Annuleren</string>
     <string name="button_confirm">Selecteren</string>
     <string name="calendar_date_picker_a11y_next_month">Naar volgende maand gaan</string>
@@ -197,7 +198,12 @@ uw apparaten niet vinden?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">Airco</string>
     <string name="car_device_camera_name">%1$s voorkant camera</string>
+    <string name="car_seat_adjust_position">Naar voren/achteren bewegen</string>
+    <string name="car_seat_adjust_recline">Achterover kantelen</string>
     <string name="car_seat_can_not_use">Niet beschikbaar</string>
+    <string name="car_seat_control_unavailable">Stoelbediening is niet beschikbaar</string>
+    <string name="car_seat_tab_heating_vent">Klimaat</string>
+    <string name="car_seat_tab_massage">Massage</string>
     <string name="cast_ad_label">Advertentie</string>
     <string name="cast_auth_count_down">Voer de code in van \"%1$s\" om te beginnen met casten (%2$d s)</string>
     <string name="cast_auth_title">Voer code in</string>
@@ -272,6 +278,12 @@ uw apparaten niet vinden?"</string>
     <string name="circulate_card_audio_change_phone_title">Overschakelen naar telefoonaudio</string>
     <string name="circulate_card_audio_playing_pad_title">Tabletaudio gebruiken</string>
     <string name="circulate_card_audio_playing_phone_title">Telefoonaudio gebruiken</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Tik op het bedieningsgebied om te bevestigen</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Veeg om omhoog, omlaag, naar links of naar rechts te sturen</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Tik om te bevestigen</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Veeg over het bedieningsgebied om te wisselen</string>
     <string name="circulate_card_disconnect">Verbinding verbreken</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereo systeem</string>
     <string name="circulate_card_loading_title_band">Band</string>
@@ -309,6 +321,9 @@ om het scherm van deze tablet te spiegelen"</string>
     <string name="circulate_card_sticker_control_contentDescription">Controlepaneel. U kunt hier afsluiten.</string>
     <string name="circulate_card_sticker_dressing_equipment">Apparaat aanpassen</string>
     <string name="circulate_card_sticker_expend_contentDescription">Aangepaste apparaten weergeven</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Annuleren</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Invoer synchroniseren</string>
     <string name="circulate_card_sticker_no">Geen stickers</string>
     <string name="circulate_card_sticker_remote_control">TV afstandsbediening</string>
     <string name="circulate_card_sticker_remote_control_bottom">Omlaag</string>
@@ -336,6 +351,10 @@ om het scherm van deze tablet te spiegelen"</string>
     <string name="circulate_card_tv_gesture_return">Vorige</string>
     <string name="circulate_card_tv_gesture_slide">Schuif om de cursor te verplaatsen</string>
     <string name="circulate_card_tv_gesture_slide_title">Schuif om te bedienen</string>
+    <string name="circulate_card_tv_keyboard_no_focus">De tv is niet in de zoekmodus gegaan</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Open het zoekvak op de startpagina van de tv en probeer het vervolgens opnieuw.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">De mogelijkheid om de invoer te synchroniseren is momenteel niet beschikbaar</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Probeer het later opnieuw.</string>
     <string name="circulate_card_tv_my_app">Meer apps</string>
     <string name="circulate_card_tv_notes_button_cancel">Annuleren</string>
     <string name="circulate_card_tv_notes_button_confirm">Verzenden</string>
@@ -381,7 +400,6 @@ om het scherm van deze tablet te spiegelen"</string>
     <string name="circulate_cta_premission_storage_title">Toegang tot en opslaan van items in de opslag</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Voor het overbrengen van gegevens tussen verbonden apparaten</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Voor het overdragen van items en het verbinden van apparaten via WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Privacyverklaring</string>
     <string name="circulate_cta_user_agreement">Lees en ga akkoord met onze &lt;txt href=\"%1$s\">Gebruikersovereenkomst&lt;/txt> en &lt;txt href=\"%2$s\">Privacybeleid&lt;/txt> voordat u doorgaat.</string>
     <string name="circulate_device_control_button_description">Overschakelen van Xiaomi Smart Hub naar Apparaatbediening</string>
@@ -548,8 +566,7 @@ uw apparaten niet vinden?"</string>
     <string name="circulate_ringfind_title">Geluid afspelen</string>
     <string name="circulate_ringfind_title_stop">Stop met het afspelen van geluid</string>
     <string name="circulate_sound_group_title">Luidsprekergroep</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Van %1$s</string>
     <string name="circulate_sport_device_find_band">Zoek deze band</string>
     <string name="circulate_sport_device_find_start">Zoeken naar dit apparaat…</string>
     <string name="circulate_sport_device_find_start_failed">Kon dit apparaat niet vinden. Probeer het opnieuw.</string>
@@ -1394,6 +1411,9 @@ Opmerking: U ontvangt een routinematige systeemwaarschuwing wanneer u toegankeli
     <string name="mtrl_picker_toggle_to_year_selection">Tik om over te schakelen naar de jaarweergave</string>
     <string name="mtrl_timepicker_cancel">Annuleren</string>
     <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="near_share_cta_dialog_message">Schakel Aanraken om te delen in via Instellingen > Interconnectiviteit > Xiaomi Share en probeer het opnieuw.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Begrepen</string>
+    <string name="near_share_cta_dialog_title">Verbinding maken is mislukt</string>
     <string name="nearby_device">Beschikbare apparaten</string>
     <string name="nfc_connect_failed_toast">Kon niet casten. Probeer opnieuw.</string>
     <string name="night">Avond</string>
@@ -1452,6 +1472,9 @@ Opmerking: U ontvangt een routinematige systeemwaarschuwing wanneer u toegankeli
     <string name="notify_wifiap_dialog_negative">Begrepen</string>
     <string name="notify_wifiap_dialog_title">Netwerk configureren</string>
     <string name="ok_button">Begrepen</string>
+    <string name="onehop_car_reject_tips">U bent niet akkoord gegaan met de Servicevoorwaarden van het voertuignetwerksysteem. Voltooi de autorisatie op het hoofdscherm en probeer het opnieuw.</string>
+    <string name="onehop_connected_fail">Verbinding maken is mislukt</string>
+    <string name="onehop_connecting_tips">Er wordt verbinding gemaakt met de hotspot van het voertuig…</string>
     <string name="onehop_mirror_guide_message_button">Begrepen</string>
     <string name="onehop_mirror_guide_message_text_1">Cast uw telefoonscherm met één tik naar uw computer.</string>
     <string name="onehop_mirror_guide_message_text_2">"Selecteer foto's, video's en andere bestanden uit Galerij of Bestandsbeheer om naar uw computer over te brengen."</string>
@@ -1648,6 +1671,8 @@ Opmerking: U ontvangt een routinematige systeemwaarschuwing wanneer u toegankeli
     <string name="permission_allowed">Toegekend</string>
     <string name="permission_label_access_app_meta">Toegang tot app-info bij het gebruik van apps op verschillende apparaten</string>
     <string name="permission_uballowed">Niet toegekend</string>
+    <string name="phone_car_upgrade_notification_content_system">Versie %1$s is nu beschikbaar</string>
+    <string name="phone_car_upgrade_notification_title">Updates beschikbaar voor Xiaomi EV Interconnectiviteit-apps</string>
     <string name="picker_view_description">"Camera voor meerdere apparaten. U kunt op de kaart tikken om camera's op apparaten in de buurt te selecteren."</string>
     <string name="picker_view_outside_description">Tik om deze kaart te sluiten.</string>
     <string name="pin_device_header">Vastgezette apparaten</string>
@@ -1887,6 +1912,8 @@ Zorg ervoor dat u Game Turbo hebt ingeschakeld voordat u games cast."</string>
     <string name="talkback_stream_resume">Hervatknop</string>
     <string name="talkback_stream_stop">Stopknop. Tik om het filmen te stoppen.</string>
     <string name="talkback_stream_switch">"Schakel tussen camera's aan de voor- en achterkant"</string>
+    <string name="taptop_toast_not_support">Verbreek de verbinding met het voertuig en probeer het opnieuw</string>
+    <string name="taptop_toast_relayed">Audio is naar het voertuig overgedragen</string>
     <string name="temperature_warning_dialog_message">Dit apparaat is oververhit. Wacht tot het is afgekoeld voordat u de camerafeed deelt.</string>
     <string name="temperature_warning_dialog_positive_button">Begrepen</string>
     <string name="temperature_warning_dialog_title">Kan camera voor meerdere apparaten niet gebruiken</string>
@@ -1998,7 +2025,7 @@ Zorg ervoor dat u Game Turbo hebt ingeschakeld voordat u games cast."</string>
     <string name="upgrade_error_no_enough_space_before_download">Onvoldoende opslag. Maak opslagruimte vrij en probeer het opnieuw.</string>
     <string name="upgrade_help_menu">Help</string>
     <string name="upgrade_help_title">Hulp bij bijwerken</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Wat is er nieuw</string>
     <string name="upgrade_login_dialog_message">Meld u aan bij uw Xiaomi Account om uw verbonden apparaten te kunnen bekijken.</string>
     <string name="upgrade_login_dialog_sure">Aanmelden</string>
     <string name="upgrade_login_dialog_title">Log in op Xiaomi Account</string>
@@ -2012,7 +2039,7 @@ Zorg ervoor dat u Game Turbo hebt ingeschakeld voordat u games cast."</string>
     <string name="upgrade_start">Bijwerken</string>
     <string name="upgrade_start_all">Bijwerken</string>
     <string name="upgrade_title">Verbonden apparaten bijwerken</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Kan installatie niet onderbreken</string>
     <string name="upgrade_toast_login_error">Schakel \"Tijdzone automatisch instellen\" in Instellingen in en probeer het opnieuw</string>
     <string name="upgrade_toast_no_wifi">Kon niet verbinden</string>
     <string name="upgrade_tv_device_tip">*Updates worden geleverd door Xiaomi TV</string>

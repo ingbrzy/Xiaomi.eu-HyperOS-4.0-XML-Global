@@ -37,7 +37,7 @@
     <string name="accessibility_tab_state_description_unselect">Nu a fost selectat</string>
     <string name="accessibility_week_page_selected">Momentan în vizualizarea săptămânală, săptămâna %2$d din %1$d</string>
     <string name="accessibility_year_item_selected">Luna selectată: %d. Atingeți pentru a deschide vizualizarea lunară.</string>
-    <string name="accessibility_year_page_selected">Încercați să ștergeți evenimente care se repetă. Ștergeți acum %d evenimente cu toate repetările sale?</string>
+    <string name="accessibility_year_page_selected">Vizualizare pe ani pentru %d. Glisați la stânga sau la dreapta pentru a comuta între ani, atingeți pentru a selecta lunile.</string>
     <string name="account_and_calendar">Conturi</string>
     <string name="account_import_calendar">Importă calendar</string>
     <string name="account_manager_delete">Șterge cont</string>
@@ -206,7 +206,7 @@
     <string name="day_view_new_event_hint">Eveniment nou</string>
     <string name="days_left">Rămase</string>
     <string name="default_reminder_labels_day">%d zile înainte</string>
-    <string name="default_reminder_labels_days">%d zile în urmă</string>
+    <string name="default_reminder_labels_days">%d zile înainte</string>
     <string name="default_reminder_labels_hour">%d ore înainte</string>
     <string name="default_reminder_labels_minutes">%d minute înainte</string>
     <string name="default_reminder_labels_start">La ora evenimentului</string>
@@ -270,6 +270,10 @@
     <string name="edit_event_reminder_3_days_before">Și reamintește-mi cu %d zile înainte</string>
     <string name="edit_event_reminder_summary">În aceea zi la%1$s</string>
     <string name="edit_event_reminder_summary_3_days_before">Cu %2$d zile în avans și în ziua aceea la %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">Cu %2$d zile înainte și în dimineața respectivă, la ora %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">Cu %2$d zile înainte și în după-amiaza respectivă, la ora %1$s</string>
+    <string name="edit_event_reminder_summary_am">În această dimineață la %1$s</string>
+    <string name="edit_event_reminder_summary_pm">În această după-amiază la %1$s</string>
     <string name="edit_event_reminder_text">În %1$s la %2$s</string>
     <string name="edit_event_reminder_time">Timp pentru memento</string>
     <string name="edit_event_reminder_with_another_day_text">În %1$s, %2$s la %3$s</string>
@@ -337,6 +341,7 @@
     <string name="flight_event_delete_successfully">Itinerarul de zbor a fost șters cu succes</string>
     <string name="flight_seat_no">Loc %1$s</string>
     <string name="flight_state">Starea zborului</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -390,7 +395,7 @@
     <string name="fmt_weekday_time_timezone">W T z</string>
     <string name="fmt_weekday_timezone">W z</string>
     <string name="focus_notification_open_setting_button_ok">Activează</string>
-    <string name="focus_notification_open_setting_message">Activează Notificări în evidențăi pentru Calendar pentru a putea utiliza memento-uri cu numărătoare inversă.</string>
+    <string name="focus_notification_open_setting_message">Activează Notificări în evidență pentru Calendar pentru a putea utiliza memento-uri cu numărătoare inversă.</string>
     <string name="focus_notification_open_setting_title">Activați Notificări în evidență?</string>
     <string name="free_day_default_banner_title">Bucurați-vă de vacanță!</string>
     <string name="friday">Vineri</string>
@@ -590,7 +595,7 @@
     <string name="month_widget_next_month">Luna următoare</string>
     <string name="month_widget_prev_month">Luna anterioară</string>
     <string name="monthly">Lunar</string>
-    <string name="monthly_on_day">Lunar (aceaşi dată)</string>
+    <string name="monthly_on_day">Lunar (aceeași dată)</string>
     <string name="monthly_on_day_count">Lunar (%1$s )</string>
     <string name="more">Mai multe</string>
     <string name="more_string">+%1$d</string>
@@ -817,7 +822,7 @@ Verificați setările la conexiune și încercați din nou."</string>
     <string name="preferences_alerts_vibrateWhen_title">Vibrează</string>
     <string name="preferences_alerts_vibrate_title">Memento implicit</string>
     <string name="preferences_allow_remind">Permite memento-uri</string>
-    <string name="preferences_default_allday_reminder_title">Mod implicit pentru toate memento-urile de astăzi</string>
+    <string name="preferences_default_allday_reminder_title">Timp implicit pentru memento-ul pentru toată ziua</string>
     <string name="preferences_default_reminder_title">Timp implicit memento</string>
     <string name="preferences_home_tz_title">Fusul orar de acasă</string>
     <string name="preferences_notification_ringtone_title">Sunet</string>
@@ -943,7 +948,7 @@ Pentru a vă oferi o experiență mai bună, acum puteți selecta o locație atu
     <string name="setting_desc_import_todo">Importați sarcini sensibile la timp din Note</string>
     <string name="setting_features_title">Setări funcții</string>
     <string name="setting_global_festival">Sărbători globale</string>
-    <string name="setting_holiday_display_desc">Cărțile de vacanță sunt situate mai jos de agenda dvs. de pe pagina de start</string>
+    <string name="setting_holiday_display_desc">Cardurile de sărbătoare sunt situate mai jos de agenda dvs. de pe pagina de start</string>
     <string name="setting_holiday_reminder">Memento de vacanță</string>
     <string name="setting_import_events">Importă evenimente</string>
     <string name="setting_other_calendar_title">Alte calendare</string>

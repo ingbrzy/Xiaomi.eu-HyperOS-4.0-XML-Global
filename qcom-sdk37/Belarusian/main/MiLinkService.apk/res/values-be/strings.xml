@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Перарваць</string>
     <string name="appcirculate_alert_busy_text">Падобна на тое, што іншая прылада зараз перадае файлы. Перарваць перадачу, каб працягнуць?</string>
     <string name="appcirculate_alert_busy_title">Перарваць перадачу</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">"Перадача аб'ектаў. Пачакайце хвіліну ці дзве і паўтарыце спробу."</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Прадпрагляд: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Уключыць</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Глядзець даведку</string>
@@ -117,6 +117,7 @@
     <string name="bottomsheet_action_expand_halfway">Разгарнуць напалову</string>
     <string name="bottomsheet_drag_handle_clicked">Маркер перацягвання націснуты двойчы</string>
     <string name="bottomsheet_drag_handle_content_description">Маркер перацягвання</string>
+    <string name="btn_exit_send">Выйсці</string>
     <string name="button_cancel">Адмена</string>
     <string name="button_confirm">Выбраць</string>
     <string name="calendar_date_picker_a11y_next_month">Перайсці да наступнага месяца</string>
@@ -191,7 +192,12 @@
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">Кандыцыянер</string>
     <string name="car_device_camera_name">Франтальная камера %1$s</string>
+    <string name="car_seat_adjust_position">Рухацца наперад/назад</string>
+    <string name="car_seat_adjust_recline">Адкінуцца</string>
     <string name="car_seat_can_not_use">Недаступна</string>
+    <string name="car_seat_control_unavailable">Кіраванне сядзеннем недаступнае</string>
+    <string name="car_seat_tab_heating_vent">Клімат</string>
+    <string name="car_seat_tab_massage">Масаж</string>
     <string name="cast_ad_label">Рэклама</string>
     <string name="cast_auth_count_down">Увядзіце код з \"%1$s\", каб пачаць трансляцыю (%2$d c)</string>
     <string name="cast_auth_title">Увядзіце код</string>
@@ -266,6 +272,12 @@
     <string name="circulate_card_audio_change_phone_title">Пераключыцца на аўдыё тэлефона</string>
     <string name="circulate_card_audio_playing_pad_title">Выкарыстанне аўдыё планшэта</string>
     <string name="circulate_card_audio_playing_phone_title">Выкарыстанне аўдыё тэлефона</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Краніце зоны кіравання, каб пацвердзіць</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Правядзіце пальцам уверх, уніз, налева або направа для кіравання</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Націсніце, каб пацвердзіць</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Правядзіце пальцам па зоне кіравання для пераключэння</string>
     <string name="circulate_card_disconnect">Адключыцца</string>
     <string name="circulate_card_loading_title_audio_stereo">Стэрэасістэма</string>
     <string name="circulate_card_loading_title_band">Бранзалет</string>
@@ -303,6 +315,9 @@
     <string name="circulate_card_sticker_control_contentDescription">Панэль кіравання. Адсюль можна выйсці.</string>
     <string name="circulate_card_sticker_dressing_equipment">Наладзіць прыладу</string>
     <string name="circulate_card_sticker_expend_contentDescription">Паказаць настроеныя прылады</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Скасаваць</string>
+    <string name="circulate_card_sticker_input_alert_confirm">OK</string>
+    <string name="circulate_card_sticker_input_alert_title">Сінхранізаваць уваход</string>
     <string name="circulate_card_sticker_no">Няма стыкераў</string>
     <string name="circulate_card_sticker_remote_control">Пульт ад тэлевізара</string>
     <string name="circulate_card_sticker_remote_control_bottom">Уніз</string>
@@ -330,6 +345,10 @@
     <string name="circulate_card_tv_gesture_return">Назад</string>
     <string name="circulate_card_tv_gesture_slide">Зрушце для перамяшчэння курсора</string>
     <string name="circulate_card_tv_gesture_slide_title">Правядзіце для кіравання</string>
+    <string name="circulate_card_tv_keyboard_no_focus">Тэлевізар не ўвайшоў у стан пошуку</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Адкрыйце поле пошуку на галоўнай старонцы тэлевізара і паспрабуйце яшчэ раз.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Сінхранізацыя ўваходаў зараз недаступная</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Паўтарыце спробу пазней.</string>
     <string name="circulate_card_tv_my_app">Іншыя праграмы</string>
     <string name="circulate_card_tv_notes_button_cancel">Адмена</string>
     <string name="circulate_card_tv_notes_button_confirm">Даслаць</string>
@@ -375,7 +394,6 @@
     <string name="circulate_cta_premission_storage_title">"Доступ да сховішча і захаванне ў ім аб'ектаў"</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Для перадачы дадзеных паміж падключанымі прыладамі</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Для перадачы прадметаў і падлучэння прылад праз WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Заява аб прыватнасці</string>
     <string name="circulate_cta_user_agreement">Перш чым працягнуць, прачытайце &lt;txt href=\"%1$s\">Карыстальніцкае пагадненне&lt;/txt> і &lt;txt href=\"%2$s\">Палітыку прыватнасці&lt;/txt> і пагадзіцеся з імі.</string>
     <string name="circulate_device_control_button_description">Пераключыцца з Xiaomi Smart Hub на кіраванне прыладай</string>
@@ -542,8 +560,7 @@
     <string name="circulate_ringfind_title">Прайграць гук</string>
     <string name="circulate_ringfind_title_stop">Спыніць прайграванне гуку</string>
     <string name="circulate_sound_group_title">Група калонак</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Ад %1$s</string>
     <string name="circulate_sport_device_find_band">Знайсці гэты бранзалет</string>
     <string name="circulate_sport_device_find_start">Пошук гэтай прылады…</string>
     <string name="circulate_sport_device_find_start_failed">Не атрымалася знайсці прыладу. Паспрабуйце яшчэ раз.</string>
@@ -1374,6 +1391,9 @@
     <string name="mtrl_picker_toggle_to_year_selection">Націсніце, каб пераключыцца на агляд года</string>
     <string name="mtrl_timepicker_cancel">Скасаваць</string>
     <string name="mtrl_timepicker_confirm">ОК</string>
+    <string name="near_share_cta_dialog_message">Уключыце Перадачу дотыкам ў наладах > Злучальнасць > Xiaomi Share і паспрабуйце ізноў.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Зразумела</string>
+    <string name="near_share_cta_dialog_title">Не атрымалася падключыцца</string>
     <string name="nearby_device">Даступныя прылады</string>
     <string name="nfc_connect_failed_toast">Збой трансляцыі. Паспрабуйце яшчэ раз.</string>
     <string name="night">Вечар</string>
@@ -1430,6 +1450,9 @@
     <string name="notify_wifiap_dialog_negative">Зразумела</string>
     <string name="notify_wifiap_dialog_title">Наладзіць сетку</string>
     <string name="ok_button">Зразумела</string>
+    <string name="onehop_car_reject_tips">Вы не пагадзіліся з Умовамі выкарыстання Сеткавай сістэмы для транспартных сродкаў. Завершыце аўтарызацыю на галоўным экране і паспрабуйце яшчэ раз.</string>
+    <string name="onehop_connected_fail">Не атрымалася падключыцца</string>
+    <string name="onehop_connecting_tips">Падключэнне да кропкі пункту доступу аўтамабіля…</string>
     <string name="onehop_mirror_guide_message_button">Зразумела</string>
     <string name="onehop_mirror_guide_message_text_1">Запускайце трансляцыю экрана тэлефона на кампутар адным дотыкам.</string>
     <string name="onehop_mirror_guide_message_text_2">Выбірайце фота, відэа і іншыя файлы з Галерэі ці Менеджара файлаў для перадачы на ​​свой кампутар.</string>
@@ -1625,6 +1648,8 @@
     <string name="permission_allowed">Прадастаўлены</string>
     <string name="permission_label_access_app_meta">Доступ да інфармацыі пра праграмы пры выкарыстанні праграм на розных прыладах</string>
     <string name="permission_uballowed">Не прадастаўлены</string>
+    <string name="phone_car_upgrade_notification_content_system">Версія %1$s даступная зараз</string>
+    <string name="phone_car_upgrade_notification_title">Даступныя абнаўленні для праграм Xiaomi EV Злучальнасць</string>
     <string name="picker_view_description">Выкарыстанне камер некалькіх прылад. Вы можаце націснуць унутры карткі, каб выбраць камеры на прыладах паблізу.</string>
     <string name="picker_view_outside_description">Націсніце, каб закрыць гэтую картку.</string>
     <string name="pin_device_header">Замацаваныя прылады</string>
@@ -1864,6 +1889,8 @@
     <string name="talkback_stream_resume">Кнопка «Аднавіць»</string>
     <string name="talkback_stream_stop">Кнопка «Стоп». Націсніце, каб спыніць здымку.</string>
     <string name="talkback_stream_switch">Пераключыцца паміж франтальнай і асноўнай камерамі</string>
+    <string name="taptop_toast_not_support">Адключыцеся ад аўтамабіля і паспрабуйце яшчэ раз</string>
+    <string name="taptop_toast_relayed">Аўдыё перададзена ў аўтамабіль</string>
     <string name="temperature_warning_dialog_message">Прылада перагрэлася. Пачакайце, пакуль яна астыне, перш чым дзяліцца выявай з камеры.</string>
     <string name="temperature_warning_dialog_positive_button">Зразумела</string>
     <string name="temperature_warning_dialog_title">Выкарыстанне камеры некалькіх прылад немагчыма</string>
@@ -1975,7 +2002,7 @@
     <string name="upgrade_error_no_enough_space_before_download">Недастаткова месца ў сховішчы. Павялічце яго і паспрабуйце яшчэ раз.</string>
     <string name="upgrade_help_menu">Даведка</string>
     <string name="upgrade_help_title">Дапамога з абнаўленнем</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Што новага</string>
     <string name="upgrade_login_dialog_message">Увайдзіце ў свой Xiaomi Акаўнт, каб прагледзець падлучаныя прылады.</string>
     <string name="upgrade_login_dialog_sure">Увайсцi</string>
     <string name="upgrade_login_dialog_title">Увайсці ў Xiaomi Акаўнт</string>
@@ -1989,7 +2016,7 @@
     <string name="upgrade_start">Абнавіць</string>
     <string name="upgrade_start_all">Абнавіць</string>
     <string name="upgrade_title">Абнавіць падлучаныя прылады</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Немагчыма перапыніць усталёўку</string>
     <string name="upgrade_toast_login_error">Уключыце «Усталяваць часавы пояс аўтаматычна» ў Наладах і паспрабуйце яшчэ раз</string>
     <string name="upgrade_toast_no_wifi">Не атрымалася падлучыцца</string>
     <string name="upgrade_tv_device_tip">*Абнаўленні прадастаўляюцца Xiaomi TV</string>

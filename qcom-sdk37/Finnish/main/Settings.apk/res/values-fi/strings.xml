@@ -2960,6 +2960,7 @@ Sirun suorituskyvyn hallintapaneeliin"</string>
     <string name="color_led_summary">Ei toimi Älä häiritse -tilassa</string>
     <string name="color_led_title">LED-valo</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Sekoitus</string>
     <string name="color_mixed_light">Sekaväri %d</string>
     <string name="color_mode_all_apps">Kaikki sovellukset</string>
     <string name="color_mode_option_automatic">Mukautuva</string>
@@ -3678,6 +3679,7 @@ Tämä asetus vaikuttaa kaikkiin tämän laitteen käyttäjiin."</string>
     <string name="device_display_layout_title">Erityisominaisuudet</string>
     <string name="device_edit_title">Nimeä laite uudelleen</string>
     <string name="device_feedback">Lähetä palautetta tästä laitteesta</string>
+    <string name="device_finders_subpage_title">Kadonneen laitteen suojaus</string>
     <string name="device_id">Laitteen tunnus yksilöllisille suosituksille</string>
     <string name="device_ime_keyboard_fold">Näppäimistöt taitettaville laitteille</string>
     <string name="device_ime_keyboard_pad">Näppäimistöt tableteille</string>
@@ -4347,6 +4349,7 @@ Käynnistä laite uudelleen ja yritä sitten uudelleen."</string>
     <string name="evening">Iltapäivä</string>
     <string name="every_day">Joka päivä</string>
     <string name="ex_func_find_device">Tietoturva - Etsi laite</string>
+    <string name="ex_func_light_app_title">Sovelluskortit takanäytölle</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Tänään ei voi enää muokata</string>
     <string name="exceptional_case">Poikkeukset</string>
     <string name="expand_button_title">Lisäasetukset</string>
@@ -4763,6 +4766,7 @@ Pyydä lisätietoja luoton myöntäjältä."</string>
     <string name="floating_window_switch_label_disable">Poista kelluvat ikkunat käytöstä</string>
     <string name="fluency_mode">Järjestelmän animaatiot</string>
     <string name="fluency_mode_confirm_and_reboot">Käynnistä uudelleen nyt</string>
+    <string name="fmt_calendar_date_picker_header_date">d.M.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5050,6 +5054,8 @@ Kun otat automaattisen varmuuskopioinnin käyttöön, laitteen ja sovellusten ti
     <string name="gesture_button_next">Seuraava</string>
     <string name="gesture_button_restart">Käynnistä</string>
     <string name="gesture_button_skip">Ohita</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Toimii vain, kun aloitusnäytöksi on asetettu \"Classic\" tai \"Sovelluslaatikko\"</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Sammuta näyttö kaksoisnapauttamalla tyhjää kohtaa aloitusnäytössä</string>
     <string name="gesture_function_dialog_message">%1$s käytetään kohteeseen \"%2$s\". Korvataanko kohteella \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Herätä kaksoisnapauttamalla lukitusnäyttöä</string>
     <string name="gesture_lockcreen_sleep_title">Nukuta kaksoisnapauttamalla lukitusnäyttöä</string>
@@ -5080,8 +5086,8 @@ Kun otat automaattisen varmuuskopioinnin käyttöön, laitteen ja sovellusten ti
     <string name="gesture_title_recent_apps">Katso viimeisimmät sovellukset</string>
     <string name="gesture_title_switch_apps">Vaihda sovellusta</string>
     <string name="gesture_to_split_screen">Eleet</string>
-    <string name="gesture_wakeup_summary">Voit sammuttaa näytön kaksoisnapauttamalla vain, kun käytät teemaa \"Classic\" tai \"Limitless\"</string>
-    <string name="gesture_wakeup_summary_2">Voit sammuttaa näytön kaksoisnapauttamalla vain, kun käytät \"Classic\"-teemaa</string>
+    <string name="gesture_wakeup_summary">Vaikuttaa vain käytettäessä \"Classic\"- tai \"Limitless\"-teemaa</string>
+    <string name="gesture_wakeup_summary_2">Vaikuttaa vain käytettäessä \"Classic\"- tai \"Limitless\"-teemaa</string>
     <string name="gesture_wakeup_title">Kaksoisnapauta herättääksesi tai sammuttaaksesi näytön, kun laite on lukittu</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">Gt</string>
@@ -6263,7 +6269,7 @@ Jos laite katoaa, tämä lisätarkistus voi silti estää muita muuttamasta tär
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Avaa lukitus automaattisesti, jos lisätyssä PIN-koodissa on vähintään kuusi numeroa ja se on oikein. Tämä ei ole aivan yhtä turvallista kuin vahvistaminen naputtamalla Enteriä.</string>
     <string name="lock_screen_auto_pin_confirm_title">Lukituksen avaamisen automaattinen vahvistaminen</string>
-    <string name="lock_screen_display_category_name">Lukitusnäyttö</string>
+    <string name="lock_screen_display_category_name">Mukauta lukitusnäyttöä</string>
     <string name="lock_screen_fingerprint_style">Lukitusnäytön vaihtoehdot</string>
     <string name="lock_screen_intro_skip_dialog_text">Laitteen suojausominaisuuksia ei oteta käyttöön. Et voi estää puhelimen käyttöä, jos se varastetaan tai katoaa.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">Laitteen suojausominaisuuksia ei oteta käyttöön. Et voi estää puhelimen käyttöä, jos se varastetaan, katoaa tai sen tiedot pyyhitään.</string>
@@ -6343,6 +6349,7 @@ PIN-koodi suojaa puhelinta, jos se katoaa tai varastetaan."</string>
     <string name="lock_screen_pin_skip_title">Ohitetaanko PIN-koodin asetus?</string>
     <string name="lock_screen_settings_title">Lukitusnäyttö</string>
     <string name="lock_screen_shortcuts_subtitle">Vaikuttaa vain käytettäessä \"Classic\"- tai \"Limitless\"-teemaa</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Vaikuttaa vain käytettäessä \"Classic\"- tai \"Limitless\"-teemaa</string>
     <string name="lock_screen_shortcuts_title">Mukauta pikavalinnat</string>
     <string name="lock_screen_signature_summary">Viesti näytetään lukitusnäytöllä</string>
     <string name="lock_screen_signature_title">Omistajan tiedot Lukitusnäytöllä</string>
@@ -6591,11 +6598,11 @@ Jos lupaa ei myönnetä, järjestelmä rajoittaa, kuinka kauan sovellus voi suor
     <string name="low_light_display_behavior_summary_on">Päällä / %1$s</string>
     <string name="low_storage_summary">Tallennustila on vähissä. %1$s käytössä – %2$s vapaana</string>
     <string name="lyra_account_ap_summary">Salli Xiaomi-tilillesi kirjautuneiden lähellä olevien tablettien ja tietokoneiden ottaa tukiasema käyttöön tällä laitteella ja muodostaa yhteys siihen</string>
-    <string name="lyra_account_ap_summary_v2">Lähellä olevat tabletit ja tietokoneet, joilla on kirjauduttu samaan tiliin, voivat käyttää suoraan puhelimesi verkkoa.</string>
+    <string name="lyra_account_ap_summary_v2">Lähellä olevat puhelimet, tabletit ja tietokoneet, joilla on kirjauduttu samalla tilille, voivat suoraan käyttää tämän laitteen verkkoa</string>
     <string name="lyra_account_ap_title">Verkkotuki</string>
     <string name="lyra_account_ap_title_v2">Jaettu yhteys</string>
     <string name="lyra_auto_connect_summary">Ota tukiasema käyttöön automaattisesti ja yhdistä Xiaomi-tilillesi kirjautuneita lähellä olevia laitteita siihen, jos ne eivät ole yhteydessä verkkoon</string>
-    <string name="lyra_auto_connect_summary_v2">Lähellä olevat tabletit ja tietokoneet, joilla on kirjauduttu samaan tiliin, käyttävät automaattisesti puhelimesi verkkoa, kun internetyhteyttä ei ole saatavilla.</string>
+    <string name="lyra_auto_connect_summary_v2">Lähellä olevat puhelimet, tabletit ja tietokoneet, joilla on kirjauduttu samalla tilille, käyttävät automaattisesti tämän laitteen verkkoa, kun internet ei ole käytettävissä</string>
     <string name="lyra_auto_connect_title">Ota tukiasema käyttöön automaattisesti</string>
     <string name="lyra_auto_connect_title_v2">Jaa automaattisesti</string>
     <string name="m3_loading_indicator_content_description">Ladataan</string>
@@ -8445,7 +8452,7 @@ Lue ja hyväksy %s ennen kuin käytät tätä palvelua."</string>
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">Näytä kuvakkeet saapuville ilmoituksille</string>
     <string name="peep_protection_v2_banner_summary">Kokeile tämän laitemallin yksinomaisia yksityisyysnäyttöominaisuuksia</string>
-    <string name="peep_protection_v2_main_tile_label">Älykäs yksityisyysnäyttö</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi-yksityisyysnäyttö</string>
     <string name="performance_category">Suorituskyky</string>
     <string name="perm_toggle_description">Sovellukset ja palvelut</string>
     <string name="permission_action_prompt">Kysy</string>
@@ -9416,9 +9423,9 @@ Kaikki tilan sovellukset ja niiden data poistetaan pysyvästi puhelimen "<b>sis�
     <string name="resetting_second_space_passwd">Nollataan toisen tilan salasanaa</string>
     <string name="resident_timezone_summary">Toinen kello</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (säästää akkua)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (lisää selkeyttä)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (säästää akkua)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (lisää selkeyttä)</string>
     <string name="resolution_sub_title">Tämä järjestelmä saattaa sulkea käynnissä olevat sovellukset taustalla resoluutiota vaihdettaessa</string>
     <string name="resolver_settings_label">Järjestä</string>
     <string name="restore">Palauta</string>
@@ -9643,7 +9650,7 @@ Kaikki tilan sovellukset ja niiden data poistetaan pysyvästi puhelimen "<b>sis�
     <string name="saturday_short">La</string>
     <string name="saturday_shortest">La</string>
     <string name="save">Tallenna</string>
-    <string name="save_battery_mode">Säästä akkua kohteella WQHD+</string>
+    <string name="save_battery_mode">Älykäs 2K-virransäästö</string>
     <string name="save_battery_mode_summary">Vaihda resoluutio automaattisesti virran säästämiseksi</string>
     <string name="save_device_name_progress_message">Tallennetaan…</string>
     <string name="saved_network">Tallentaja: %1$s</string>
@@ -10072,7 +10079,8 @@ Näin voit kiinnittää sovelluksen: \t
     <string name="search_status_bar_settings_toggle_collapse_after_clicked">Pienennä kosketuksen jälkeen;pienennä;piilota</string>
     <string name="search_status_bar_settings_toggle_position">Kytkimen sijainnit;Kytkimet;kytkin;vaihda kytkimiä</string>
     <string name="search_storage_settings">Tallennustila;Muisti</string>
-    <string name="search_subscreen_aod">Aina näytössä;AOD;takanäyttö AOD</string>
+    <string name="search_subscreen_aod">Aina näytössä;AN;takanäytön AN</string>
+    <string name="search_subscreen_personality">Taustakuva;takanäytön taustakuva</string>
     <string name="search_subscreen_title">Takanäyttö;takaruutu;taempi ruutu</string>
     <string name="search_sync_settings">Synkronoi;Auto;Vain Wi-Fi</string>
     <string name="search_system_app_settings">Järjestelmäsovellukset</string>
@@ -10087,7 +10095,7 @@ Näin voit kiinnittää sovelluksen: \t
     <string name="search_usb_tethering_button_text">USB jakaminen;Kannettava yhteyspiste;USB</string>
     <string name="search_user_agreement">Käyttöehdot;Käyttäjäsopimus</string>
     <string name="search_user_dict_settings_title">Henkilökohtainen sanakirja;Sanakirja</string>
-    <string name="search_user_guide">Tietoa takanäytöstä;käyttäjäopas;ohje</string>
+    <string name="search_user_guide">Tietoa takanäytöstä;käyttöopas;opetusohjelma</string>
     <string name="search_vibrate_in_silent_title">Värise äänettömänä;värise;värinä</string>
     <string name="search_vibrate_on_touch_title">Ota värinä käyttöön koskettaessa;Värise koskettaessa;värise;värinä</string>
     <string name="search_vibrate_when_ringing_title">Värise myös puheluille;värise;värinä</string>
@@ -12879,7 +12887,7 @@ Puhelun aikana et voi käyttää internetiä ja kaikki sovellukset eivät vältt
     <string name="wait_for_debugger_summary">Sovellus odottaa vianetsinnän liittämistä ennen suorituksen aloittamista</string>
     <string name="wake_suppression_summary">Laitteesi reagoi herkemmin vahingossa tapahtuvaan kosketukseen, mutta se reagoi myös reunojen lähellä oleviin eleiden säätimiin</string>
     <string name="wake_suppression_title">Pieni alue</string>
-    <string name="wakeup_and_sleep_settings_category_name">Lukitusnäytön asetukset</string>
+    <string name="wakeup_and_sleep_settings_category_name">Herätä tai sammuta näyttö</string>
     <string name="wakeup_for_keyguard_notification_title">Herätä lukitusnäyttö ilmoituksille</string>
     <string name="wallet_header_title">Lompakko ja maksut</string>
     <string name="wallet_reset">Voit poistaa Mi Pay -pankkikorttisi, matka- ja avainkorttisi vain Mi-lompakosta. Avataanko Mi-lompakko nyt?</string>

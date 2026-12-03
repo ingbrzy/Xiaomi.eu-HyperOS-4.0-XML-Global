@@ -244,7 +244,7 @@ prosíme zoberte na vedomie, že funkčnosť internetových správ je pozastaven
     <string name="confirm_restore_message">Obnoviť vybrané správy?</string>
     <string name="confirm_restore_positive">Obnoviť</string>
     <string name="confirm_restore_title">Obnoviť správy</string>
-    <string name="confirm_send_mms">Jeden z príjemcov obsahuje e-mailovú adresu. Táto správa bude odoslaná ako MMS.</string>
+    <string name="confirm_send_mms">Jeden z príjemcov obsahuje e-mailovú adresu. Táto správa bude odoslaná ako MMS, čo môže spôsobiť dodatočné poplatky od vášho operátora.</string>
     <string name="consume">%s (platba)</string>
     <string name="contact_card_unknown_contact">Neznámy kontakt</string>
     <string name="contact_not_exists">Táto osoba nie je vo vašich kontaktoch.</string>
@@ -442,6 +442,7 @@ prosíme zoberte na vedomie, že funkčnosť internetových správ je pozastaven
     <string name="feature_smart_sms_summary"><b>Pomocou aplikácie Inteligentné správy môžete využívať funkciu Rozoznania ID odosielateľa a ďalšie funkcie z ponuky inteligentných služieb</b>. Inteligentné služby čiastočne poskytuje Yulore. Pred použitím tejto funkcie si prečítajte a vyjadrite súhlas so zmluvou <font color="#B3000000"><a href="http://url3">Zásady ochrany osobných údajov</a></font>.</string>
     <string name="flatshow_page_no">%1$d</string>
     <string name="flight">Let</string>
+    <string name="fmt_calendar_date_picker_header_date">d. M. yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -517,7 +518,7 @@ prosíme zoberte na vedomie, že funkčnosť internetových správ je pozastaven
     <string name="group_not_exist_hint">Nie je možné odoslať správy. Tento skupinový chat bol vymazaný.</string>
     <string name="group_notify_message_title">Upozornenia skupinových chatov</string>
     <string name="group_rejoin_failed">Nepodarilo sa pripojiť ku skupinovému chatu</string>
-    <string name="group_resend_message">Odosielanie (%d)</string>
+    <string name="group_resend_message">Znova odoslať (%d)</string>
     <string name="group_verification_codes_summary">Automaticky zoskupovať jednorazové heslá</string>
     <string name="group_verification_codes_title">Zoskupovať jednorazové heslá</string>
     <string name="group_view_settings_disolved">Položky nie je možné zobraziť. Tento skupinový chat bol vymazaný.</string>
@@ -647,6 +648,7 @@ prosíme zoberte na vedomie, že funkčnosť internetových správ je pozastaven
     <string name="miuix_appcompat_cloud_state_disabled">Synchr. s cloudom je vypnutá</string>
     <string name="miuix_appcompat_cloud_state_finished">Úspešne synchr. s cloudom</string>
     <string name="miuix_appcompat_cloud_state_syncing">Synchr. s cloudom…</string>
+    <string name="miuix_appcompat_cloud_sync_tip_close">Zatvoriť</string>
     <string name="miuix_appcompat_confirm_description">Potvrdiť</string>
     <string name="miuix_appcompat_delete_description">Vymazať</string>
     <string name="miuix_appcompat_deselect_all">Zrušiť výber</string>
@@ -804,11 +806,11 @@ Táto správa môže byť nevyžiadaná."</string>
     <string name="mx_activate_status_desc_query_activte_info">Kontrola SIM karty…</string>
     <string name="mx_activate_status_desc_query_activte_info_translation_for_pad">Kontrola SIM karty…</string>
     <string name="mx_auto_resend_mms">Auto. odoslanie MMS</string>
-    <string name="mx_auto_resend_mms_summary">Odoslať ako MMS ak Cloud správy nie sú dostupné. Bude spoplatnené vaším operátorom.</string>
+    <string name="mx_auto_resend_mms_summary">Odoslať multimediálne správy ako MMS cez mobilné dátové pripojenie, ak nie ste pripojení k Wi-Fi. Váš operátor vám za to môže účtovať bežné poplatky.</string>
     <string name="mx_auto_resend_sms">Odoslať ako SMS</string>
-    <string name="mx_auto_resend_sms_summary">Odoslať ako SMS ak Cloud správy nie sú dostupné. Bude spoplatnené vaším operátorom.</string>
+    <string name="mx_auto_resend_sms_summary">Odoslať multimediálne správy ako SMS cez mobilné dátové pripojenie, ak nie ste pripojení k Wi-Fi. Váš operátor vám za to môže účtovať bežné poplatky.</string>
     <string name="mx_btn_enable_now">Povoliť</string>
-    <string name="mx_count_dspt">Odoslali ste %1$d SMS a %2$d MMS cez cloud</string>
+    <string name="mx_count_dspt">Bezplatne ste odoslali %1$d SMS a %2$d MMS cez cloud</string>
     <string name="mx_current_status">Nastavenia</string>
     <string name="mx_dspt">Odosielajte SMS a MMS správy do iných zariadení Xiaomi bez účtovania poplatkov, keď ste pripojený(á) k Wi-Fi.</string>
     <string name="mx_dspt_listview">Posielajte správy na iné zariadenia Xiaomi bez poplatkov</string>
@@ -1305,6 +1307,9 @@ Vyskúšajte niektorých z odporúčaných chatbotov!"</string>
     <string name="search_hint">Hľadať v správach</string>
     <string name="search_label">Správy</string>
     <string name="search_menu_title">Hľadať</string>
+    <string name="search_path_app_settings">Nastavenia aplikácie</string>
+    <string name="search_path_other_settings">Ďalšie nastavenia</string>
+    <string name="search_path_system_app_settings">Nastavenia systémových aplikácií</string>
     <string name="search_setting_description">Text v správach</string>
     <string name="search_show_more_results">Viac</string>
     <string name="search_sms">Hľadať správy</string>
@@ -1526,7 +1531,7 @@ Ak nesúhlasíte s udelením takých povolení alebo zdieľaním alebo nahrávan
     <string name="timed_message_expired_title_2">Odoslať teraz?</string>
     <string name="timed_message_to">Komu</string>
     <string name="title_allow_network_access">Aktualizovať info automaticky</string>
-    <string name="title_collapse_sp_messages">Spájať správy služieb</string>
+    <string name="title_collapse_sp_messages">Skupina upozornení</string>
     <string name="title_hide_verification_code">Automaticky skryť OTP na Zamknutej obrazovke</string>
     <string name="title_not_show_read_mms_perm_req">Vyžadujú sa povolenia</string>
     <string name="title_pref_cm_smart_sms">China Mobile Smart SMS</string>

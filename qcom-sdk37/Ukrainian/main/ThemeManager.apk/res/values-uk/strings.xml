@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Слабкий</string>
+    <string name="UVI_level_0">Низький</string>
     <string name="UVI_level_1">Помірний</string>
-    <string name="UVI_level_2">Сильний</string>
-    <string name="UVI_level_3">Дуже сильний</string>
+    <string name="UVI_level_2">Високий</string>
+    <string name="UVI_level_3">Дуже високий</string>
     <string name="UVI_level_4">Небезпечний</string>
     <string name="abandon">Скасувати</string>
     <string name="abc_action_bar_home_description">Перейти на головну</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Не вдалося створити цю програму</string>
     <string name="ai_apply_wallpaper">Застосувати</string>
     <string name="ai_cannot_scrolling_with_the_screen">Неможливо увімкнути прокрутку для цих шпалер</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Всі альбоми</string>
     <string name="ai_creativity_local_album_pictures">Зображення із Галереї</string>
     <string name="ai_creativity_my_doppelganger">Мої аватари</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Не вдалося створити</string>
     <string name="ai_generate_forbid">"Ми оновлюємо цю функцію. Залишайтеся на зв'язку!"</string>
     <string name="ai_generate_latter">Зачекайте його та повторіть спробу.</string>
-    <string name="ai_generate_loading">Створення динамічних шпалер…</string>
+    <string name="ai_generate_loading">Створення шпалер за допомогою ШІ…</string>
     <string name="ai_generate_message">Якщо ви створюєте динамічні шпалери, зміни статичних шпалер не будуть збережені. Створити?</string>
     <string name="ai_generate_text">Створити динамічні шпалери</string>
     <string name="ai_generate_title">Створити динамічні шпалери?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Застосувати шпалери?</string>
     <string name="ai_is_calculating_segment">Створення ефекту глибини за допомогою ШI…</string>
     <string name="ai_moving_your_wallpaper">Подивіться, як ШI може оживити ваші шпалери</string>
+    <string name="ai_phone_case_aspect_ratio_message">Виберіть зображення із співвідношенням сторін від 1:2,5 до 2,5:1.</string>
+    <string name="ai_phone_case_generate_error">Не вдалося створити</string>
+    <string name="ai_phone_case_notify_complete">Створено успішно</string>
+    <string name="ai_phone_case_notify_title">ШI-чохол телефона</string>
     <string name="ai_select_again">Вибрати</string>
     <string name="ai_select_images_in_the_following_formats">Виберіть один із наступних підтримуваних форматів файлів: JPG, JPEG, PNG, BMP, WEBP, HEIC або HEIF.</string>
     <string name="ai_select_message">Не вдалося створити динамічні шпалери для вибраних фотографій. Для досягнення найкращих результатів вибирайте чіткі фотографії пейзажів, міст, рослин або автомобілів.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Послуга недоступна</string>
     <string name="ai_service_unavailable_content">Ви порушили наші правила, і ваш акаунт був заблокований. Повторіть спробу пізніше.</string>
     <string name="ai_waiting_in_line_please_wait">Сервер зайнятий. Це може зайняти хвилину.</string>
-    <string name="ai_wallpaper">Динамічні шпалери ШІ</string>
+    <string name="ai_wallpaper">Створити динамічні шпалери за допомогою ШІ</string>
     <string name="ai_wallpaper_account_exception">Здається, виникла проблема з вашим акаунтом. Повторіть спробу пізніше або змініть акаунт.</string>
     <string name="ai_wallpaper_cancel">Скасувати</string>
     <string name="ai_wallpaper_click_to">Натисніть, щоб переглянути</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Неможливо створити шпалери на основі цього зображення.</string>
     <string name="ai_wallpaper_notification_title">Теми</string>
     <string name="ai_wallpaper_retry">Повторіть спробу</string>
+    <string name="ai_wallpaper_select_generation_type">Тип зображення</string>
     <string name="ai_wallpaper_select_picture">Виберіть фото</string>
     <string name="ai_wallpaper_selection_prompt">Вибрати фото</string>
     <string name="ai_wallpaper_selection_prompt_message">Для найкращих результатів вибирайте чіткі фотографії, які відповідають наступним категоріям.</string>
@@ -609,10 +624,25 @@
     <string name="friday_shortest">Пт</string>
     <string name="function_introduction">Введення</string>
     <string name="gallery">Галерея</string>
+    <string name="generation_time">Це займе приблизно %d сек</string>
     <string name="get_more_times">Отримати більше</string>
     <string name="get_points">Отримати %1$s бал(-ів)</string>
     <string name="go_login">Увійти</string>
     <string name="go_upgrade_push">Оновити</string>
+    <string name="group_photo_all_images_invalid">Вибрані портретні та фонові зображення не відповідають вимогам. Спробуйте інші фото.</string>
+    <string name="group_photo_bg_image_invalid">Це фото порушує наші правила. Спробуйте інше.</string>
+    <string name="group_photo_generation">Створити за допомогою ШІ</string>
+    <string name="group_photo_history_entry">Історія групових фото</string>
+    <string name="group_photo_image_invalid">Це фото порушує наші правила. Спробуйте інше.</string>
+    <string name="group_photo_image_review_failed">Зображення не пройшло перевірку</string>
+    <string name="group_photo_image_verify_failed">Зображення не пройшло перевірку</string>
+    <string name="group_photo_network_error">Перевірте налаштування мережі</string>
+    <string name="group_photo_optional">"(Необов'язково)"</string>
+    <string name="group_photo_required">"(Обов'язково)"</string>
+    <string name="group_photo_result_description">Завантажте фото для створення власного групового фото за допомогою ШI</string>
+    <string name="group_photo_sensitive_content_detected">У зображенні виявлено конфіденційний вміст. Спробуйте інше фото.</string>
+    <string name="group_photo_template_section">Шаблони групових фото</string>
+    <string name="group_photo_title">Групове ШI-фото</string>
     <string name="have_no_pay_method_toast">Не вдалося знайти спосіб оплати</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Калорії</string>
@@ -1242,6 +1272,10 @@ mm"</string>
     <string name="pet_waive_payment">Якщо ви вийдете зараз, то оплата не буде завершена. Вийти?</string>
     <string name="peyment_pay_now_btn">Оплатити</string>
     <string name="peyment_theme_detail_buy_btn">Придбати %1s</string>
+    <string name="phone_case_ensure_clear_case">Переконайтеся, що на вибраному зображенні чітко показано чохол телефона.</string>
+    <string name="phone_case_select_from_album">Галерея</string>
+    <string name="phone_case_select_photo">Вибрати фото</string>
+    <string name="phone_case_take_photo">Камера</string>
     <string name="phone_ringtone">Мелодія</string>
     <string name="picker_more_theme">Розблокуйте Екран блокування, щоб відкрити Теми</string>
     <string name="please_input_signature">Введіть свій підпис</string>
@@ -1251,6 +1285,10 @@ mm"</string>
     <string name="points_detail_feedback_label">У вас є питання щодо балів?</string>
     <string name="points_detail_reward_download_desc">Нагорода за завантаження програми</string>
     <string name="points_detail_reward_video_desc">Нагорода за перегляд відео</string>
+    <string name="points_exchange_current_points_label">Поточні бали: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Всі завдання на сьогодні завершено. Повертайтеся завтра!</string>
+    <string name="points_exchange_permanent_desc">Безстроково</string>
+    <string name="points_exchange_shortage_desc">Потрібно ще %1$s %2$d</string>
     <string name="points_insufficient">Недостатньо балів</string>
     <string name="points_mall_activity_rules">Деталі</string>
     <string name="points_mall_my_points_label">Мої бали</string>
@@ -1316,9 +1354,9 @@ mm"</string>
     <string name="read_write_file">Доступ та збереження файлів на цьому пристрої</string>
     <string name="read_write_file_a">Доступ та збереження файлів і фото, які зберігаються на вашому пристрої (для збереження завантаженого контенту)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Виберіть до %d зображень</string>
-    <string name="rear_ai_app_upper_limit_toast">Не вдається додати інші програми. Видаліть декілька та повторіть спробу.</string>
+    <string name="rear_ai_app_upper_limit_toast">Не вдається додати більше карток програм. Видаліть деякі з них та повторіть спробу.</string>
     <string name="rear_edit_abandon">Скасувати зміни?</string>
-    <string name="rear_screen_ai_app">Створюйте спрощені програми за допомогою ШІ</string>
+    <string name="rear_screen_ai_app">Програми GenAI</string>
     <string name="rear_screen_ai_app_add_image">Додати зображення</string>
     <string name="rear_screen_ai_app_added_list_title">Додано на задній екран</string>
     <string name="rear_screen_ai_app_added_to_screen">Додано на задній екран</string>
@@ -1327,25 +1365,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Видалити вибрані програми?</string>
     <string name="rear_screen_ai_app_delete_failed">Не вдалося видалити. Повторіть спробу.</string>
     <string name="rear_screen_ai_app_deleted">Видалено успішно</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Введіть свою ідею</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Щоб швидко створити програму, введіть ключові слова або опишіть свою ідею зображенням</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Введіть свою ідею та доведіть її до досконалості за допомогою ШI, щоб отримати найкращі результати</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Опишіть свою ідею ключовими словами, щоб швидко створити програму</string>
     <string name="rear_screen_ai_app_featured_title">Рекомендовані</string>
     <string name="rear_screen_ai_app_generate">Створити</string>
     <string name="rear_screen_ai_app_generate_failed">Не вдалося створити</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Не вдалося створити. Повторіть спробу.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Не вдалося створити картку програми. Зачекайте хвилинку та повторіть спробу.</string>
     <string name="rear_screen_ai_app_generating">"Створення…
 Приблизний час: %1$d–%2$d хв"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Не вдалося видалити поточні завдання</string>
     <string name="rear_screen_ai_app_my_gen_title">Створено мною</string>
-    <string name="rear_screen_ai_app_notification_completed">Ваша спрощена програма готова</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Спрощена програма для заднього екрана</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Створення спрощеної програми (%1$d-%2$d хв)</string>
+    <string name="rear_screen_ai_app_notification_completed">Картка програми готова</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Картки програм для заднього екрана</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Створення картки програми (%1$d-%2$d хв)</string>
     <string name="rear_screen_ai_app_polish">Допрацювати</string>
     <string name="rear_screen_ai_app_polishing">Доопрацьовування...</string>
     <string name="rear_screen_ai_app_re_edit">Змінити ще раз</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Видалити вибрані програми із заднього екрана?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Видалити</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Не вдається видалити всі спрощені програми відразу</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Не вдається видалити всі картки програм за раз</string>
     <string name="rear_screen_ai_app_review_failed">Не пройшло перевірку</string>
     <string name="rear_screen_ai_app_review_failed_alert">Змініть та повторіть спробу</string>
     <string name="rear_screen_ai_app_review_pending">Розглядається</string>
@@ -1360,6 +1398,11 @@ mm"</string>
     <string name="rear_screen_aod_setting_title">Активний задній екран</string>
     <string name="rear_screen_apply_fail">Не вдалося застосувати</string>
     <string name="rear_screen_brightness_adjustment">Яскравість заднього екрана</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Безкоштовно використано раз: %d. Якщо видалити елемент, відновити його не вдасться.</string>
+    <string name="rear_screen_delete_confirm_message">Видалені елементи будуть видалені з усіх ваших пристроїв та з хмари.</string>
+    <string name="rear_screen_delete_confirm_title">Видалити вибрані програми?</string>
+    <string name="rear_screen_demo_device_unsupported">Ця функція не підтримується на демонстраційних пристроях.</string>
+    <string name="rear_screen_device_untrusted">Щоб використати цю функцію, підтвердіть пристрій</string>
     <string name="rear_screen_edit_color_hsl_title">Колір користувача</string>
     <string name="rear_screen_edit_color_hue">Тон</string>
     <string name="rear_screen_edit_color_lightness">Світло</string>
@@ -1367,21 +1410,27 @@ mm"</string>
     <string name="rear_screen_edit_title_color">Колір</string>
     <string name="rear_screen_edit_title_font_size">Розмір шрифту</string>
     <string name="rear_screen_edit_title_font_thickness">Товщина шрифту</string>
+    <string name="rear_screen_free_usage_limit_title">Не вдається створити більше</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Безкоштовне створення буде доступно %2$d.%1$d.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Безкоштовне створення буде доступно %d-го числа наступного місяця.</string>
     <string name="rear_screen_list_title">Задній екран</string>
     <string name="rear_screen_more_suggestion">Ще</string>
     <string name="rear_screen_notice">Сповіщення на задньому екрані</string>
     <string name="rear_screen_pocket_musician">Кишеньковий струммер</string>
     <string name="rear_screen_screenshot">Знімок заднього екрана</string>
     <string name="rear_screen_service_assistant">Керування заднім екраном</string>
-    <string name="rear_screen_settings_entry_widget">Спрощені програми</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Створено за допомогою ШІ</string>
-    <string name="rear_screen_settings_entry_widget_mine">Мої спрощені програми</string>
-    <string name="rear_screen_settings_entry_widget_store">Магазин спрощених програм</string>
+    <string name="rear_screen_settings_entry_widget">Картки програм</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Програми GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Мої картки програм</string>
+    <string name="rear_screen_settings_entry_widget_store">Магазин карток програм</string>
     <string name="rear_screen_smart_display_description">Коли використовується передній екран, задній екран через деякий час автоматично вимикається для заощадження рівня батареї</string>
     <string name="rear_screen_smart_display_title">Розумний екран</string>
+    <string name="rear_screen_stop_generate_confirm_message">"Безкоштовно створено об'єктів: %d. Якщо зупинити зараз, то відновити їх буде неможливо."</string>
+    <string name="rear_screen_stop_generate_confirm_title">Зупинити створення?</string>
     <string name="rear_screen_sunlight_mode">Денний режим</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Адаптувати яскравість екрана в залежності від зовнішньої оствіленості, щоб зображення на екрані не було занадто темним.</string>
-    <string name="rear_screen_template_upper_limit">Не вдається додати більше. Видаліть один пункт в розділі \"Налаштування\" > \"Задній екран\" та повторіть спробу</string>
+    <string name="rear_screen_template_upper_limit">"Більше не вдається додати. Видліть один об'єкт у розділі \"Налаштування\" > \"Задній екран\" та повторіть спробу."</string>
+    <string name="rear_screen_unsupported_tip">Неможливо використати функцію</string>
     <string name="rear_screen_wallpaper_ai">ШІ</string>
     <string name="rear_screen_wallpaper_album">Галерея</string>
     <string name="rear_screen_wallpaper_empty">Немає</string>
@@ -1691,6 +1740,8 @@ mm"</string>
     <string name="status_purchased">Придбано</string>
     <string name="status_redeemed">Отримано</string>
     <string name="still_apply">Застосувати</string>
+    <string name="stop">Зупинити</string>
+    <string name="stop_generation">Зупинити</string>
     <string name="storage_file">"Для збереження завантажених об'єктів"</string>
     <string name="submission_successfully">Відправлено успішно</string>
     <string name="subscription_service_shutdown_tip">Шпалери, на які ви підписані, більше не відображаються, оскільки ви використовуєте іншу послугу. Ви можете знову застосувати шпалери за підпискою.</string>
@@ -1726,6 +1777,7 @@ mm"</string>
     <string name="tab">Вкладка</string>
     <string name="talkback_contact_preview_image">Попередній перегляд контактів</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Зображення</string>
     <string name="talkback_launcher_preview_image">Попередній перегляд робочого столу</string>
     <string name="talkback_live_preview_image">Попередній перегляд у реальному часі</string>
     <string name="talkback_lockscreen_preview_image">Перегляд екрана блокування</string>

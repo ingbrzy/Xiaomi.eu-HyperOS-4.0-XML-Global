@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Heikko</string>
+    <string name="UVI_level_0">Matala</string>
     <string name="UVI_level_1">Kohtalainen</string>
-    <string name="UVI_level_2">Vahva</string>
-    <string name="UVI_level_3">Hyvin vahva</string>
-    <string name="UVI_level_4">Voimakas</string>
+    <string name="UVI_level_2">Korkea</string>
+    <string name="UVI_level_3">Erittäin korkea</string>
+    <string name="UVI_level_4">Äärimmäinen</string>
     <string name="abandon">Hylkää</string>
     <string name="abc_action_bar_home_description">Siirry etusivulle</string>
     <string name="abc_action_bar_up_description">Siirry ylös</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Tämän sovelluksen luominen ei onnistu</string>
     <string name="ai_apply_wallpaper">Käytä</string>
     <string name="ai_cannot_scrolling_with_the_screen">Vieritystä ei voi ottaa käyttöön tälle taustakuvalle</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Kaikki albumit</string>
     <string name="ai_creativity_local_album_pictures">Kuva Galleriasta</string>
     <string name="ai_creativity_my_doppelganger">Omat avatarit</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Ei voitu luoda</string>
     <string name="ai_generate_forbid">Päivitämme tätä ominaisuutta. Pysy kuulolla!</string>
     <string name="ai_generate_latter">Odota pari minuuttia ja yritä uudelleen.</string>
-    <string name="ai_generate_loading">Luodaan dynaamista taustakuvaa…</string>
+    <string name="ai_generate_loading">Luodaan taustakuvaa tekoälyn avulla…</string>
     <string name="ai_generate_message">Jos luot dynaamisen taustakuvan, staattiseen taustakuvaan tekemiäsi muutoksia ei tallenneta. Luodaanko nyt?</string>
     <string name="ai_generate_text">Luo dynaaminen taustakuva</string>
     <string name="ai_generate_title">Luo dynaaminen taustakuva?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Käytä taustakuvaa?</string>
     <string name="ai_is_calculating_segment">Luodaan syvyystehostetta tekoälyn avulla…</string>
     <string name="ai_moving_your_wallpaper">Katso, kuinka tekoäly voi herättää taustakuvasi eloon</string>
+    <string name="ai_phone_case_aspect_ratio_message">Valitse kuva, jonka kuvasuhde on 1:2.5–2.5:1.</string>
+    <string name="ai_phone_case_generate_error">Luonti epäonnistui</string>
+    <string name="ai_phone_case_notify_complete">Luonti onnistui</string>
+    <string name="ai_phone_case_notify_title">Tekoälypuhelinkuori</string>
     <string name="ai_select_again">Valitse</string>
     <string name="ai_select_images_in_the_following_formats">Valitse jokin seuraavista tuetuista tiedostomuodoista: JPG, JPEG, PNG, BMP, WEBP, HEIC tai HEIF.</string>
     <string name="ai_select_message">Ei voitu luoda dynaamista taustakuvaa valitsemillesi valokuville. Saat parhaat tulokset valitsemalla selkeitä kuvia maisemista, kaupungeista, kasveista tai autoista.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Palvelu ei ole käytettävissä</string>
     <string name="ai_service_unavailable_content">Olet rikkonut sääntöjämme, ja tilisi on jäädytetty. Yritä myöhemmin uudelleen.</string>
     <string name="ai_waiting_in_line_please_wait">Palvelin on varattu. Tämä voi kestää hetken.</string>
-    <string name="ai_wallpaper">Dynaamiset tekoälytaustakuvat</string>
+    <string name="ai_wallpaper">Luo dynaaminen taustakuva tekoälyn avulla</string>
     <string name="ai_wallpaper_account_exception">Tilissäsi näyttää olevan ongelma. Yritä myöhemmin uudelleen tai vaihda tiliä.</string>
     <string name="ai_wallpaper_cancel">Peruuta</string>
     <string name="ai_wallpaper_click_to">Napauta katsoaksesi</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Tälle kuvalle ei voi luoda taustakuvaa</string>
     <string name="ai_wallpaper_notification_title">Teemat</string>
     <string name="ai_wallpaper_retry">Yritä uudelleen</string>
+    <string name="ai_wallpaper_select_generation_type">Kuvatyyppi</string>
     <string name="ai_wallpaper_select_picture">Valitse kuvat</string>
     <string name="ai_wallpaper_selection_prompt">Valitse kuva</string>
     <string name="ai_wallpaper_selection_prompt_message">Saat parhaat tulokset valitsemalla selkeitä kuvia, jotka sopivat seuraaviin luokkiin.</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Pe</string>
     <string name="function_introduction">Johdanto</string>
     <string name="gallery">Galleria</string>
+    <string name="generation_time">Tässä kestää noin %d sekuntia</string>
     <string name="get_more_times">Hanki lisää</string>
     <string name="get_points">Saat %1$s pistettä</string>
     <string name="go_login">Kirjaudu sisään</string>
     <string name="go_upgrade_push">Päivitä</string>
+    <string name="group_photo_all_images_invalid">Valitut muoto- ja taustakuvat eivät täytä vaatimuksia. Kokeile eri kuvia.</string>
+    <string name="group_photo_bg_image_invalid">Tämä kuva rikkoo sääntöjämme. Kokeile toista.</string>
+    <string name="group_photo_generation">Luo tekoälyllä</string>
+    <string name="group_photo_history_entry">Ryhmäkuvahistoria</string>
+    <string name="group_photo_image_invalid">Tämä kuva rikkoo sääntöjämme. Kokeile toista.</string>
+    <string name="group_photo_image_review_failed">Kuva ei läpäissyt tarkistusta</string>
+    <string name="group_photo_image_verify_failed">Kuva ei läpäissyt vahvistusta</string>
+    <string name="group_photo_network_error">Tarkista verkkoasetuksesi</string>
+    <string name="group_photo_optional">(Valinnainen)</string>
+    <string name="group_photo_required">(Pakollinen)</string>
+    <string name="group_photo_result_description">Lähetä kuvia luodaksesi mukautetun ryhmäkuvan tekoälyn avulla</string>
+    <string name="group_photo_sensitive_content_detected">Kuvassa havaittiin arkaluontoista sisältöä. Kokeile toista kuvaa.</string>
+    <string name="group_photo_template_section">Ryhmäkuvamallit</string>
+    <string name="group_photo_title">Tekoälyryhmäkuva</string>
     <string name="have_no_pay_method_toast">Maksutapaa ei löytynyt</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Kalorit</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Jos poistut nyt, maksuasi ei suoriteta loppuun. Poistu silti?</string>
     <string name="peyment_pay_now_btn">Maksa</string>
     <string name="peyment_theme_detail_buy_btn">Osta %1s</string>
+    <string name="phone_case_ensure_clear_case">Varmista, että valittu kuva näyttää puhelimen kuoren selvästi.</string>
+    <string name="phone_case_select_from_album">Galleria</string>
+    <string name="phone_case_select_photo">Valitse kuva</string>
+    <string name="phone_case_take_photo">Kamera</string>
     <string name="phone_ringtone">Soittoääni</string>
     <string name="picker_more_theme">Avaa Teemat avaamalla lukitusnäyttö</string>
     <string name="please_input_signature">Anna allekirjoituksesi</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Kysymyksiä pisteisiisi liittyen?</string>
     <string name="points_detail_reward_download_desc">Palkkio sovelluksen lataamisesta</string>
     <string name="points_detail_reward_video_desc">Palkkio videon katselusta</string>
+    <string name="points_exchange_current_points_label">Nykyiset pisteet: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">Kaikki tämän päivän tehtävät on suoritettu. Tule takaisin huomenna!</string>
+    <string name="points_exchange_permanent_desc">Pysyvä</string>
+    <string name="points_exchange_shortage_desc">Tarvitaan vielä %1$s %2$d</string>
     <string name="points_insufficient">Ei tarpeeksi pisteitä</string>
     <string name="points_mall_activity_rules">Tiedot</string>
     <string name="points_mall_my_points_label">Omat pisteet</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Käytä ja tallenna tiedostoja tälle laitteelle</string>
     <string name="read_write_file_a">Käyttää ja tallentaa laitteessasi säilytettyjä tiedostoja ja valokuvia (ladatun sisällön tallentamista varten)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Valitse enintään %d kuvaa</string>
-    <string name="rear_ai_app_upper_limit_toast">Muita sovelluksia ei voi lisätä. Poista joitakin ja yritä uudelleen.</string>
+    <string name="rear_ai_app_upper_limit_toast">Et voi lisätä enempää sovelluskortteja. Poista joitakin ja yritä uudelleen.</string>
     <string name="rear_edit_abandon">Hylätäänkö muutokset?</string>
-    <string name="rear_screen_ai_app">Luo lite-sovelluksia tekoälyn avulla</string>
+    <string name="rear_screen_ai_app">GenAI-sovellukset</string>
     <string name="rear_screen_ai_app_add_image">Lisää kuva</string>
     <string name="rear_screen_ai_app_added_list_title">Lisätty takanäyttöön</string>
     <string name="rear_screen_ai_app_added_to_screen">Lisätty takanäyttöön</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Poistetaanko valitut sovellukset?</string>
     <string name="rear_screen_ai_app_delete_failed">Ei voitu poistaa. Yritä uudelleen.</string>
     <string name="rear_screen_ai_app_deleted">Poistaminen onnistui</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Anna ideasi</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Luo sovellus nopeasti antamalla avainsanoja tai kuvailemalla ideaasi kuvalla</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Syötä ideasi ja viimeistele tekoälyllä saadaksesi parempia tuloksia</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Luo sovellus nopeasti kuvailemalla ideaasi avainsanoilla</string>
     <string name="rear_screen_ai_app_featured_title">Esittelyssä</string>
     <string name="rear_screen_ai_app_generate">Luo</string>
     <string name="rear_screen_ai_app_generate_failed">Luonti epäonnistui</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Ei voitu luoda. Yritä uudelleen.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Sovelluskortin luominen epäonnistui. Odota pari minuuttia ja yritä uudelleen.</string>
     <string name="rear_screen_ai_app_generating">"Luodaan…
 Arvioitu aika: %1$d–%2$d min"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Meneillään olevia tehtäviä ei voi poistaa</string>
     <string name="rear_screen_ai_app_my_gen_title">Omat luomukseni</string>
-    <string name="rear_screen_ai_app_notification_completed">Lite-sovelluksesi on valmis</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Lite-sovellus takanäytölle</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Luodaan lite-sovellusta (%1$d-%2$d min)</string>
+    <string name="rear_screen_ai_app_notification_completed">Sovelluskorttisi on valmis</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Takanäytön sovelluskortti</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Luodaan sovelluskorttia (%1$d-%2$d min)</string>
     <string name="rear_screen_ai_app_polish">Hienosäätö</string>
     <string name="rear_screen_ai_app_polishing">Hienosäädetään…</string>
     <string name="rear_screen_ai_app_re_edit">Muokkaa uudelleen</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Poistetaanko valitut kohteet takanäytöstä?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Poista</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Kaikkia lite-sovelluksia ei voi poistaa kerralla</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Kaikkia sovelluskortteja ei voi poistaa kerralla</string>
     <string name="rear_screen_ai_app_review_failed">Ei läpäissyt tarkistusta</string>
     <string name="rear_screen_ai_app_review_failed_alert">Muokkaa ja yritä uudelleen</string>
     <string name="rear_screen_ai_app_review_pending">Tarkistettavana</string>
@@ -1356,9 +1394,14 @@ Arvioitu aika: %1$d–%2$d min"</string>
     <string name="rear_screen_ai_app_usage_limit_message">Et voi luoda enempää kohteita tänään. Yritä uudelleen huomenna.</string>
     <string name="rear_screen_ai_app_usage_limit_title">Et voi luoda enempää</string>
     <string name="rear_screen_aod_setting">Aina näytössä</string>
-    <string name="rear_screen_aod_setting_title">Takanäytön AN</string>
+    <string name="rear_screen_aod_setting_title">Takanäyttö aina näytöllä</string>
     <string name="rear_screen_apply_fail">Ei voitu asettaa</string>
     <string name="rear_screen_brightness_adjustment">Takanäytön kirkkaus</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Olet käyttänyt ominaisuutta %d kerran ilmaiseksi. Jos poistat tämän kohteen, sitä ei palauteta.</string>
+    <string name="rear_screen_delete_confirm_message">Poistetut kohteet poistetaan kaikista laitteistasi sekä pilvestä.</string>
+    <string name="rear_screen_delete_confirm_title">Poistetaanko valitut sovellukset?</string>
+    <string name="rear_screen_demo_device_unsupported">Tätä ominaisuutta ei tueta demolaitteissa.</string>
+    <string name="rear_screen_device_untrusted">Varmista laite käyttääksi tätä ominaisuutta</string>
     <string name="rear_screen_edit_color_hsl_title">Mukautettu väri</string>
     <string name="rear_screen_edit_color_hue">Värisävy</string>
     <string name="rear_screen_edit_color_lightness">Valoisuus</string>
@@ -1366,21 +1409,27 @@ Arvioitu aika: %1$d–%2$d min"</string>
     <string name="rear_screen_edit_title_color">Väri</string>
     <string name="rear_screen_edit_title_font_size">Fontin koko</string>
     <string name="rear_screen_edit_title_font_thickness">Fontin paino</string>
+    <string name="rear_screen_free_usage_limit_title">Et voi luoda enempää</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Voit luoda %2$d.%1$d ilmaiseksi.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Voit luoda ensi kuun %d. päivänä ilmaiseksi.</string>
     <string name="rear_screen_list_title">Takanäyttö</string>
     <string name="rear_screen_more_suggestion">Enemmän</string>
     <string name="rear_screen_notice">Takanäytön ilmoitukset</string>
     <string name="rear_screen_pocket_musician">Kieletön taskukitara</string>
     <string name="rear_screen_screenshot">Takanäytön kuvakaappaus</string>
     <string name="rear_screen_service_assistant">Takanäytön hallinta</string>
-    <string name="rear_screen_settings_entry_widget">Lite-sovellukset</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Tekoälyn luoma</string>
-    <string name="rear_screen_settings_entry_widget_mine">Omat lite-sovellukset</string>
-    <string name="rear_screen_settings_entry_widget_store">Lite-sovelluskauppa</string>
+    <string name="rear_screen_settings_entry_widget">Sovelluskortit</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI-sovellukset</string>
+    <string name="rear_screen_settings_entry_widget_mine">Omat sovelluskortit</string>
+    <string name="rear_screen_settings_entry_widget_store">Sovelluskorttikauppa</string>
     <string name="rear_screen_smart_display_description">Kun etunäyttö on käytössä, takanäyttö sammuu automaattisesti jonkin ajan kuluttua akun säästämiseksi</string>
     <string name="rear_screen_smart_display_title">Älykäs näyttö</string>
+    <string name="rear_screen_stop_generate_confirm_message">Olet luonut %d kohteen ilmaiseksi. Jos lopetat nyt, sitä ei palauteta.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Lopetetaanko luominen?</string>
     <string name="rear_screen_sunlight_mode">Auringonvalotila</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Säädä kirkkaus voimakkaaseen ympäröivään valoon, jotta näyttö ei tummu liikaa</string>
     <string name="rear_screen_template_upper_limit">Ei voi lisätä enempää. Poista yksi kohdassa Asetukset > Takanäyttö, ja yritä uudelleen.</string>
+    <string name="rear_screen_unsupported_tip">Et voi käyttää tätä ominaisuutta</string>
     <string name="rear_screen_wallpaper_ai">Tekoäly</string>
     <string name="rear_screen_wallpaper_album">Galleria</string>
     <string name="rear_screen_wallpaper_empty">Ei mikään</string>
@@ -1690,6 +1739,8 @@ Arvioitu aika: %1$d–%2$d min"</string>
     <string name="status_purchased">Ostettu</string>
     <string name="status_redeemed">Lunastettu</string>
     <string name="still_apply">Ota käyttöön</string>
+    <string name="stop">Lopeta</string>
+    <string name="stop_generation">Lopeta</string>
     <string name="storage_file">Ladattujen kohteiden tallentamiseksi</string>
     <string name="submission_successfully">Lähetetty onnistuneesti</string>
     <string name="subscription_service_shutdown_tip">Tilattuja taustakuvia ei enää näytetä, koska käytät toista palvelua. Voit käyttää tilattua taustakuvaa uudelleen.</string>
@@ -1725,6 +1776,7 @@ Arvioitu aika: %1$d–%2$d min"</string>
     <string name="tab">Välilehti</string>
     <string name="talkback_contact_preview_image">Yhteystietojen esikatselu</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Kuva</string>
     <string name="talkback_launcher_preview_image">Aloitusnäytön esikatselu</string>
     <string name="talkback_live_preview_image">Live-esikatselu</string>
     <string name="talkback_lockscreen_preview_image">Lukitusnäytön esikatselu</string>

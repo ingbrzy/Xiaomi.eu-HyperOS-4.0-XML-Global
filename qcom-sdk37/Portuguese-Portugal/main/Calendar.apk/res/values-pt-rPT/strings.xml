@@ -46,7 +46,7 @@
     <string name="account_manager_delete_events">Eliminar eventos</string>
     <string name="account_manager_install_email">Instalar cliente de email do sistema</string>
     <string name="account_manager_install_email_tips">Instale o cliente de email do sistema para restaurar as suas contas e adicionar novas</string>
-    <string name="account_manager_install_failed">O Email não está instalado. Pode transferí-lo da GetApps.</string>
+    <string name="account_manager_install_failed">O Email não está instalado. Pode transferi-lo da GetApps.</string>
     <string name="account_manager_install_immediately">Instalar</string>
     <string name="account_manager_installing">A instalar…</string>
     <string name="account_manager_not_display">Não mostrar</string>
@@ -170,7 +170,7 @@
     <string name="count_down_out_range">Os lembretes de contagem decrescente só podem ser exibidos por até %d hora. Ajuste a hora e tente novamente.</string>
     <string name="count_down_out_range_all_day">Não é possível definir uma contagem decrescente para um evento de dia inteiro</string>
     <string name="count_down_out_range_below">Não é possível definir uma contagem decrescente no início do evento</string>
-    <string name="count_down_out_range_over">Não é possível definir uma contagem decrescente a %d hora antes do início do evento</string>
+    <string name="count_down_out_range_over">Não é possível definir uma contagem decrescente mais cedo do que %d hora antes do início do evento</string>
     <string name="count_down_reminder_status">Contagem decrescente iniciada</string>
     <string name="count_down_reminder_status_new">Lembrete de contagem decrescente ativado</string>
     <string name="countdown_event_title">Contagem decrescente: %1$s</string>
@@ -270,6 +270,10 @@
     <string name="edit_event_reminder_3_days_before">E lembrar %d dias antes</string>
     <string name="edit_event_reminder_summary">Nesse dia às %1$s</string>
     <string name="edit_event_reminder_summary_3_days_before">%2$d dias de antecedência e no dia às %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">%2$d dias em antecedência e naquela manhã às %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">%2$d dias em antecedência e naquela tarde às %1$s</string>
+    <string name="edit_event_reminder_summary_am">Naquela manhã às %1$s</string>
+    <string name="edit_event_reminder_summary_pm">Naquela tarde às %1$s</string>
     <string name="edit_event_reminder_text">%1$s às %2$s</string>
     <string name="edit_event_reminder_time">Hora do lembrete</string>
     <string name="edit_event_reminder_with_another_day_text">%1$s, %2$s às %3$s</string>
@@ -280,7 +284,7 @@
     <string name="edit_event_tab_event">Evento</string>
     <string name="edit_event_title_create_agenda">Adicionar evento</string>
     <string name="edit_event_title_create_anniversary">Adicionar comemoração</string>
-    <string name="edit_event_title_create_birthday">Editar aniversário</string>
+    <string name="edit_event_title_create_birthday">Adicionar aniversário</string>
     <string name="edit_event_title_create_countdown">Adicionar contagem decrescente</string>
     <string name="edit_event_title_edit_agenda">Editar evento</string>
     <string name="edit_event_title_edit_anniversary">Editar comemoração</string>
@@ -290,7 +294,7 @@
     <string name="email_guests_label">Enviar email a convidados</string>
     <string name="email_picker_label">Enviar email com</string>
     <string name="empty" />
-    <string name="empty_event">Não é possível criar even. vazios</string>
+    <string name="empty_event">Não é possível criar eventos vazios</string>
     <string name="end_at">Fim: %s</string>
     <string name="eras_ad">d.C</string>
     <string name="eras_bc">a.C</string>
@@ -337,6 +341,7 @@
     <string name="flight_event_delete_successfully">Itinerário de voo eliminado com sucesso</string>
     <string name="flight_seat_no">Poltrona %1$s</string>
     <string name="flight_state">Estado do voo</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -391,7 +396,7 @@
     <string name="fmt_weekday_timezone">W z</string>
     <string name="focus_notification_open_setting_button_ok">Ativar</string>
     <string name="focus_notification_open_setting_message">Ative o Destaque de notificações para o Calendário para usar os lembretes de contagem decrescente.</string>
-    <string name="focus_notification_open_setting_title">Ativar o Destaque de notifiicações?</string>
+    <string name="focus_notification_open_setting_title">Ativar o Destaque de notificações?</string>
     <string name="free_day_default_banner_title">Aproveite o seu feriado!</string>
     <string name="friday">Sexta-feira</string>
     <string name="friday_short">Sex</string>
@@ -417,16 +422,16 @@
     <string name="hint_what_smart_input_24">HH:mm</string>
     <string name="hint_what_v1">Insira o título do evento</string>
     <string name="holiday_detail_read_more">Mais</string>
-    <string name="horoscope_select_activity_label">Selecionar signo do zodiaco</string>
+    <string name="horoscope_select_activity_label">Selecionar signo do zodíaco</string>
     <string name="hotel_detail_title">Detalhes do hotel</string>
     <string name="hotel_event_delete_successfully">Reserva em hotel eliminada com sucesso</string>
     <string name="icon_add_description">Adicione um atalho no Ecrã inicial</string>
     <string name="icon_remove_confirm">Remover</string>
-    <string name="icon_remove_description_content">O Calendário é uma aplicação do sistema. Ela permite que crie eventos e os gira. Ainda poderá utilizar o Calendário através do widget no Ecrã inicial ou no Cofre de aplicações após remover o atalho do Ecrã inicial.</string>
+    <string name="icon_remove_description_content">O Calendário é uma aplicação do sistema. Ela permite consulte a data e gira eventos. Ainda poderá utilizar o Calendário através do widget no Ecrã inicial ou no Cofre de aplicações após remover o atalho do Ecrã inicial.</string>
     <string name="icon_remove_description_content_global">O Calendário é uma aplicação do sistema. Ela permite que crie eventos e os gira. Ainda poderá utilizar algumas funcionalidades do Calendário depois que remover o atalho do Ecrã inicial.</string>
     <string name="icon_remove_description_title">Remover \"Calendário\" do Ecrã inicial?</string>
     <string name="icon_uninstall_description_content">O Calendário é uma aplicação do sistema. Não poderá gerir eventos e utilizar os widgets do calendário após desinstalá-la.</string>
-    <string name="icon_uninstall_description_content_global">O Calendário é uma aplicação do sistema. Não poderá gerir eventos e utilizar os widgets do calendário após desinstalá-la.</string>
+    <string name="icon_uninstall_description_content_global">O Calendário é uma aplicação do sistema. Não poderá gerir eventos e receber lembretes de eventos após desinstalá-la.</string>
     <string name="icon_uninstall_description_title">Desinstalar o Calendário?</string>
     <string name="ics_file_not_found">Nenhum ficheiro de calendário para importar</string>
     <string name="ics_import_from_local_file">Importar ficheiros de calendário</string>
@@ -451,8 +456,8 @@
     <string name="landscape_week_view">Agenda semanal em orientação paisagem</string>
     <string name="latest_sync_time">Última sincronização: %1$s</string>
     <string name="leave_for">Abrir</string>
-    <string name="load_more_events">Ver eventos de %d</string>
-    <string name="load_more_events_default">Ver efentos do próximo ano</string>
+    <string name="load_more_events">Ver %d eventos</string>
+    <string name="load_more_events_default">Ver eventos do próximo ano</string>
     <string name="load_more_hint">Carregar eventos de %1$d</string>
     <string name="loading">Um momento…</string>
     <string name="loading_ics_files">A procurar por ficheiros de calendário…</string>
@@ -940,7 +945,7 @@ Para lhe proporcionar uma melhor experiência, agora pode selecionar um local ao
     <string name="setting_daysoff_update_net_err">Não foi possível procurar por atualizações. Espere um minuto ou dois e tente novamente.</string>
     <string name="setting_daysoff_update_schedule">A atualizar…</string>
     <string name="setting_daysoff_update_success">Atualizado com sucesso</string>
-    <string name="setting_desc_import_todo">Tarefas importantes sensíveis ao tempo das Notas</string>
+    <string name="setting_desc_import_todo">Importar tarefas sensíveis ao tempo das Notas</string>
     <string name="setting_features_title">Definições das funcionalidades</string>
     <string name="setting_global_festival">Feriados mundiais</string>
     <string name="setting_holiday_display_desc">Os cartões de feriados estão localizados em baixo do calendário na página inicial</string>

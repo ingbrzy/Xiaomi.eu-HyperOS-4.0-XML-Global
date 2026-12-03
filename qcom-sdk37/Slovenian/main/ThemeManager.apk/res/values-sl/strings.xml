@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Šibko</string>
+    <string name="UVI_level_0">Nizko</string>
     <string name="UVI_level_1">Zmerno</string>
-    <string name="UVI_level_2">Močno</string>
-    <string name="UVI_level_3">Zelo močno</string>
-    <string name="UVI_level_4">Resno</string>
+    <string name="UVI_level_2">Visoko</string>
+    <string name="UVI_level_3">Zelo visoko</string>
+    <string name="UVI_level_4">Ekstremno</string>
     <string name="abandon">Zavrzi</string>
     <string name="abc_action_bar_home_description">Krmarjenje na začetek</string>
     <string name="abc_action_bar_up_description">Pomik navzgor</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">Te aplikacije ni mogoče ustvariti</string>
     <string name="ai_apply_wallpaper">Uporabi</string>
     <string name="ai_cannot_scrolling_with_the_screen">Za to ozadje ni mogoče vklopiti drsenja</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Vsi albumi</string>
     <string name="ai_creativity_local_album_pictures">Slika iz galerije</string>
     <string name="ai_creativity_my_doppelganger">Moji avatarji</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">Ni mogoče ustvariti</string>
     <string name="ai_generate_forbid">To funkcijo nadgrajujemo. Ostanite z nami!</string>
     <string name="ai_generate_latter">Počakajte minuto ali dve in poskusite ponovno.</string>
-    <string name="ai_generate_loading">Ustvarjanje dinamičnih ozadij…</string>
+    <string name="ai_generate_loading">Ustvarjanje ozadja z UI ...</string>
     <string name="ai_generate_message">Če ustvarite dinamično ozadje, vaše spremembe statičnega ozadja ne bodo shranjene. Želite ustvariti zdaj?</string>
     <string name="ai_generate_text">Ustvari dinamično ozadje</string>
     <string name="ai_generate_title">Želite ustvariti dinamično ozadje?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Uporabi ozadje?</string>
     <string name="ai_is_calculating_segment">Ustvarjanje učinka globine z umetno inteligenco…</string>
     <string name="ai_moving_your_wallpaper">Oglejte si, kako lahko umetna inteligenca oživi vaša ozadja</string>
+    <string name="ai_phone_case_aspect_ratio_message">Izberite sliko z razmerjem stranic med 1:2,5 in 2,5:1.</string>
+    <string name="ai_phone_case_generate_error">Ustvarjanje ni uspelo</string>
+    <string name="ai_phone_case_notify_complete">Uspešno ustvarjeno</string>
+    <string name="ai_phone_case_notify_title">UI ovitek za telefon</string>
     <string name="ai_select_again">Izberi</string>
     <string name="ai_select_images_in_the_following_formats">Izberite enega od naslednjih podprtih formatov datotek: JPG, JPEG, PNG, BMP, WEBP, HEIC ali HEIF.</string>
     <string name="ai_select_message">Dinamičnega ozadja za fotografije, ki ste jih izbrali, ni bilo mogoče ustvariti. Za najboljše rezultate izberite jasne fotografije pokrajin, mest, rastlin ali avtomobilov.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Storitev ni na voljo</string>
     <string name="ai_service_unavailable_content">Kršili ste naše smernice in vaš račun je bil blokiran. Poskusite ponovno kasneje.</string>
     <string name="ai_waiting_in_line_please_wait">Strežnik je zaseden. To lahko traja nekaj trenutkov.</string>
-    <string name="ai_wallpaper">AI dinamična ozadja</string>
+    <string name="ai_wallpaper">Ustvari dinamično ozadje z UI</string>
     <string name="ai_wallpaper_account_exception">Videti je, da je prišlo do težave z vašim računom. Poskusite ponovno kasneje ali zamenjajte račun.</string>
     <string name="ai_wallpaper_cancel">Prekliči</string>
     <string name="ai_wallpaper_click_to">Tapnite za ogled</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">Za to sliko ni mogoče ustvariti ozadja</string>
     <string name="ai_wallpaper_notification_title">Teme</string>
     <string name="ai_wallpaper_retry">Poskusite znova</string>
+    <string name="ai_wallpaper_select_generation_type">Vrsta slike</string>
     <string name="ai_wallpaper_select_picture">Izberite fotografije</string>
     <string name="ai_wallpaper_selection_prompt">Izberite fotografijo</string>
     <string name="ai_wallpaper_selection_prompt_message">Za najboljše rezultate izberite jasne fotografije, ki spadajo v naslednje kategorije.</string>
@@ -223,7 +238,7 @@
     <string name="automatically_push_content_to_lock_screen">Vsak dan bo na Zaklenjenem zaslonu prikazana nova vsebina</string>
     <string name="automatically_update_using_theme_tips">Naslednjič samodejno posodobi</string>
     <string name="back_screen_delete_template">Želite izbrisati to predlogo?</string>
-    <string name="back_screen_operation_tutorial">Več o zaslonu na zadnji strani</string>
+    <string name="back_screen_operation_tutorial">O zaslonu na zadnji strani</string>
     <string name="back_screen_personalization_title">Prilagajanje zaslona na zadnji strani</string>
     <string name="back_to_default">Obnovitev na privzeto</string>
     <string name="back_to_none">Brez melodije zvonjenja</string>
@@ -608,10 +623,25 @@
     <string name="friday_shortest">Pet</string>
     <string name="function_introduction">Uvod</string>
     <string name="gallery">Galerija</string>
+    <string name="generation_time">To bo trajalo približno %d sekund</string>
     <string name="get_more_times">Dobite več</string>
     <string name="get_points">Prejmite %1$s točk</string>
     <string name="go_login">Prijava</string>
     <string name="go_upgrade_push">Posodobi</string>
+    <string name="group_photo_all_images_invalid">Izbrani portret in slike ozadja ne izpolnjujejo zahtev. Poskusite z drugimi fotografijami.</string>
+    <string name="group_photo_bg_image_invalid">Ta fotografija krši naše smernice. Poskusite z drugo.</string>
+    <string name="group_photo_generation">Ustvari z UI</string>
+    <string name="group_photo_history_entry">Zgodovina skupinskih fotografij</string>
+    <string name="group_photo_image_invalid">Ta fotografija krši naše smernice. Poskusite z drugo.</string>
+    <string name="group_photo_image_review_failed">Pregled slike ni bil uspešen</string>
+    <string name="group_photo_image_verify_failed">Preverjanje slike ni bilo uspešno</string>
+    <string name="group_photo_network_error">Preverite vaše omrežne nastavitve</string>
+    <string name="group_photo_optional">(Izbirno)</string>
+    <string name="group_photo_required">(Zahtevano)</string>
+    <string name="group_photo_result_description">Naložite fotografije, da z UI ustvarite skupinsko fotografijo po meri</string>
+    <string name="group_photo_sensitive_content_detected">Na sliki je bila zaznana občutljiva vsebina. Poskusite z drugo fotografijo.</string>
+    <string name="group_photo_template_section">Predloge za skupinsko fotografijo</string>
+    <string name="group_photo_title">UI skupinska slika</string>
     <string name="have_no_pay_method_toast">Ni bilo mogoče najti načina plačila</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Kalorije</string>
@@ -1241,6 +1271,10 @@ mm"</string>
     <string name="pet_waive_payment">Če zdaj zapustite stran, vaše plačilo ne bo dokončano. Želite vseeno zapustiti?</string>
     <string name="peyment_pay_now_btn">Plačaj</string>
     <string name="peyment_theme_detail_buy_btn">Kupi %1s</string>
+    <string name="phone_case_ensure_clear_case">Prepričajte se, da je na izbrani sliki jasno viden ovitek za telefon.</string>
+    <string name="phone_case_select_from_album">Galerija</string>
+    <string name="phone_case_select_photo">Izberite fotografijo</string>
+    <string name="phone_case_take_photo">Kamera</string>
     <string name="phone_ringtone">Melodija zvonjenja</string>
     <string name="picker_more_theme">Za odpiranje razdelka »Teme« odklenite zaklenjen zaslon</string>
     <string name="please_input_signature">Vnesite svoj podpis</string>
@@ -1250,6 +1284,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Imate vprašanja o svojih točkah?</string>
     <string name="points_detail_reward_download_desc">Nagrada za prenos aplikacije</string>
     <string name="points_detail_reward_video_desc">Nagrada za ogled videoposnetka</string>
+    <string name="points_exchange_current_points_label">Trenutne točke: %1$s%2$d</string>
+    <string name="points_exchange_daily_limit_status">Vsa opravila za danes so opravljena. Vrnite se jutri!</string>
+    <string name="points_exchange_permanent_desc">Trajno</string>
+    <string name="points_exchange_shortage_desc">Potrebnih še %1$s%2$d</string>
     <string name="points_insufficient">Ni dovolj točk</string>
     <string name="points_mall_activity_rules">Podrobnosti</string>
     <string name="points_mall_my_points_label">Moje točke</string>
@@ -1315,9 +1353,9 @@ mm"</string>
     <string name="read_write_file">Dostop do in shranjevanje datotek na tej napravi</string>
     <string name="read_write_file_a">Dostop do in shranjevanje datotek in slik shranjenih na vaši napravi (za shranjevanje prenesene vsebine)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Izberite do %d slik</string>
-    <string name="rear_ai_app_upper_limit_toast">Ni mogoče dodati več aplikacij. Izbriši jih nekaj in poskusi ponovno.</string>
+    <string name="rear_ai_app_upper_limit_toast">Ni mogoče dodati več kartic aplikacije. Izbrišite jih nekaj in poskusite znova.</string>
     <string name="rear_edit_abandon">Želite zavreči spremembe?</string>
-    <string name="rear_screen_ai_app">Ustvari aplikacije Lite z AI</string>
+    <string name="rear_screen_ai_app">Aplikacije GenAI</string>
     <string name="rear_screen_ai_app_add_image">Dodaj sliko</string>
     <string name="rear_screen_ai_app_added_list_title">Dodano na zaslon na zadnji strani</string>
     <string name="rear_screen_ai_app_added_to_screen">Dodano na zaslon na zadnji strani</string>
@@ -1326,25 +1364,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Izbrišem izbrane aplikacije?</string>
     <string name="rear_screen_ai_app_delete_failed">Ni bilo mogoče izbrisati. Poskusi ponovno.</string>
     <string name="rear_screen_ai_app_deleted">Uspešno izbrisano</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Vnesite svojo idejo</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Vnesite ključne besede ali svojo idejo opišite s sliko, da hitro ustvarite aplikacijo</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Vnesite svojo idejo in jo izboljšajte z UI, da dobite boljše rezultate</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Opišite svojo idejo s ključnimi besedami za hitro ustvarjanje aplikacije</string>
     <string name="rear_screen_ai_app_featured_title">Izbrano</string>
     <string name="rear_screen_ai_app_generate">Ustvari</string>
     <string name="rear_screen_ai_app_generate_failed">Ni bilo mogoče ustvariti</string>
-    <string name="rear_screen_ai_app_generate_failed_content">Ni bilo mogoče ustvariti. Poskusite ponovno.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">Ni mogoče ustvariti kartice aplikacije. Počakajte minuto ali dve in poskusite znova.</string>
     <string name="rear_screen_ai_app_generating">"Ustvarjanje…
 Predviden čas: %1$d–%2$d min"</string>
     <string name="rear_screen_ai_app_item_not_deletable">Ni mogoče izbrisati nalog, ki so v teku</string>
     <string name="rear_screen_ai_app_my_gen_title">Ustvarjeno z moje strani</string>
-    <string name="rear_screen_ai_app_notification_completed">Tvoja aplikacija Lite je pripravljena</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Aplikacije Lite je za zaslon na zadnji strani</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Ustvarjanje aplikacije Lite (%1$d-%2$d min)</string>
+    <string name="rear_screen_ai_app_notification_completed">Vaša kartica aplikacije je pripravljena</string>
+    <string name="rear_screen_ai_app_notification_generate_content">Kartice aplikacije za zaslon na zadnji strani</string>
+    <string name="rear_screen_ai_app_notification_generate_title">Ustvarjanje kartice aplikacije (%1$d-%2$d min)</string>
     <string name="rear_screen_ai_app_polish">Poliraj</string>
     <string name="rear_screen_ai_app_polishing">Poliranje…</string>
     <string name="rear_screen_ai_app_re_edit">Uredi ponovno</string>
-    <string name="rear_screen_ai_app_remove_confirm_title">Odstranim izbrane aplikacije iz zaslona na zadnji strani?</string>
+    <string name="rear_screen_ai_app_remove_confirm_title">Odstranim izbrane aplikacije z zaslona na zadnji strani?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Odstrani</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">Vseh aplikacij Lite ne morem izbrisati naenkrat</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">Vseh kartic aplikacije ni mogoče izbrisati naenkrat</string>
     <string name="rear_screen_ai_app_review_failed">Preverjanje ni bilo uspešno</string>
     <string name="rear_screen_ai_app_review_failed_alert">Uredi in potem poskusi ponovno</string>
     <string name="rear_screen_ai_app_review_pending">V preverjanju</string>
@@ -1359,6 +1397,11 @@ Predviden čas: %1$d–%2$d min"</string>
     <string name="rear_screen_aod_setting_title">Zaslon na zadnji strani AOD</string>
     <string name="rear_screen_apply_fail">Ni bilo mogoče uporabiti</string>
     <string name="rear_screen_brightness_adjustment">Svetlost zaslona na zadnji strani</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Brezplačno ste porabili %d-krat. Če ta element izbrišete, ga ne bo mogoče obnoviti.</string>
+    <string name="rear_screen_delete_confirm_message">Izbrisani elementi bodo odstranjeni iz vseh vaših naprav in oblaka.</string>
+    <string name="rear_screen_delete_confirm_title">Ali želite izbrisati izbrane aplikacije?</string>
+    <string name="rear_screen_demo_device_unsupported">Ta funkcija v predstavitvenih napravah ni podprta.</string>
+    <string name="rear_screen_device_untrusted">Preverite to napravo, da boste lahko uporabljali to funkcijo</string>
     <string name="rear_screen_edit_color_hsl_title">Barva po meri</string>
     <string name="rear_screen_edit_color_hue">Odtenek</string>
     <string name="rear_screen_edit_color_lightness">Svetlost</string>
@@ -1366,21 +1409,27 @@ Predviden čas: %1$d–%2$d min"</string>
     <string name="rear_screen_edit_title_color">Barva</string>
     <string name="rear_screen_edit_title_font_size">Velikost pisave</string>
     <string name="rear_screen_edit_title_font_thickness">Debelina pisave</string>
+    <string name="rear_screen_free_usage_limit_title">Ni mogoče ustvariti več</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Dne %2$d. %1$d. lahko ustvarjate brezplačno.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Brezplačno lahko ustvarite na %d. dan naslednjega meseca.</string>
     <string name="rear_screen_list_title">Zaslon na zadnji strani</string>
     <string name="rear_screen_more_suggestion">Več</string>
     <string name="rear_screen_notice">Obvestila zaslona na zadnji strani</string>
     <string name="rear_screen_pocket_musician">Pocket strummer</string>
     <string name="rear_screen_screenshot">Posnetek zaslona na zadnji strani</string>
     <string name="rear_screen_service_assistant">Upravljanje zaslona na zadnji strani</string>
-    <string name="rear_screen_settings_entry_widget">Aplikacije Lite</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Ustvarjeno z UI</string>
-    <string name="rear_screen_settings_entry_widget_mine">Moje aplikacije Lite</string>
-    <string name="rear_screen_settings_entry_widget_store">Trgovina Lite app store</string>
+    <string name="rear_screen_settings_entry_widget">Kartice aplikacije</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Aplikacije GenAI</string>
+    <string name="rear_screen_settings_entry_widget_mine">Moje kartice aplikacij</string>
+    <string name="rear_screen_settings_entry_widget_store">Trgovina s karticami aplikacij</string>
     <string name="rear_screen_smart_display_description">Ko je sprednji zaslon v uporabi, se bo zaslon na zadnji strani čez nekaj časa samodejno izklopil, da prihrani baterijo</string>
     <string name="rear_screen_smart_display_title">Pametni zaslon</string>
+    <string name="rear_screen_stop_generate_confirm_message">Brezplačno ste ustvarili %d element. Če zdaj prekinete, ga ne bo mogoče obnoviti.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Ali želite prenehati z ustvarjanjem?</string>
     <string name="rear_screen_sunlight_mode">Način sončne svetlobe</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Prilagodite svetlost močni svetlobi okolja, da preprečite pretemen prikaz na zaslonu</string>
-    <string name="rear_screen_template_upper_limit">Ni mogoče dodati več. Izbrišite eno v razdelku Nastavitve > Zaslon na zadnji strani in poskusite ponovno.</string>
+    <string name="rear_screen_template_upper_limit">Ni mogoče dodati več. Izbrišite eno v Nastavitve > Zaslon na zadnji strani in poskusite znova.</string>
+    <string name="rear_screen_unsupported_tip">Ne morem uporabiti te funkcije</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">Galerija</string>
     <string name="rear_screen_wallpaper_empty">Brez</string>
@@ -1690,6 +1739,8 @@ Predviden čas: %1$d–%2$d min"</string>
     <string name="status_purchased">Kupljeno</string>
     <string name="status_redeemed">Prevzeto</string>
     <string name="still_apply">Uporabi</string>
+    <string name="stop">Ustavi</string>
+    <string name="stop_generation">Ustavi</string>
     <string name="storage_file">Za shranjevanje prenesenih predmetov</string>
     <string name="submission_successfully">Uspešno poslano</string>
     <string name="subscription_service_shutdown_tip">Predplačniška ozadja niso več prikazana, ker uporabljate drugo storitev. Predplačniško ozadje lahko znova nastavite.</string>
@@ -1725,6 +1776,7 @@ Predviden čas: %1$d–%2$d min"</string>
     <string name="tab">Zavihek</string>
     <string name="talkback_contact_preview_image">Predogled stikov</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Slika</string>
     <string name="talkback_launcher_preview_image">Predogled začetnega zaslona</string>
     <string name="talkback_live_preview_image">Predogled v živo</string>
     <string name="talkback_lockscreen_preview_image">Predogled zaklenjenega zaslona</string>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">Feble</string>
+    <string name="UVI_level_0">Baix</string>
     <string name="UVI_level_1">Moderat</string>
-    <string name="UVI_level_2">Forta</string>
-    <string name="UVI_level_3">Molt forta</string>
-    <string name="UVI_level_4">Greu</string>
+    <string name="UVI_level_2">Alt</string>
+    <string name="UVI_level_3">Molt alt</string>
+    <string name="UVI_level_4">Extrem</string>
     <string name="abandon">Descarta</string>
     <string name="abc_action_bar_home_description">"Navega fins a la pàgina d'inici"</string>
     <string name="abc_action_bar_up_description">Navega cap amunt</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">No es pot generar aquesta aplicació</string>
     <string name="ai_apply_wallpaper">Aplica</string>
     <string name="ai_cannot_scrolling_with_the_screen">No es pot activar el desplaçament per a aquest fons de pantalla</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">Tots els àlbums</string>
     <string name="ai_creativity_local_album_pictures">Imatge de la Galeria</string>
     <string name="ai_creativity_my_doppelganger">Els meus avatars</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">"No s'ha pogut generar"</string>
     <string name="ai_generate_forbid">Estem actualitzant aquesta característica. Estigueu atents!</string>
     <string name="ai_generate_latter">Espereu un minut o dos i proveu-ho de nou.</string>
-    <string name="ai_generate_loading">"S'està generant fons de pantalla dinàmics…"</string>
+    <string name="ai_generate_loading">"S'està generant el fons de pantalla amb IA…"</string>
     <string name="ai_generate_message">Si genereu un fons de pantalla dinàmic, els vostres canvis al fons de pantalla estàtic no es desaran. Voleu generar-lo ara?</string>
     <string name="ai_generate_text">Genera fons de pantalla dinàmics</string>
     <string name="ai_generate_title">Voleu generar fons de pantalla dinàmics?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">Aplica el fons de pantalla?</string>
     <string name="ai_is_calculating_segment">"S'està generant l'efecte de profunditat amb IA…"</string>
     <string name="ai_moving_your_wallpaper">Vegeu com la IA pot donar vida als vostres fons de pantalla</string>
+    <string name="ai_phone_case_aspect_ratio_message">"Seleccioneu una imatge amb una relació d'aspecte d'entre 1:2,5 i 2,5:1."</string>
+    <string name="ai_phone_case_generate_error">"No s'ha pogut generar"</string>
+    <string name="ai_phone_case_notify_complete">"S'ha generat correctament"</string>
+    <string name="ai_phone_case_notify_title">Funda de mòbil amb IA</string>
     <string name="ai_select_again">Selecciona</string>
     <string name="ai_select_images_in_the_following_formats">Seleccioneu un dels formats de fitxer admesos següents: JPG, JPEG, PNG, BMP, WEBP, HEIC o HEIF.</string>
     <string name="ai_select_message">"No s'ha pogut generar fons de pantalla dinàmic per a les fotos que has seleccionat. Per obtenir els millors resultats, seleccioneu fotos clares de paisatges, ciutats, plantes o cotxes."</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">Sense servei</string>
     <string name="ai_service_unavailable_content">"Heu infringit les nostres directrius i el vostre compte s'ha suspès. Torneu-ho a provar més tard."</string>
     <string name="ai_waiting_in_line_please_wait">El servidor està ocupat. Això pot trigar un minut.</string>
-    <string name="ai_wallpaper">Fons de pantalla dinàmics amb IA</string>
+    <string name="ai_wallpaper">Genera fons de pantalla dinàmics amb IA</string>
     <string name="ai_wallpaper_account_exception">Sembla que hi ha un problema amb el vostre compte. Torneu-ho a provar més tard o canvieu de compte.</string>
     <string name="ai_wallpaper_cancel">Cancel·la</string>
     <string name="ai_wallpaper_click_to">Toqueu per veure</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">No es pot generar un fons de pantalla per a aquesta imatge</string>
     <string name="ai_wallpaper_notification_title">Temes</string>
     <string name="ai_wallpaper_retry">Proveu-ho de nou</string>
+    <string name="ai_wallpaper_select_generation_type">"Tipus d'imatge"</string>
     <string name="ai_wallpaper_select_picture">Seleccioneu fotos</string>
     <string name="ai_wallpaper_selection_prompt">Selecciona foto</string>
     <string name="ai_wallpaper_selection_prompt_message">Per obtenir els millors resultats, seleccioneu fotos clares que encaixin en les categories següents.</string>
@@ -609,10 +624,25 @@
     <string name="friday_shortest">dv.</string>
     <string name="function_introduction">Introducció</string>
     <string name="gallery">Galeria</string>
+    <string name="generation_time">Això pot trigar aproximadament %d segons</string>
     <string name="get_more_times">Obtén més</string>
     <string name="get_points">Obtén %1$s punts</string>
     <string name="go_login">Inicia sessió</string>
     <string name="go_upgrade_push">Actualitza</string>
+    <string name="group_photo_all_images_invalid">Les imatges de retrat i de fons seleccionades no compleixen els requisits. Proveu amb altres fotos.</string>
+    <string name="group_photo_bg_image_invalid">Aquesta foto infringeix les nostres directrius. Proveu una altra.</string>
+    <string name="group_photo_generation">Genera amb IA</string>
+    <string name="group_photo_history_entry">Història de les fotos de grup</string>
+    <string name="group_photo_image_invalid">Aquesta foto infringeix les nostres directrius. Proveu una altra.</string>
+    <string name="group_photo_image_review_failed">La revisió de la imatge no ha estat superada</string>
+    <string name="group_photo_image_verify_failed">La verificació de la imatge no ha superat la prova</string>
+    <string name="group_photo_network_error">Comproveu la vostra configuració de xarxa</string>
+    <string name="group_photo_optional">(Opcional)</string>
+    <string name="group_photo_required">(Necessari)</string>
+    <string name="group_photo_result_description">Pugeu fotos per generar una foto de grup personalitzada amb IA</string>
+    <string name="group_photo_sensitive_content_detected">"S'ha detectat contingut sensible a la imatge. Proveu amb una altra foto."</string>
+    <string name="group_photo_template_section">Plantilles per a fotos de grup</string>
+    <string name="group_photo_title">Foto grupal amb IA</string>
     <string name="have_no_pay_method_toast">"Couldn't find payment method"</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">Calories</string>
@@ -1242,6 +1272,10 @@ mm"</string>
     <string name="pet_waive_payment">Si sortiu ara, el vostre pagament no es completarà. Voleu sortir igualment?</string>
     <string name="peyment_pay_now_btn">Paga</string>
     <string name="peyment_theme_detail_buy_btn">Compra %1s</string>
+    <string name="phone_case_ensure_clear_case">Assegureu-vos que la imatge seleccionada mostri clarament la funda del telèfon.</string>
+    <string name="phone_case_select_from_album">Galeria</string>
+    <string name="phone_case_select_photo">Selecciona foto</string>
+    <string name="phone_case_take_photo">Càmera</string>
     <string name="phone_ringtone">To</string>
     <string name="picker_more_theme">Desbloqueja la Pantalla de bloqueig per obrir Temes</string>
     <string name="please_input_signature">Introduïu la vostra firma</string>
@@ -1251,6 +1285,10 @@ mm"</string>
     <string name="points_detail_feedback_label">Preguntes sobre els vostres punts?</string>
     <string name="points_detail_reward_download_desc">Recompensa per baixar una aplicació</string>
     <string name="points_detail_reward_video_desc">Recompensa per veure un vídeo</string>
+    <string name="points_exchange_current_points_label">Punts actuals: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">"Totes les tasques d'avui estan completades. Torneu demà!"</string>
+    <string name="points_exchange_permanent_desc">Permanent</string>
+    <string name="points_exchange_shortage_desc">%1$s en falten %2$d</string>
     <string name="points_insufficient">No hi ha prou punts</string>
     <string name="points_mall_activity_rules">Detalls</string>
     <string name="points_mall_my_points_label">Els meus punts</string>
@@ -1316,9 +1354,9 @@ mm"</string>
     <string name="read_write_file">Accediu i deseu els fitxers en aquest dispositiu</string>
     <string name="read_write_file_a">Accediu i deseu fitxers i fotos emmagatzemats al vostre dispositiu (per emmagatzemar el contingut baixat)</string>
     <string name="rear_ai_app_pic_count_limit_toast">Seleccioneu fins a %d imatges</string>
-    <string name="rear_ai_app_upper_limit_toast">No es poden afegir més aplicacions. Suprimiu-ne algunes i torneu-ho a provar.</string>
+    <string name="rear_ai_app_upper_limit_toast">"No es poden afegir més targetes d'aplicació. Suprimiu-ne algunes i torneu-ho a provar."</string>
     <string name="rear_edit_abandon">Voleu descartar els canvis?</string>
-    <string name="rear_screen_ai_app">Genera aplicacions lite amb IA</string>
+    <string name="rear_screen_ai_app">Aplicacions amb IA generativa</string>
     <string name="rear_screen_ai_app_add_image">Afegeix imatge</string>
     <string name="rear_screen_ai_app_added_list_title">Afegit a la pantalla posterior</string>
     <string name="rear_screen_ai_app_added_to_screen">Afegit a la pantalla posterior</string>
@@ -1327,25 +1365,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">Voleu eliminar les aplicacions seleccionades?</string>
     <string name="rear_screen_ai_app_delete_failed">"No s'ha pogut eliminar. Proveu-ho de nou."</string>
     <string name="rear_screen_ai_app_deleted">"S'ha eliminat correctament"</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">Introduïu la vostra idea</string>
-    <string name="rear_screen_ai_app_edit_subtitle">Introduïu paraules clau o descriviu la vostra idea amb una imatge per crear ràpidament una aplicació</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">Introduïu la vostra idea i perfeccioneu-la amb IA per obtenir millors resultats</string>
+    <string name="rear_screen_ai_app_edit_subtitle">Descriviu la vostra idea amb paraules clau per crear una aplicació ràpidament</string>
     <string name="rear_screen_ai_app_featured_title">Destacat</string>
     <string name="rear_screen_ai_app_generate">Genera</string>
     <string name="rear_screen_ai_app_generate_failed">"No s'ha pogut generar"</string>
-    <string name="rear_screen_ai_app_generate_failed_content">"No s'ha pogut generar. Proveu-ho de nou."</string>
+    <string name="rear_screen_ai_app_generate_failed_content">"No s'ha pogut generar la targeta d'aplicació. Espereu un minut o dos i proveu-ho de nou."</string>
     <string name="rear_screen_ai_app_generating">"S'està generant…
 Temps estimat: %1$d–%2$d min"</string>
     <string name="rear_screen_ai_app_item_not_deletable">No es poden suprimir les tasques en curs</string>
     <string name="rear_screen_ai_app_my_gen_title">Creat per mi</string>
-    <string name="rear_screen_ai_app_notification_completed">La vostra aplicació lite està a punt</string>
-    <string name="rear_screen_ai_app_notification_generate_content">Aplicació lite per a la pantalla posterior</string>
-    <string name="rear_screen_ai_app_notification_generate_title">Generant una aplicació lite (%1$d-%2$d min)</string>
+    <string name="rear_screen_ai_app_notification_completed">"La vostra targeta de l'aplicació està a punt"</string>
+    <string name="rear_screen_ai_app_notification_generate_content">"Targeta d'aplicació per a la pantalla posterior"</string>
+    <string name="rear_screen_ai_app_notification_generate_title">"Generant la targeta de l'aplicació (%1$d-%2$d min)"</string>
     <string name="rear_screen_ai_app_polish">Poliu</string>
     <string name="rear_screen_ai_app_polishing">"S'està polint…"</string>
     <string name="rear_screen_ai_app_re_edit">Edita de nou</string>
     <string name="rear_screen_ai_app_remove_confirm_title">Voleu eliminar les aplicacions seleccionades de la pantalla posterior?</string>
     <string name="rear_screen_ai_app_remove_from_screen">Elimina</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">No es poden eliminar totes les aplicacions lite alhora</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">No es poden eliminar totes les targetes de les aplicacions alhora</string>
     <string name="rear_screen_ai_app_review_failed">No ha passat la revisió</string>
     <string name="rear_screen_ai_app_review_failed_alert">Editeu i torneu-ho a provar</string>
     <string name="rear_screen_ai_app_review_pending">En revisió</string>
@@ -1360,6 +1398,11 @@ Temps estimat: %1$d–%2$d min"</string>
     <string name="rear_screen_aod_setting_title">Pantalla posterior AOD</string>
     <string name="rear_screen_apply_fail">"No s'ha pogut aplicar"</string>
     <string name="rear_screen_brightness_adjustment">Brillantor de la pantalla posterior</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">Ho heu utilitzat %d vegada de manera gratuïta. Si elimineu aquest element ara, no es podrà recuperar.</string>
+    <string name="rear_screen_delete_confirm_message">Els elements eliminats se suprimiran de tots els vostres dispositius i del núvol.</string>
+    <string name="rear_screen_delete_confirm_title">Voleu eliminar les aplicacions seleccionades?</string>
+    <string name="rear_screen_demo_device_unsupported">Aquesta funcionalitat no és compatible amb els dispositius de demostració.</string>
+    <string name="rear_screen_device_untrusted">Verifiqueu aquest dispositiu per poder utilitzar aquesta funció</string>
     <string name="rear_screen_edit_color_hsl_title">Color personalitzat</string>
     <string name="rear_screen_edit_color_hue">Tonalitat</string>
     <string name="rear_screen_edit_color_lightness">Claritat</string>
@@ -1367,21 +1410,27 @@ Temps estimat: %1$d–%2$d min"</string>
     <string name="rear_screen_edit_title_color">Color</string>
     <string name="rear_screen_edit_title_font_size">Mida de la font</string>
     <string name="rear_screen_edit_title_font_thickness">Densitat de la font</string>
+    <string name="rear_screen_free_usage_limit_title">No es poden generar més</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">Podeu generar el %2$d/%1$d de manera gratuïta.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">Podeu generar el dia %d del mes següent de manera gratuïta.</string>
     <string name="rear_screen_list_title">Pantalla posterior</string>
     <string name="rear_screen_more_suggestion">Més</string>
     <string name="rear_screen_notice">Notificacions de la pantalla posterior</string>
     <string name="rear_screen_pocket_musician">Guitarra de butxaca</string>
     <string name="rear_screen_screenshot">Captura de pantalla de la pantalla posterior</string>
     <string name="rear_screen_service_assistant">Gestiona la pantalla posterior</string>
-    <string name="rear_screen_settings_entry_widget">Aplicacions Lite</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">Generat amb IA</string>
-    <string name="rear_screen_settings_entry_widget_mine">Les meves aplicacions Lite</string>
-    <string name="rear_screen_settings_entry_widget_store">La meva botiga Lite</string>
+    <string name="rear_screen_settings_entry_widget">"Targetes d'aplicació"</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">Aplicacions amb IA generativa</string>
+    <string name="rear_screen_settings_entry_widget_mine">"Les meves targetes d'aplicació"</string>
+    <string name="rear_screen_settings_entry_widget_store">"Botiga de targetes d'aplicacions"</string>
     <string name="rear_screen_smart_display_description">"Quan la pantalla frontal està en ús, la pantalla posterior s'apagarà automàticament després d'una estona per estalviar bateria"</string>
     <string name="rear_screen_smart_display_title">Pantalla intel·ligent</string>
+    <string name="rear_screen_stop_generate_confirm_message">Heu generat %d element de manera gratuïta. Si us atureu ara, no es recuperarà.</string>
+    <string name="rear_screen_stop_generate_confirm_title">Atura la generació?</string>
     <string name="rear_screen_sunlight_mode">Mode diürn</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">Ajusteu la brillantor a una llum ambient forta per evitar que la pantalla es torni massa fosca</string>
     <string name="rear_screen_template_upper_limit">No es poden afegir més. Suprimiu-ne un a Configuració > Pantalla posterior i torneu-ho a provar.</string>
+    <string name="rear_screen_unsupported_tip">No es pot utilitzar aquesta funció</string>
     <string name="rear_screen_wallpaper_ai">IA</string>
     <string name="rear_screen_wallpaper_album">Galeria</string>
     <string name="rear_screen_wallpaper_empty">Cap</string>
@@ -1691,6 +1740,8 @@ Temps estimat: %1$d–%2$d min"</string>
     <string name="status_purchased">Comprat</string>
     <string name="status_redeemed">Bescanviat</string>
     <string name="still_apply">Aplica</string>
+    <string name="stop">Atura</string>
+    <string name="stop_generation">Atura</string>
     <string name="storage_file">Per desar els elements baixats</string>
     <string name="submission_successfully">"S'ha enviat amb èxit"</string>
     <string name="subscription_service_shutdown_tip">Els fons de pantalla subscrits ja no es mostren perquè utilitzeu un altre servei. Podeu tornar a aplicar un fons de pantalla subscrit.</string>
@@ -1726,6 +1777,7 @@ Temps estimat: %1$d–%2$d min"</string>
     <string name="tab">Pestanya</string>
     <string name="talkback_contact_preview_image">Vista prèvia dels contactes</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">Imatge</string>
     <string name="talkback_launcher_preview_image">"Vista prèvia de la Pantalla d'inici"</string>
     <string name="talkback_live_preview_image">Previsualitzacions en directe</string>
     <string name="talkback_lockscreen_preview_image">Vista prèvia de la Pantalla de bloqueig</string>

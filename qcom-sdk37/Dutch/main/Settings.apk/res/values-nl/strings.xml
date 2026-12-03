@@ -2960,6 +2960,7 @@ Chipprestatiedashboard"</string>
     <string name="color_led_summary">Werkt niet in Niet storen modus</string>
     <string name="color_led_title">LED-licht</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Mix</string>
     <string name="color_mixed_light">Gemengde kleur %d</string>
     <string name="color_mode_all_apps">Alle apps</string>
     <string name="color_mode_option_automatic">Adaptief</string>
@@ -4348,6 +4349,7 @@ Start je apparaat opnieuw en probeer het nog eens."</string>
     <string name="evening">Middag</string>
     <string name="every_day">Elke dag</string>
     <string name="ex_func_find_device">Beveiliging - Apparaat zoeken</string>
+    <string name="ex_func_light_app_title">App-kaarten voor achterdisplay</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Kan vandaag niet meer bewerken</string>
     <string name="exceptional_case">Uitzonderingen</string>
     <string name="expand_button_title">Geavanceerd</string>
@@ -4764,6 +4766,7 @@ Neem contact op met je kredietverstrekker voor meer informatie."</string>
     <string name="floating_window_switch_label_disable">Zwevende vensters uitschakelen</string>
     <string name="fluency_mode">Systeemanimaties</string>
     <string name="fluency_mode_confirm_and_reboot">Nu opnieuw opstarten</string>
+    <string name="fmt_calendar_date_picker_header_date">dd-MM-yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5051,6 +5054,8 @@ Als je de functie voor automatische back-ups aanzet, worden apparaat- en app-geg
     <string name="gesture_button_next">Volgende</string>
     <string name="gesture_button_restart">Opnieuw opstarten</string>
     <string name="gesture_button_skip">Overslaan</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Werkt alleen wanneer het startscherm is ingesteld op \"Klassiek\" of \"Met App-lade\"</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Dubbeltik op een lege plek op het startscherm om het scherm uit te schakelen</string>
     <string name="gesture_function_dialog_message">%1$s wordt gebruikt voor \"%2$s\". Vervangen door \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Dubbeltik op het Vergrendelscherm om het te activeren</string>
     <string name="gesture_lockcreen_sleep_title">Dubbeltik op het Vergrendelscherm om te laten slapen</string>
@@ -5081,8 +5086,8 @@ Als je de functie voor automatische back-ups aanzet, worden apparaat- en app-geg
     <string name="gesture_title_recent_apps">Recente apps bekijken</string>
     <string name="gesture_title_switch_apps">Wisselen van app</string>
     <string name="gesture_to_split_screen">Gebaren</string>
-    <string name="gesture_wakeup_summary">U kunt dubbeltikken om het scherm alleen uit te schakelen als u het thema \"Klassiek\" of \"Grenzeloos\" gebruikt</string>
-    <string name="gesture_wakeup_summary_2">U kunt alleen dubbeltikken om het scherm uit te schakelen als u het thema \"Klassiek\" gebruikt</string>
+    <string name="gesture_wakeup_summary">Werkt alleen bij gebruik van het thema \"Standaard\" of \"Grenzeloos\"</string>
+    <string name="gesture_wakeup_summary_2">Werkt alleen bij gebruik van het thema \"Standaard\"</string>
     <string name="gesture_wakeup_title">Dubbeltik om het scherm te activeren of uit te schakelen wanneer het apparaat is vergrendeld</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6264,7 +6269,7 @@ Als uw apparaat verloren is, kan deze extra controle er nog steeds voor zorgen d
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Ontgrendel het apparaat automatisch als je de juiste pincode van 6 cijfers of meer opgeeft. Dit is iets minder veilig dan op Enter tikken om te bevestigen.</string>
     <string name="lock_screen_auto_pin_confirm_title">Ontgrendelen automatisch bevestigen</string>
-    <string name="lock_screen_display_category_name">Vergrendelscherm</string>
+    <string name="lock_screen_display_category_name">Vergrendelscherm aanpassen</string>
     <string name="lock_screen_fingerprint_style">Schermvergrendeling opties</string>
     <string name="lock_screen_intro_skip_dialog_text">De apparaatbeschermingsfuncties worden niet aangezet. Je kunt niet voorkomen dat anderen deze telefoon gebruiken als je deze verliest of als deze wordt gestolen.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">De apparaatbeschermingsfuncties worden niet aangezet. Je kunt niet voorkomen dat anderen deze telefoon gebruiken als je deze verliest, als de telefoon wordt gestolen of als deze wordt gereset.</string>
@@ -6343,7 +6348,8 @@ Een pincode beschermt de telefoon bij verlies of diefstal."</string>
     <string name="lock_screen_pin_skip_message">Een pincode beschermt de telefoon bij verlies of diefstal</string>
     <string name="lock_screen_pin_skip_title">Instellen pincode overslaan?</string>
     <string name="lock_screen_settings_title">Vergrendelscherm</string>
-    <string name="lock_screen_shortcuts_subtitle">"Wordt alleen van kracht bij gebruik van de thema's \"Klassiek\" of \"Grenzeloos\""</string>
+    <string name="lock_screen_shortcuts_subtitle">Werkt alleen bij gebruik van het thema \"Standaard\" of \"Grenzeloos\"</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Werkt alleen bij gebruik van het thema \"Standaard\"</string>
     <string name="lock_screen_shortcuts_title">Snelkoppelingen aanpassen</string>
     <string name="lock_screen_signature_summary">Dit bericht wordt op het vergrendelscherm weergegeven</string>
     <string name="lock_screen_signature_title">Gebruikersinfo vergrendelscherm</string>
@@ -6592,11 +6598,11 @@ Als dit recht niet wordt toegekend, beperkt het systeem hoelang de app dit soort
     <string name="low_light_display_behavior_summary_on">Aan / %1$s</string>
     <string name="low_storage_summary">Opslag is bijna vol. %1$s gebruikt - %2$s vrij</string>
     <string name="lyra_account_ap_summary">Sta tablets en computers in de buurt die zijn aangemeld bij uw Xiaomi Account toe om de hotspot op dit apparaat in te schakelen en er verbinding mee te maken</string>
-    <string name="lyra_account_ap_summary_v2">Tablets en computers in de buurt die zijn aangemeld bij hetzelfde account, kunnen rechtstreeks gebruikmaken van het netwerk van uw telefoon</string>
+    <string name="lyra_account_ap_summary_v2">Telefoons, tablets en computers in de buurt die op hetzelfde account zijn ingelogd, kunnen rechtstreeks gebruikmaken van het netwerk van dit apparaat</string>
     <string name="lyra_account_ap_title">Netwerk hulp</string>
     <string name="lyra_account_ap_title_v2">Gedeelde connectiviteit</string>
     <string name="lyra_auto_connect_summary">Schakel de hotspot automatisch in en verbind hiermee apparaten in de buurt die zijn aangemeld bij uw Xiaomi Account als ze geen verbinding hebben met het netwerk</string>
-    <string name="lyra_auto_connect_summary_v2">Tablets en computers in de buurt die zijn aangemeld bij hetzelfde account, gebruiken automatisch het netwerk van uw telefoon als er geen internet beschikbaar is.</string>
+    <string name="lyra_auto_connect_summary_v2">Telefoons, tablets en computers in de buurt die op hetzelfde account zijn ingelogd, maken automatisch gebruik van het netwerk van dit apparaat wanneer er geen internet beschikbaar is</string>
     <string name="lyra_auto_connect_title">Hotspot automatisch inschakelen</string>
     <string name="lyra_auto_connect_title_v2">Automatisch delen</string>
     <string name="m3_loading_indicator_content_description">Laden</string>
@@ -8446,7 +8452,7 @@ Lees en ga akkoord met %s voordat u deze service gebruikt."</string>
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">Toon icoontjes voor binnenkomende meldingen</string>
     <string name="peep_protection_v2_banner_summary">Probeer de functies voor het privacyscherm die exclusief voor dit apparaatmodel zijn</string>
-    <string name="peep_protection_v2_main_tile_label">Slim privacyscherm</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi-privacyscherm</string>
     <string name="performance_category">Prestatie</string>
     <string name="perm_toggle_description">Voor apps en services</string>
     <string name="permission_action_prompt">Vragen</string>
@@ -9417,9 +9423,9 @@ Alle apps in je gedeelte en hun gegevens worden ook definitief verwijderd uit de
     <string name="resetting_second_space_passwd">Wachtwoord voor Tweede ruimte resetten</string>
     <string name="resident_timezone_summary">Tweede klok</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (bespaart batterij)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (voegt helderheid toe)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (bespaart batterij)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (zorgt voor meer helderheid)</string>
     <string name="resolution_sub_title">Het systeem sluit mogelijk de apps die op de achtergrond worden uitgevoerd tijdens het wisselen van resolutie</string>
     <string name="resolver_settings_label">Sorteren</string>
     <string name="restore">Herstellen</string>
@@ -9646,7 +9652,7 @@ Alle apps in je gedeelte en hun gegevens worden ook definitief verwijderd uit de
     <string name="saturday_short">Za</string>
     <string name="saturday_shortest">Za</string>
     <string name="save">Opslaan</string>
-    <string name="save_battery_mode">Bespaar batterij met WQHD+</string>
+    <string name="save_battery_mode">2K Slimme stroombesparing</string>
     <string name="save_battery_mode_summary">Schakel de resolutie automatisch om stroom te besparen</string>
     <string name="save_device_name_progress_message">Opslaan…</string>
     <string name="saved_network">"Opgeslagen door '%1$s'"</string>
@@ -10075,8 +10081,9 @@ Zo zet je apps vast: \t
     <string name="search_status_bar_settings_toggle_collapse_after_clicked">Inklappen na aanraking;inklappen;verbergen</string>
     <string name="search_status_bar_settings_toggle_position">Positieschakelaar;Schakelaars;schakelaar;schakelaar wijzigen</string>
     <string name="search_storage_settings">Opslag;Geheugen</string>
-    <string name="search_subscreen_aod">Always-on display;AOD;rear display AOD</string>
-    <string name="search_subscreen_title">Rear display;rear screen;back screen</string>
+    <string name="search_subscreen_aod">Altijd-aan-display;AOD;Achterdisplay-AOD</string>
+    <string name="search_subscreen_personality">Achtergrond;Achterdisplay-achtergrond</string>
+    <string name="search_subscreen_title">Achterdisplay;achterscherm;achterscherm</string>
     <string name="search_sync_settings">Synchroniseren;Automatisch;Alleen via wifi</string>
     <string name="search_system_app_settings">Systeem-apps</string>
     <string name="search_system_personalize_title">"achtergronddiavoorstelling;morgengroeten;Achtergrondcarrousel;themastijl;thema's;thema instellingen;achtergrond vergrendelscherm;Startscherm achtergrond;transparante achtergronden;Startscherm en achtergronden;Xiaomi-achtergronden;achtergrond transparant;mijn achtergronden;online achtergronden;beltonen;telefoonbeltoon;tekstbeltoon;beltoon voor oproepen;beltooninstellingen;alarmbeltoon;scrollende achtergrond;achtergrond voor diavoorstelling;achtergronddiavoorstelling foto's;Achtergrondcarrousel-diavoorstelling;online thema's;oplaadgeluid;oplaadanimaties;vingerafdrukeffecten;vingerafdrukstijl;ontgrendelingsanimatie;thema;personaliseren;personalisatie;achtergrond;icoon;dynamische achtergrond;Vergrendelscherm-effecten;kleine pictogrammen;leesmodus;anime;officiële thema's;geselecteerde thema's;geselecteerde achtergronden;Mooi Maken;favoriete achtergronden;video-achtergrond;aangepaste beltoon;terugbeltoon;waarschuwingsgeluiden;meldingsgeluiden;tekstwaarschuwing;regenboogbatterij;populaire achtergronden;effenkleurige achtergronden;dynamisch Vergrendelscherm;oplaadeffecten;multifunctionele Vergrendelscherm;gyro;afgeronde pictogrammen;lineaire pictogrammen;muziek Vergrendelscherm;Startschermeffecten;dynamische pictogrammen;handgetekende pictogrammen;freestyle Startscherm;Vergrendelschermanimatie;opstartanimatie;transparant thema;diavoorstelling vergrendelscherm"</string>
@@ -10090,7 +10097,7 @@ Zo zet je apps vast: \t
     <string name="search_usb_tethering_button_text">USB-tethering;Tethering;USB</string>
     <string name="search_user_agreement">Servicevoorwaarden;Gebruikersovereenkomst</string>
     <string name="search_user_dict_settings_title">Persoonlijk woordenboek;Woordenboek</string>
-    <string name="search_user_guide">About rear display;user guide;tutorial</string>
+    <string name="search_user_guide">Over Achterdisplay;gebruikershandleiding;tutorial</string>
     <string name="search_vibrate_in_silent_title">Trillen indien gedempt;trillen;vibratie</string>
     <string name="search_vibrate_on_touch_title">Trillen inschakelen bij aanraken;trillen bij aanraken;trillen;vibratie</string>
     <string name="search_vibrate_when_ringing_title">Ook trillen voor oproepen;trillen;vibratie</string>
@@ -12606,7 +12613,7 @@ Druk op de plus om woorden toe te voegen."</string>
     <string name="user_grant_admin_button">Beheerder maken</string>
     <string name="user_grant_admin_message">Beheerders hebben speciale rechten die andere gebruikers niet hebben. Een beheerder kan alle gebruikers beheren, dit apparaat updaten of resetten, instellingen wijzigen, alle geïnstalleerde apps bekijken en beheerdersrechten toekennen of intrekken voor anderen.</string>
     <string name="user_grant_admin_title">Deze gebruiker beheerder maken?</string>
-    <string name="user_guide">About rear display</string>
+    <string name="user_guide">Over achterdisplay</string>
     <string name="user_image_photo_selector">Foto selecteren</string>
     <string name="user_info_settings_title">Gebruikersgegevens</string>
     <string name="user_installed_services_category_title">Gedownloade apps</string>
@@ -12882,7 +12889,7 @@ Tijdens een audiogesprek kun je internet niet gebruiken en werken bepaalde apps 
     <string name="wait_for_debugger_summary">Gedebugde app wacht op koppelen van foutopsporings­programma vóór uitvoering</string>
     <string name="wake_suppression_summary">Uw apparaat reageert sneller op onbedoelde aanraking, maar reageert ook op de meeste bewegingen langs de randen</string>
     <string name="wake_suppression_title">Klein gebied</string>
-    <string name="wakeup_and_sleep_settings_category_name">Vergrendelscherm instellingen</string>
+    <string name="wakeup_and_sleep_settings_category_name">Scherm activeren of uitschakelen</string>
     <string name="wakeup_for_keyguard_notification_title">Vergrendelscherm wekken voor meldingen</string>
     <string name="wallet_header_title">Portemonnee en betalingen</string>
     <string name="wallet_reset">U kunt uw Mi Pay bankpassen, transportkaarten en sleutelkaarten alleen in Mi Wallet verwijderen. Mi Wallet nu openen?</string>

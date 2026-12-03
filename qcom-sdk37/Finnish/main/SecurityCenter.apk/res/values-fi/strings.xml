@@ -217,7 +217,7 @@
     <string name="anti_peeping_notification_channel_name">Tunnista toisen henkilön katse</string>
     <string name="anti_peeping_notification_got_it">Selvä</string>
     <string name="anti_peeping_notification_protect_content">Muistutuksia ei enää lähetetä</string>
-    <string name="anti_peeping_notification_title">Suojaa yksityisyyttäsi</string>
+    <string name="anti_peeping_notification_title">Tietosuojailmoitus</string>
     <string name="anti_peeping_privacy_auto_close_des">Tämä toiminto saattaa hieman lisätä virrankulutusta ja poistuu käytöstä, kun Virransäästö on päällä.</string>
     <string name="anti_peeping_privacy_auto_close_title">Poistuu käytöstä automaattisesti, kun Virransäästö on päällä</string>
     <string name="anti_peeping_privacy_statement_des">"Kun olet ottanut tämän ominaisuuden käyttöön, laite tarkistaa etukameran avulla, katsooko joku muu kuin sinä näyttöäsi, kun valitut sovellukset näkyvät koko näytössä. Jos se havaitaan, saat tietosuojamuistutuksen.
@@ -3463,7 +3463,7 @@ Voit poistaa \"Säädä tiedonkäyttötilastot automaattisesti\" -asetuksen käy
     <string name="net_free_booster_new_user_tip">Hanki ilmainen pelin tehostin ja osallistu voittaaksesi Xiaomi-puhelimen!</string>
     <string name="net_free_booster_new_user_title">Uuden käyttäjän lahja</string>
     <string name="net_overdue">Istunto päättyi</string>
-    <string name="network_assistant_privacy">Seurataksemme sovelluskohtaista tiedonsiirtoa keräämme tietoja, kuten pakettien nimet, WLAN- ja mobiilidatan käyttö, huippu- ja huipun ulkopuolinen datankäyttö sekä kun WLAN ja mobiilidata ovat päällä. Nämä tiedot tallennetaan paikallisesti laitteellesi.</string>
+    <string name="network_assistant_privacy"><Data>Datan käyttö -toiminnolla voit hallita mobiilidatan käyttöäsi, korjata datankäyttötietoja, ostaa lisää dataa ja tarkastella datankäytön sijoituksia. Sovellus tarvitsee verkkoyhteyden ja sijainnin käyttöluvan voidakseen tarjota palveluja, kuten mobiilidatan, saldon, SIM-korttien ja jäsenyyksien ostamisen.&lt;br/>Lue ja hyväksy &lt;a href=%1$s>Tietoturva-sovelluksen tietosuojakäytäntö&lt;/a>.</Data></string>
     <string name="network_assistant_privacy_title">Lähetä sovelluksen ja verkon käyttö- ja diagnostiikkatiedot</string>
     <string name="network_blocked_connected_open_wifi">Yhdistetty julkiseen verkkoon</string>
     <string name="network_blocked_notification_summary">Testaa verkkoa</string>
@@ -4165,6 +4165,7 @@ ultravirransäästö"</string>
     <string name="peep_protection_v2_category_suggest">Suositeltu</string>
     <string name="peep_protection_v2_category_tip_dismiss">Ei kiitos</string>
     <string name="peep_protection_v2_category_tip_message">Anna Xiaomi Hyper XiaoAi -avustajan auttaa sinua luomaan yksilöllisiä sovellusryhmiä. Voit esimerkiksi lisätä Gallerian, Salasanat ja Muistiinpanot \"Subway\"-nimiseen yksityisyysnäyttöryhmään. Voit myös kertoa Xiaomi Hyper XiaoAi -avustajalle, miten haluat sovelluksesi ryhmiteltävän, ja lisätä muita älykkäitä aktivointisääntöjä.</string>
+    <string name="peep_protection_v2_category_tip_message_v2">Anna Xiaomi Hyper XiaoAi -avustajan auttaa sinua luomaan yksilöllisiä sovellusryhmiä. Voit esimerkiksi lisätä Gallerian, Salasanat ja Muistiinpanot \"Työ\"-nimiseen yksityisyysnäyttöryhmään. Voit myös kertoa Xiaomi Hyper XiaoAi -avustajalle, miten haluat sovelluksesi ryhmiteltävän, ja lisätä muita älykkäitä aktivointisääntöjä.</string>
     <string name="peep_protection_v2_category_tip_prompt">Luo yksityisyysnäytön sovellusryhmä. Lisää %1$s tähän ryhmään, anna sille nimi \"Yksityinen\" ja ota yksityisyysnäyttö käyttöön näissä sovelluksissa.</string>
     <string name="peep_protection_v2_category_tip_title">Luo oma ryhmäsi</string>
     <string name="peep_protection_v2_color_inversion_closed_msg">Tämä ominaisuus ei toimi käänteisten värien kanssa. Xiaomi-yksityisyysnäyttö ei ole käytössä.</string>
@@ -4280,6 +4281,7 @@ Sivukatselun näkyvyyden vähentämisen lisäksi järjestelmä voi ilmoittaa, jo
     <string name="peep_protection_v2_peep_island_action_dismiss_v2">Ohita</string>
     <string name="peep_protection_v2_peep_island_subtitle_v2">Muistutuksia ei enää lähetetä</string>
     <string name="peep_protection_v2_privacy_statement">Tämä ominaisuus käyttää kasvotietoja katseen tunnistamiseen. Kaikki tiedot käsitellään laitteellasi, eikä niitä jaeta.</string>
+    <string name="peep_protection_v2_recommend_skip">Ei nyt</string>
     <string name="peep_protection_v2_recommend_title">Suositellut sovellukset</string>
     <string name="peep_protection_v2_search_app">Sovellusten yksityisyysnäyttö;yksityisyysnäyttö sovelluksille;Valitut sovellukset</string>
     <string name="peep_protection_v2_search_empty_hint">Hakutulokset näkyvät tässä</string>
@@ -4304,8 +4306,10 @@ Sivukatselun näkyvyyden vähentämisen lisäksi järjestelmä voi ilmoittaa, jo
     <string name="peep_protection_v2_smart_enable_no_strategy_hint_v2">Sääntöjä ei vielä ole. Voit luoda sijaintiin perustuvia älykkäitä aktivointisääntöjä (click)Xiaomi Hyper XiaoAi(/click) -avustajassa.</string>
     <string name="peep_protection_v2_smart_enable_page_desc">(click)Xiaomi Hyper XiaoAi(/click) -avustajassa voit määrittää sijaintiin perustuvia älykkäitä sääntöjä, kuten koko näytön tietosuojan automaattisen käyttöönoton, kun olet metrossa. Kun saavut tiettyyn sijaintiin, yksityisyysnäyttö kytkeytyy päälle asettamasi säännön perusteella.</string>
     <string name="peep_protection_v2_smart_enable_page_desc_v2">(click)Xiaomi Hyper XiaoAi(/click) -avustajan Pro-tilassa voit asettaa sijaintiin perustuvia älykkäitä aktivointisääntöjä, kuten \"Ota koko näytön tietosuoja käyttöön automaattisesti, kun olen metrossa\". Kun saavut määritettyyn sijaintiin, yksityisyysnäyttö otetaan käyttöön automaattisesti asettamiesi sääntöjen mukaisesti.</string>
+    <string name="peep_protection_v2_smart_enable_page_desc_v4">(click)Xiaomi Hyper XiaoAi(/click) -avustajan Pro-tilassa voit asettaa sijaintiin perustuvia älykkäitä aktivointisääntöjä, kuten \"Ota koko näytön tietosuoja käyttöön automaattisesti, kun menen töihin\". Kun saavut määritettyyn sijaintiin, yksityisyysnäyttö otetaan käyttöön automaattisesti asettamiesi sääntöjen mukaisesti.</string>
     <string name="peep_protection_v2_smart_enable_prompt">Auta minua luomaan yksityisyysnäytön sääntö: Käytän puhelintani usein metrossa ja kahviloissa. Luo sääntöjä näitä tilanteita varten ja ota yksityisyysnäyttö automaattisesti käyttöön sosiaalisissa verkostoissa ja rahoitusryhmissä, kun saavun näihin paikkoihin.</string>
     <string name="peep_protection_v2_smart_enable_prompt_copied">Kopioitu onnistuneesti</string>
+    <string name="peep_protection_v2_smart_enable_prompt_v2">Auta minua luomaan yksityisyysnäytön sääntö: Aina kun olen alle %d metrin päässä toimistosta, ota yksityisyysnäyttö käyttöön sosiaalisten verkostojen ryhmälle ja poista se käytöstä, kun poistun alueelta. Luo myös sovellusryhmä nimeltä \"Kategorianäyttö\" ja lisää siihen Galleria ja Viestit. Kun olen kahvilassa, ota yksityisyysnäyttö käyttöön tälle ryhmälle ja poista se käytöstä, kun lähden kahvilasta.</string>
     <string name="peep_protection_v2_smart_enable_sio_unavailable">Salli käyttö, jotta voit käyttää tätä ominaisuutta</string>
     <string name="peep_protection_v2_smart_enable_switch_desc">Tunnista tilanteet ja kytke yksityisyysnäyttö päälle tai pois päältä automaattisesti</string>
     <string name="peep_protection_v2_smart_enable_wifi_tip">Pidä Wi-Fi päällä, jotta älykkäät säännöt käynnistyvät tarkemmin. Joitakin paikkoja ei ehkä tunnisteta tai ne saatetaan tunnistaa viiveellä, kun Wi-Fi ei ole päällä.</string>
@@ -4500,6 +4504,7 @@ Sivukatselun näkyvyyden vähentämisen lisäksi järjestelmä voi ilmoittaa, jo
     <string name="permission_instruction_write_contacts">Tämän luvan avulla sovellukset voivat lisätä, poistaa ja muokata yhteystietoja.</string>
     <string name="permission_instruction_write_settings">Tämän luvan avulla sovellukset voivat muokata järjestelmäasetuksia. Haitalliset sovellukset voivat käyttää tätä käyttöoikeusasetusta järjestelmäasetuksissasi ja vaikuttaa laitteesi normaaliin käyttöön.</string>
     <string name="permission_legacy_storage">Käytä valokuvia, videoita, ääntä ja tiedostoja</string>
+    <string name="permission_modify_selected_media">Hallitse sallittua sisältöä</string>
     <string name="permission_oaid_desc">Saako %1$s seurata toimintaasi muissa sovelluksissa ja verkkosivustoilla?</string>
     <string name="permission_only_opening_screen">Rajoita käyttöä sovelluksen käynnistyksen aikana</string>
     <string name="permission_permission_control_closed_desc_dialog_msg">Sovellukset eivät kysy lupaasi ennen yhteystietojen lukemista, puheluhistorian katsomista, järjestelmän asetuksien muuttamista tai pääsyä kameraan ja muihin laitteen resursseihin. Voit ottaa tämän toiminnon käyttöön Käyttöoikeudet-asetuksista.</string>

@@ -2960,6 +2960,7 @@ Panelu výkonu čipu"</string>
     <string name="color_led_summary">Funkce není dostupná v režimu Nerušit</string>
     <string name="color_led_title">Světelná kontrolka</string>
     <string name="color_magenta">Purpurová</string>
+    <string name="color_mixed">Smísení</string>
     <string name="color_mixed_light">Smíšená barva %d</string>
     <string name="color_mode_all_apps">Všechny aplikace</string>
     <string name="color_mode_option_automatic">Adaptivní</string>
@@ -4348,6 +4349,7 @@ Restartujte zařízení a zkuste to znovu."</string>
     <string name="evening">Odpoledne</string>
     <string name="every_day">Každý den</string>
     <string name="ex_func_find_device">Zabezpečení - Najít zařízení</string>
+    <string name="ex_func_light_app_title">Karty aplikací pro zadní displej</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Dnes již nelze upravovat</string>
     <string name="exceptional_case">Výjimky</string>
     <string name="expand_button_title">Rozšířená nastavení</string>
@@ -4764,6 +4766,7 @@ Další informace vám sdělí poskytovatel úvěru."</string>
     <string name="floating_window_switch_label_disable">Vypnout plovoucí okna</string>
     <string name="fluency_mode">Animace systému</string>
     <string name="fluency_mode_confirm_and_reboot">Restartovat nyní</string>
+    <string name="fmt_calendar_date_picker_header_date">d.M.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5051,6 +5054,8 @@ Když zapnete automatické zálohování, data zařízení a aplikací se budou 
     <string name="gesture_button_next">Další</string>
     <string name="gesture_button_restart">Restartovat</string>
     <string name="gesture_button_skip">Přeskočit</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Funguje pouze v případě, že je Domovská obrazovka nastavena na možnost „Klasická“ nebo „S nabídkou aplikací“</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Dvojitým klepnutím na prázdné místo na Domovské obrazovce vypnete obrazovku</string>
     <string name="gesture_function_dialog_message">%1$s je využito pro %2$s. Nahradit gestem \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Probudit dvojitým poklepáním na zamykací obrazovku</string>
     <string name="gesture_lockcreen_sleep_title">Dvojitým poklepáním na zamykací obrazovku uspat</string>
@@ -5081,8 +5086,8 @@ Když zapnete automatické zálohování, data zařízení a aplikací se budou 
     <string name="gesture_title_recent_apps">Zobrazit nedávné aplikace</string>
     <string name="gesture_title_switch_apps">Přepnout aplikace</string>
     <string name="gesture_to_split_screen">Gesta</string>
-    <string name="gesture_wakeup_summary">Dvojitým klepnutím můžete vypnout obrazovku pouze při použití motivu \"Klasický\" nebo \"Nekonečno\"</string>
-    <string name="gesture_wakeup_summary_2">Dvojitým klepnutím můžete vypnout obrazovku pouze při použití motivu \"Klasický\"</string>
+    <string name="gesture_wakeup_summary">Projeví se pouze při použití motivu „Výchozí“ nebo „Nekonečno“</string>
+    <string name="gesture_wakeup_summary_2">Projeví se pouze při použití motivu „Výchozí“</string>
     <string name="gesture_wakeup_title">Dvojitým klepnutím probudit nebo uspat displej, když je zařízení uzamknuto</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6264,7 +6269,7 @@ V případě ztráty zařízení může toto dodatečné ověření stále zabr�
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Po zadání správného PINu o délce minimálně 6 číslic odemykat automaticky. Tato možnost je o něco méně bezpečná než potvrzení klepnutím na Enter.</string>
     <string name="lock_screen_auto_pin_confirm_title">Automatické potvrzování odemknutí</string>
-    <string name="lock_screen_display_category_name">Zamykací obrazovka</string>
+    <string name="lock_screen_display_category_name">Přizpůsobit Zamykací obrazovku</string>
     <string name="lock_screen_fingerprint_style">Možnosti Zamykací obrazovky</string>
     <string name="lock_screen_intro_skip_dialog_text">Nebudou zapnuty funkce ochrany zařízení. Pokud telefon ztratíte nebo vám jej někdo ukradne, nebudete lidem moci zabránit v jeho používání.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">Nebudou zapnuty funkce ochrany zařízení. V případě ztráty, odcizení nebo resetování telefonu nebudete moci ostatním zabránit v jeho používání.</string>
@@ -6343,7 +6348,8 @@ PIN chrání telefon v případě ztráty nebo odcizení."</string>
     <string name="lock_screen_pin_skip_message">PIN chrání telefon v případě ztráty nebo odcizení</string>
     <string name="lock_screen_pin_skip_title">Přeskočit nastavení kódu PIN?</string>
     <string name="lock_screen_settings_title">Zamykací obrazovka</string>
-    <string name="lock_screen_shortcuts_subtitle">Projeví se pouze při použití motivu „Klasický“ nebo „Nekonečno“</string>
+    <string name="lock_screen_shortcuts_subtitle">Projeví se pouze při použití motivu „Výchozí“ nebo „Nekonečno“</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Projeví se pouze při použití motivu „Výchozí“</string>
     <string name="lock_screen_shortcuts_title">Přizpůsobit zástupce</string>
     <string name="lock_screen_signature_summary">Tato zpráva bude zobrazena na Zamykací obrazovce</string>
     <string name="lock_screen_signature_title">Informace o vlastníkovi na Zamyk. obrazovce</string>
@@ -6592,11 +6598,11 @@ Pokud oprávnění neudělíte, systém omezí, jak dlouho může aplikace prov�
     <string name="low_light_display_behavior_summary_on">Zapnuto / %1$s</string>
     <string name="low_storage_summary">Málo místa. Využito: %1$s – volné: %2$s</string>
     <string name="lyra_account_ap_summary">Povolit okolním tabletům a počítačům přihlášeným k vašemu Xiaomi účtu zapnout hotspot na tomto zařízení a připojit se k němu</string>
-    <string name="lyra_account_ap_summary_v2">Tablety a počítače v okolí přihlášené ke stejnému účtu mohou přímo využívat síť vašeho telefonu</string>
+    <string name="lyra_account_ap_summary_v2">Telefony, tablety a počítače v okolí přihlášené ke stejnému účtu mohou přímo využívat síť tohoto zařízení</string>
     <string name="lyra_account_ap_title">Síťový asistent</string>
     <string name="lyra_account_ap_title_v2">Sdílená konektivita</string>
     <string name="lyra_auto_connect_summary">Zapínat hotspot automaticky a připojit k němu okolní zařízení přihlášená k vašemu Xiaomi účtu, pokud nejsou připojená k síti</string>
-    <string name="lyra_auto_connect_summary_v2">Tablety a počítače v okolí přihlášené ke stejnému účtu automaticky použijí síť vašeho telefonu, pokud není k dispozici připojení k internetu</string>
+    <string name="lyra_auto_connect_summary_v2">Telefony, tablety a počítače v okolí přihlášené ke stejnému účtu automaticky použijí síť tohoto zařízení, pokud není k dispozici připojení k internetu</string>
     <string name="lyra_auto_connect_title">Zapínat hotspot automaticky</string>
     <string name="lyra_auto_connect_title_v2">Sdílet automaticky</string>
     <string name="m3_loading_indicator_content_description">Načítání</string>
@@ -8446,7 +8452,7 @@ Před použitím této služby si přečtěte a souhlaste se %s."</string>
     <string name="peak_refresh_rate_title">Plynulý obraz</string>
     <string name="peek_notification_icon_title">Zobrazit ikony pro nová oznámení</string>
     <string name="peep_protection_v2_banner_summary">Vyzkoušejte funkce soukromého displeje vyhrazené pro tento model zařízení</string>
-    <string name="peep_protection_v2_main_tile_label">Chytrý soukromý displej</string>
+    <string name="peep_protection_v2_main_tile_label">Soukromý displej Xiaomi</string>
     <string name="performance_category">Výkon</string>
     <string name="perm_toggle_description">Aplikace a služby</string>
     <string name="permission_action_prompt">Zeptat se</string>
@@ -9417,9 +9423,9 @@ Z "<b>interního úložiště</b> telefonu budou také trvale vymazány všechn
     <string name="resetting_second_space_passwd">Resetování hesla Druhého prostoru</string>
     <string name="resident_timezone_summary">Druhé hodiny</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (šetří baterii)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (zvýší jasnost)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (šetří baterii)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (přidává zřetelnost)</string>
     <string name="resolution_sub_title">Při změně rozlišení může systém zavřít aplikace, které běží na pozadí</string>
     <string name="resolver_settings_label">Seřadit</string>
     <string name="restore">Obnovit</string>
@@ -9646,7 +9652,7 @@ Z "<b>interního úložiště</b> telefonu budou také trvale vymazány všechn
     <string name="saturday_short">Sob</string>
     <string name="saturday_shortest">Sob</string>
     <string name="save">Uložit</string>
-    <string name="save_battery_mode">Šetřete baterii s WQHD+</string>
+    <string name="save_battery_mode">2K chytrá úspora energie</string>
     <string name="save_battery_mode_summary">Pro úsporu baterie autom. změnit rozlišení obrazovky</string>
     <string name="save_device_name_progress_message">Ukládání…</string>
     <string name="saved_network">Uložil(a): %1$s</string>
@@ -10075,7 +10081,8 @@ Použití připnutí aplikace: \t
     <string name="search_status_bar_settings_toggle_collapse_after_clicked">Sbalit po dotyku;sbalit;skrýt</string>
     <string name="search_status_bar_settings_toggle_position">Pozice přepínačů;přepínač;přepínače;změnit přepínače</string>
     <string name="search_storage_settings">Úložiště;paměť</string>
-    <string name="search_subscreen_aod">Aktivní displej;AOD;zadní aktivní displej</string>
+    <string name="search_subscreen_aod">Aktivní displej;AOD;zadní Aktivní displej</string>
+    <string name="search_subscreen_personality">Tapeta;tapeta pro zadní displej</string>
     <string name="search_subscreen_title">Zadní displej;zadní obrazovka;obrazovka vzadu</string>
     <string name="search_sync_settings">Synch.;Auto;Pouze Wi-Fi</string>
     <string name="search_system_app_settings">Systémové aplikace</string>
@@ -12890,7 +12897,7 @@ Během hlasového hovoru nemůžete používat internet a některé aplikace ne
     <string name="wait_for_debugger_summary">Aplikace čeká na připojení ladicího programu</string>
     <string name="wake_suppression_summary">Vaše zařízení bude více citlivé na nechtěná klepnutí a dotyk displeje. Většina dotykových gest v okolí okrajů displeje bude dostupná.</string>
     <string name="wake_suppression_title">Malá oblast</string>
-    <string name="wakeup_and_sleep_settings_category_name">Nastavení Zamykací obrazovky</string>
+    <string name="wakeup_and_sleep_settings_category_name">Probudit nebo vypnout obrazovku</string>
     <string name="wakeup_for_keyguard_notification_title">Rozsvítit Zamykací obrazovku při novém oznámení</string>
     <string name="wallet_header_title">Peněženka a platby</string>
     <string name="wallet_reset">Karty Mi Plateb, transportní karty a přístupové karty můžete odebrat pouze v Mi Peněžence. Otevřít Mi Peněženku nyní?</string>

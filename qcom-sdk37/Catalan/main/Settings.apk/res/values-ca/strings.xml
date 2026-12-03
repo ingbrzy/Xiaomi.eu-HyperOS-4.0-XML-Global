@@ -2960,6 +2960,7 @@ tauler de rendiment del xip"</string>
     <string name="color_led_summary">No funciona en Mode no molesteu</string>
     <string name="color_led_title">Llum LED</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Barreja</string>
     <string name="color_mixed_light">Color mixt %d</string>
     <string name="color_mode_all_apps">Totes les aplicacions</string>
     <string name="color_mode_option_automatic">Adaptatius</string>
@@ -3678,6 +3679,7 @@ Aquesta configuració afecta a tots els usuaris del telèfon."</string>
     <string name="device_display_layout_title">Funcions especials</string>
     <string name="device_edit_title">Reanomena dispositiu</string>
     <string name="device_feedback">Envia suggeriments sobre el dispositiu</string>
+    <string name="device_finders_subpage_title">Protecció de dispositiu perdut</string>
     <string name="device_id">ID del dispositiu per a recomanacions personalitzades</string>
     <string name="device_ime_keyboard_fold">Teclats per a dispositius plegables</string>
     <string name="device_ime_keyboard_pad">Teclats per a tauletes</string>
@@ -4347,6 +4349,7 @@ Reinicia el dispositiu i torna-ho a provar."</string>
     <string name="evening">Tarda</string>
     <string name="every_day">Cada dia</string>
     <string name="ex_func_find_device">Seguretat - Troba dispositiu</string>
+    <string name="ex_func_light_app_title">"Targetes d'aplicació per a la pantalla posterior"</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Avui no es pot editar més</string>
     <string name="exceptional_case">Excepcions</string>
     <string name="expand_button_title">Opcions avançades</string>
@@ -4763,6 +4766,7 @@ Per obtenir més informació, contacta amb l'entitat de crèdit."</string>
     <string name="floating_window_switch_label_disable">Desactiva les finestres flotants</string>
     <string name="fluency_mode">Animacions del sistema</string>
     <string name="fluency_mode_confirm_and_reboot">Reinicia ara</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5050,6 +5054,8 @@ Quan activis les còpies de seguretat automàtiques, les dades dels dispositius 
     <string name="gesture_button_next">Següent</string>
     <string name="gesture_button_restart">Reinicia</string>
     <string name="gesture_button_skip">Omet</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">"Només funciona quan la Pantalla d'inici està configurada en mode \"Clàssic\" o \"Amb el Calaix d'aplicacions\""</string>
+    <string name="gesture_double_tap_desktop_sleep_title">"Toqueu dues vegades un punt buit de la Pantalla d'inici per apagar la pantalla"</string>
     <string name="gesture_function_dialog_message">%1$s és utilitzat per a \"%2$s\". Voleu reemplaçar-la amb \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Toqueu dues vegades la Pantalla de bloqueig per activar</string>
     <string name="gesture_lockcreen_sleep_title">Toqueu dues vegades la Pantalla de bloqueig per suspendre</string>
@@ -5080,8 +5086,8 @@ Quan activis les còpies de seguretat automàtiques, les dades dels dispositius 
     <string name="gesture_title_recent_apps">Mostra les aplicacions recents</string>
     <string name="gesture_title_switch_apps">"Canvia d'aplicació"</string>
     <string name="gesture_to_split_screen">Gestos</string>
-    <string name="gesture_wakeup_summary">Podeu fer doble clic per apagar la pantalla només quan feu servir el tema \"Clàssic\" o \"Sense límits\".</string>
-    <string name="gesture_wakeup_summary_2">Podeu fer doble clic per apagar la pantalla només quan feu servir el tema \"Clàssic\".</string>
+    <string name="gesture_wakeup_summary">"Només té efecte quan s'utilitza el tema \"Per defecte\" o \"Il·limitat\""</string>
+    <string name="gesture_wakeup_summary_2">"Només té efecte quan s'utilitza el tema \"Per defecte\""</string>
     <string name="gesture_wakeup_title">Feu doble toc per activar o apagar la pantalla quan el dispositiu està bloquejat</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6263,7 +6269,7 @@ Si perdeu el dispositiu, aquesta comprovació addicional encara pot ajudar a evi
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Desbloqueja automàticament en introduir un PIN correcte de 6 dígits o més. Aquesta opció és una mica menys segura que tocar Retorn per confirmar.</string>
     <string name="lock_screen_auto_pin_confirm_title">Desbloqueig amb confirmació automàtica</string>
-    <string name="lock_screen_display_category_name">Pantalla de bloqueig</string>
+    <string name="lock_screen_display_category_name">Personalitza la Pantalla de bloqueig</string>
     <string name="lock_screen_fingerprint_style">Opcions de pantalla de desbloqueig</string>
     <string name="lock_screen_intro_skip_dialog_text">"Les funcions de protecció del dispositiu no s'activaran. Si perds el telèfon o te'l roben, no podràs evitar que altres persones l'utilitzin."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">"Les funcions de protecció del dispositiu no s'activaran. Si perds el telèfon, te'l roben o se'n restableixen les dades de fàbrica, no podràs evitar que altres persones l'utilitzin."</string>
@@ -6342,7 +6348,8 @@ El PIN protegeix el telèfon si es perd o te'l roben."</string>
     <string name="lock_screen_pin_skip_message">"El PIN protegeix el telèfon si es perd o te'l roben"</string>
     <string name="lock_screen_pin_skip_title">No vols configurar el PIN?</string>
     <string name="lock_screen_settings_title">Pantalla de bloqueig</string>
-    <string name="lock_screen_shortcuts_subtitle">"Només té efecte quan s'utilitza el tema \"Clàssic\" o \"Il·limitat\"."</string>
+    <string name="lock_screen_shortcuts_subtitle">"Només té efecte quan s'utilitza el tema \"Per defecte\" o \"Il·limitat\""</string>
+    <string name="lock_screen_shortcuts_subtitle_2">"Només té efecte quan s'utilitza el tema \"Per defecte\""</string>
     <string name="lock_screen_shortcuts_title">Personalitzeu les dreceres</string>
     <string name="lock_screen_signature_summary">Aquest missatge es mostrarà a la pantalla de bloqueig</string>
     <string name="lock_screen_signature_title">Bloqueja la informació del propietari de la pantalla</string>
@@ -6591,11 +6598,11 @@ Si aquest permís es rebutja, el sistema limitarà el temps que pot dedicar l'ap
     <string name="low_light_display_behavior_summary_on">Activat / %1$s</string>
     <string name="low_storage_summary">Queda poc espai: %1$s utilitzat; %2$s lliures</string>
     <string name="lyra_account_ap_summary">"Permeteu que les tauletes i els ordinadors propers amb la sessió iniciada al vostre Compte Xiaomi activin el punt d'accés en aquest dispositiu i s'hi connectin"</string>
-    <string name="lyra_account_ap_summary_v2">Les tauletes i els ordinadors propers que tinguin la sessió iniciada al mateix compte poden utilitzar directament la xarxa del vostre telèfon</string>
+    <string name="lyra_account_ap_summary_v2">"Els telèfons, les tauletes i els ordinadors propers que hagin iniciat sessió al mateix compte poden utilitzar directament la xarxa d'aquest dispositiu"</string>
     <string name="lyra_account_ap_title">Assistència a la xarxa</string>
     <string name="lyra_account_ap_title_v2">Connectivitat compartida</string>
     <string name="lyra_auto_connect_summary">"Activeu el punt d'accés automàticament i connecteu-hi els dispositius propers amb la sessió iniciada al vostre Compte Xiaomi si no estan connectats a la xarxa"</string>
-    <string name="lyra_auto_connect_summary_v2">Les tauletes i els ordinadors propers que tinguin la sessió iniciada al mateix compte utilitzaran automàticament la xarxa del vostre telèfon quan no hi hagi Internet disponible.</string>
+    <string name="lyra_auto_connect_summary_v2">"Els telèfons, les tauletes i els ordinadors propers que hagin iniciat sessió al mateix compte utilitzaran automàticament la xarxa d'aquest dispositiu quan no hi hagi connexió a Internet"</string>
     <string name="lyra_auto_connect_title">"Activa el punt d'accés automàticament"</string>
     <string name="lyra_auto_connect_title_v2">Comparteix automàticament</string>
     <string name="m3_loading_indicator_content_description">"S'està carregant"</string>
@@ -8445,7 +8452,7 @@ Llegiu i accepteu %s abans d'utilitzar aquest servei."</string>
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">Mostreu icones per a les notificacions entrants</string>
     <string name="peep_protection_v2_banner_summary">"Prova les funcions de pantalla de privadesa exclusives d'aquest model de dispositiu"</string>
-    <string name="peep_protection_v2_main_tile_label">Pantalla de privadesa intel·ligent</string>
+    <string name="peep_protection_v2_main_tile_label">Pantalla de privadesa de Xiaomi</string>
     <string name="performance_category">Rendiment</string>
     <string name="perm_toggle_description">Per a aplicacions i serveis</string>
     <string name="permission_action_prompt">Demana</string>
@@ -9416,9 +9423,9 @@ Totes les aplicacions de l'espai i les seves dades també se suprimiran permanen
     <string name="resetting_second_space_passwd">"S'està restablint la contrasenya del Segon espai"</string>
     <string name="resident_timezone_summary">Segon rellotge</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (estalvia bateria)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (afegeix claredat)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (estalvia bateria)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (afegeix claredat)</string>
     <string name="resolution_sub_title">El sistema pot tancar les aplicacions que s’executen en segon pla mentre canvia la resolució</string>
     <string name="resolver_settings_label">Ordena</string>
     <string name="restore">Restaura</string>
@@ -9643,7 +9650,7 @@ Totes les aplicacions de l'espai i les seves dades també se suprimiran permanen
     <string name="saturday_short">Ds</string>
     <string name="saturday_shortest">Ds</string>
     <string name="save">Desa</string>
-    <string name="save_battery_mode">Estalvieu la bateria amb WQHD +</string>
+    <string name="save_battery_mode">Estalvi energètic intel·ligent 2K</string>
     <string name="save_battery_mode_summary">Canvieu la resolució automàticament per estalviar energia</string>
     <string name="save_device_name_progress_message">"S'està desant…"</string>
     <string name="saved_network">Desada per %1$s</string>
@@ -10073,7 +10080,8 @@ Per utilitzar la fixació d'aplicacions: \t
     <string name="search_status_bar_settings_toggle_position">Posicions dels commutadors;Commutadors;commutador;canvi de commutador</string>
     <string name="search_storage_settings">Emmagatzematge;Memòria</string>
     <string name="search_subscreen_aod">Pantalla sempre encesa; AOD; AOD amb pantalla posterior</string>
-    <string name="search_subscreen_title">Pantalla posterior; monitor posterior; pantalla del darrera</string>
+    <string name="search_subscreen_personality">Fons de pantalla; fons de pantalla de la pantalla posterior</string>
+    <string name="search_subscreen_title">"Pantalla posterior; monitor posterior; pantalla d'endarrere"</string>
     <string name="search_sync_settings">Sincronització;Auto;Només per Wi-Fi</string>
     <string name="search_system_app_settings">Aplicacions del sistema</string>
     <string name="search_system_personalize_title">"presentació de diapositives de fons de pantalla;salutacions del matí;Tipus de fons de pantalla;estil de tema;temes;configuració del tema;fons de pantalla de la Pantalla de bloqueig;fons de pantalla de la Pantalla d'inici;fons de pantalla transparents;Pantalla d'inici i fons de pantalla;fons de pantalla de Xiaomi;fons de pantalla transparent;els meus fons de pantalla;fons de pantalla en línia;tons de trucada;to de trucada del telèfon;to de trucada de text;ton de trucada;configuració de to de trucada;tó de trucada d'alarma;fons de pantalla de desplaçament;fons de pantalla de presentació de diapositives;presentació de fotos fons de pantalla;presentació de diapositives del Tipus de fons de pantalla;temes en línia;so de càrrega;animacions de càrrega;efectes d'empremta;estil d'empremta;desbloqueja animació;tema; personalitza;personalització;fons de pantalla;icona;fons de pantalla dinàmic;efectes de Pantalla de bloqueig;icones petites;mode de lectura;anime;temes oficials;temes seleccionats;fons de pantalla seleccionats;embellir;fons de pantalla preferits;fons de pantalla de vídeo;to de trucada personalitzat; trucada;sons d'alerta;sons de notificació;alerta de text;bateria de l'arc de Sant Martí;fons de pantalla populars;fons de pantalla de color sòlid;Pantalla de bloqueig dinàmic;efectes de càrrega;Pantalla de bloqueig multifuncional;giroscopi;icones arrodonides;icones lineals;Pantalla de bloqueig de música; efectes de Pantalla d'inici;icones dinàmiques;icones dibuixades a mà;Pantalla d'inici d'estil lliure; animació de Pantalla de bloqueig;animació d'arrencada;tema transparent;presentació de diapositives Pantalla de bloqueig"</string>
@@ -12603,7 +12611,7 @@ Afegiu una paraula tocant el botó Afegeix (+)."</string>
     <string name="user_grant_admin_button">Converteix en administrador</string>
     <string name="user_grant_admin_message">"Els administradors tenen privilegis especials que altres usuaris no tenen. Un administrador pot gestionar tots els usuaris, actualitzar o restablir aquest dispositiu, modificar la configuració, veure totes les aplicacions instal·lades i concedir o revocar privilegis d'administrador a altres usuaris."</string>
     <string name="user_grant_admin_title">Vols convertir aquest usuari en administrador?</string>
-    <string name="user_guide">Sobre la pantalla posterior</string>
+    <string name="user_guide">Quant a la pantalla posterior</string>
     <string name="user_image_photo_selector">Selecciona una foto</string>
     <string name="user_info_settings_title">"Informació de l'usuari"</string>
     <string name="user_installed_services_category_title">Aplicacions baixades</string>
@@ -12879,7 +12887,7 @@ Durant una trucada de veu, no podràs utilitzar Internet i és possible que algu
     <string name="wait_for_debugger_summary">"L'aplicació depurada espera que es connecti el depurador abans d'executar-se"</string>
     <string name="wake_suppression_summary">El vostre dispositiu serà més sensible als tocs accidentals, però també reaccionarà a la majoria de controls de gestos a prop de les vores</string>
     <string name="wake_suppression_title">Àrea petita</string>
-    <string name="wakeup_and_sleep_settings_category_name">Configuració a la pantalla de bloqueig</string>
+    <string name="wakeup_and_sleep_settings_category_name">Encén o apaga la pantalla</string>
     <string name="wakeup_for_keyguard_notification_title">Activa la pantalla de bloqueig per rebre notificacions</string>
     <string name="wallet_header_title">Moneder i pagaments</string>
     <string name="wallet_reset">Només podeu retirar les targetes bancàries, les targetes de transport i les targetes clau de Mi Paga a Moneder Mi. Voleu obrir Moneder Mi ara?</string>

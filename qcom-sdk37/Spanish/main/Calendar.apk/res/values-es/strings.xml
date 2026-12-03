@@ -54,7 +54,7 @@
     <string name="account_manager_settings_sync_immediately">Sincronizar ahora</string>
     <string name="account_manager_tips">No se puede eliminar la cuenta. Puedes hacer esto en la aplicación correspondiente.</string>
     <string name="account_name_calendar">Calendario</string>
-    <string name="account_not_exist">Esta cuenta ya existe</string>
+    <string name="account_not_exist">Esta cuenta no existe</string>
     <string name="account_read_only">Los eventos asociados a esta cuenta son solo de lectura</string>
     <string name="account_read_only_birthday">Este evento es solo de visualización. Edítalo en Contactos.</string>
     <string name="action_bar_cancel">Cancelar</string>
@@ -71,7 +71,7 @@
     <string name="address">Dirección</string>
     <string name="afternoon">Tarde</string>
     <string name="agenda_month_empty_hint">No hay eventos programados hoy. Pulsa para crear uno.</string>
-    <string name="agenda_not_today_empty_hint">No hay eventos todavía. Pulsapara crear uno.</string>
+    <string name="agenda_not_today_empty_hint">No hay eventos todavía. Pulsa para crear uno.</string>
     <string name="agenda_tomorrow">MAÑANA, %1$s</string>
     <string name="agenda_view">Eventos</string>
     <string name="ai_card_amount">Importe del pago</string>
@@ -133,7 +133,7 @@
     <string name="calendar_data_sharing_instruction">Declaración sobre el intercambio de datos con terceros</string>
     <string name="calendar_date_picker_a11y_next_month">Cambiar al mes siguiente</string>
     <string name="calendar_date_picker_a11y_prev_month">Cambiar al mes anterior</string>
-    <string name="calendar_desc_withdraw_consent">Retirar el consentimiento a la Política de Privacidad de Mapa de Calendario</string>
+    <string name="calendar_desc_withdraw_consent">Retirar el consentimiento a la Política de Privacidad de Calendario</string>
     <string name="calendar_import_source">Fuente</string>
     <string name="calendar_privacy_policy">Política de Privacidad</string>
     <string name="calendar_privacy_related">Privacidad</string>
@@ -272,6 +272,10 @@
     <string name="edit_event_reminder_3_days_before">Y recordarme %d días antes</string>
     <string name="edit_event_reminder_summary">Ese día a las %1$s</string>
     <string name="edit_event_reminder_summary_3_days_before">%2$d días antes y ese día a las %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_am">%2$d días antes y esa mañana a las %1$s</string>
+    <string name="edit_event_reminder_summary_3_days_before_pm">%2$d días antes y esa tarde a las %1$s</string>
+    <string name="edit_event_reminder_summary_am">Esta mañana a las %1$s</string>
+    <string name="edit_event_reminder_summary_pm">Esta tarde a las %1$s</string>
     <string name="edit_event_reminder_text">El %1$s a las %2$s</string>
     <string name="edit_event_reminder_time">Hora del recordatorio</string>
     <string name="edit_event_reminder_with_another_day_text">El %1$s, %2$s a las %3$s</string>
@@ -334,11 +338,12 @@
     <string name="flight_detail_tips">Más servicios de vuelos: %1$s</string>
     <string name="flight_detail_tips_url">VariFlight</string>
     <string name="flight_disclaimer">Descargo de responsabilidades</string>
-    <string name="flight_disclaimer_content">La información y servicios del vuelo son proporcionados por VariFlight. Todas las responsabilidades relacionas son del tercero. Contacta con el servicio de atención al cliente de VariFlight si tienes alguna duda. La información del vuelo es proporcionada para únicamente para tu referencia. Consulta los anuncios de la compañía aerea para información más precisa y actualizada.</string>
+    <string name="flight_disclaimer_content">La información y servicios del vuelo son proporcionados por VariFlight. Todas las responsabilidades relacionadas son del tercero. Contacta con el servicio de atención al cliente de VariFlight si tienes alguna duda. La información del vuelo es proporcionada para únicamente para tu referencia. Consulta los anuncios de la compañía aerea para información más precisa y actualizada.</string>
     <string name="flight_disclaimer_dialog_ok">Entendido</string>
     <string name="flight_event_delete_successfully">Itinerario de vuelo eliminado con éxito</string>
     <string name="flight_seat_no">Asiento %1$s</string>
     <string name="flight_state">Estado del vuelo</string>
+    <string name="fmt_calendar_date_picker_header_date">dd/MM/yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -451,7 +456,7 @@
     <string name="item_num_selected">%1$d seleccionado</string>
     <string name="keyguard_multi_window_tip">No se puede mostrar esta página en la Pantalla dividida. En su lugar puedes volver a la versión de pantalla completa.</string>
     <string name="landscape_week_view">Agenda semanal en orientación apaisada</string>
-    <string name="latest_sync_time">Ultima sincronizacion: %1$s</string>
+    <string name="latest_sync_time">Última sincronización: %1$s</string>
     <string name="leave_for">Abrir</string>
     <string name="load_more_events">Ver eventos de %d</string>
     <string name="load_more_events_default">Ver eventos del próximo año</string>
@@ -632,7 +637,7 @@ Comprueba los ajustes de red e inténtalo de nuevo."</string>
     <string name="panel_title_end">Finalizar</string>
     <string name="panel_title_start">Comenzar</string>
     <string name="pasport_register_dialog_message">¿Crear una Cuenta Xiaomi a través de tu número de teléfono %s?</string>
-    <string name="pass_day">Aprobado</string>
+    <string name="pass_day">Pasado</string>
     <string name="passenger">Pasajero</string>
     <string name="passport_access_denied">Acceso denegado</string>
     <string name="passport_account_crop_user_avatar">Recortar foto</string>
@@ -1112,7 +1117,7 @@ Para ofrecerte una mejor experiencia, ahora puedes seleccionar una ubicación al
     <string name="train_event_arrive_station_saved">Destino guardado con éxito</string>
     <string name="train_event_choose_arrive_station">Seleccionar destino</string>
     <string name="train_event_delete_successfully">Itinerario de tren eliminado con éxito</string>
-    <string name="train_event_disclaimer">Descargo de responsabilidades: Toda la información de trenes y servicios es proporcionada por la compañía ferrioviaria. Puedes contactar con el servicio de atención al cliente de la compañía si tienes alguna pregunta. La información del tren es dada solo para tu referencia. Visita la página web oficial de la compañía ferrioviaria para ver las últimas actualizaciones y ajustes.</string>
+    <string name="train_event_disclaimer">Descargo de responsabilidades: Toda la información de trenes y servicios es proporcionada por la compañía ferroviaria. Puedes contactar con el servicio de atención al cliente de la compañía si tienes alguna pregunta. La información del tren es dada solo para tu referencia. Visita la página web oficial de la compañía ferroviaria para ver las últimas actualizaciones y ajustes.</string>
     <string name="train_event_error_toast">No se pudo cargar la información</string>
     <string name="train_event_error_train_info">No se pudo verificar el ticket</string>
     <string name="train_event_more_info">Horario, Wi-Fi, etc.</string>
@@ -1177,7 +1182,7 @@ Para ofrecerte una mejor experiencia, ahora puedes seleccionar una ubicación al
     <string name="wednesday_shortest">Mié</string>
     <string name="weekly">Semanalmente (cada %s)</string>
     <string name="weekly_plain">Semanalmente</string>
-    <string name="when_label">Cuando</string>
+    <string name="when_label">Cuándo</string>
     <string name="widget_edit_background">Segundo plano</string>
     <string name="widget_edit_lunar_text">Calendario chino tradicional</string>
     <string name="widget_edit_no_subscribe_info">Esta información se mostrará cuando no tengas eventos</string>

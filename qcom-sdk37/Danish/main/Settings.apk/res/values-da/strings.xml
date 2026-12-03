@@ -2960,6 +2960,7 @@ Dashboard for chip-ydeevne"</string>
     <string name="color_led_summary">Virker ikke i DND-tilstand</string>
     <string name="color_led_title">LED-lys</string>
     <string name="color_magenta">Lyslilla</string>
+    <string name="color_mixed">Bland</string>
     <string name="color_mixed_light">Blandet farve %d</string>
     <string name="color_mode_all_apps">Alle apps</string>
     <string name="color_mode_option_automatic">Adaptiv</string>
@@ -3678,6 +3679,7 @@ Denne indstilling påvirker alle brugere af denne enhed."</string>
     <string name="device_display_layout_title">Specielle funktioner</string>
     <string name="device_edit_title">Omdøb enhed</string>
     <string name="device_feedback">Send feedback om denne enhed</string>
+    <string name="device_finders_subpage_title">Beskyttelse af mistet enhed</string>
     <string name="device_id">Enheds-ID til personlige anbefalinger</string>
     <string name="device_ime_keyboard_fold">Tastaturer til foldbare enheder</string>
     <string name="device_ime_keyboard_pad">Tastaturer til tablets</string>
@@ -4347,6 +4349,7 @@ Genstart din enhed, og prøv igen."</string>
     <string name="evening">Eftermiddag</string>
     <string name="every_day">Hver dag</string>
     <string name="ex_func_find_device">Sikkerhed - Find enhed</string>
+    <string name="ex_func_light_app_title">Appkort til bagskærm</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Kan ikke redigere mere i dag</string>
     <string name="exceptional_case">Undtagelser</string>
     <string name="expand_button_title">Avanceret</string>
@@ -4763,6 +4766,7 @@ Kontakt din kreditudbyder for at få flere oplysninger."</string>
     <string name="floating_window_switch_label_disable">Slå flydende vinduer fra</string>
     <string name="fluency_mode">Systemanimationer</string>
     <string name="fluency_mode_confirm_and_reboot">Genstart nu</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5050,6 +5054,8 @@ Denne funktion fungerer kun, når systemnavigation er indstillet til fagter."</s
     <string name="gesture_button_next">Næste</string>
     <string name="gesture_button_restart">Genstart</string>
     <string name="gesture_button_skip">Spring over</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Virker kun, når startskærmen er indstillet til \"Klassisk\" eller \"Vis app-skuffe\"</string>
+    <string name="gesture_double_tap_desktop_sleep_title">Dobbelttryk på et tomt område på startskærmen for at slukke den</string>
     <string name="gesture_function_dialog_message">%1$s bruges til \"%2$s\". Erstat med \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Dobbelttryk på låseskærm for at vække</string>
     <string name="gesture_lockcreen_sleep_title">Dobbelttryk på låseskærm for at sætte i slumretilstand</string>
@@ -5080,8 +5086,8 @@ Denne funktion fungerer kun, når systemnavigation er indstillet til fagter."</s
     <string name="gesture_title_recent_apps">Få vist seneste apps</string>
     <string name="gesture_title_switch_apps">Skift mellem apps</string>
     <string name="gesture_to_split_screen">Fagter</string>
-    <string name="gesture_wakeup_summary">Du kan kun trykke to gange for at slukke for skærmen, når du bruger enten temaet \"Klassisk\" eller \"Grænseløs\"</string>
-    <string name="gesture_wakeup_summary_2">Du kan kun trykke to gange for at slukke for skærmen, når du bruger temaet \"Klassisk\"</string>
+    <string name="gesture_wakeup_summary">Virker kun med temaet \"Standard\" eller \"Grænseløs\"</string>
+    <string name="gesture_wakeup_summary_2">Virker kun med temaet \"Standard\"</string>
     <string name="gesture_wakeup_title">Tryk to gange for at vække eller deaktivere skærmen, når enheden er låst</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6263,7 +6269,7 @@ Hvis din enhed bliver væk, kan dette ekstra tjek stadig hjælpe med at forhindr
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Låser automatisk op, hvis du indtaster en korrekt pinkode på 6 eller flere cifre. Dette er lidt mindre sikkert end at trykke på Enter for at bekræfte pinkoden.</string>
     <string name="lock_screen_auto_pin_confirm_title">Bekræft oplåsning automatisk</string>
-    <string name="lock_screen_display_category_name">Låseskærm</string>
+    <string name="lock_screen_display_category_name">Tilpas låseskærm</string>
     <string name="lock_screen_fingerprint_style">Låseskærmmuligheder</string>
     <string name="lock_screen_intro_skip_dialog_text">Funktionerne til enhedsbeskyttelse aktiveres ikke. Du vil ikke kunne forhindre andre i at bruge denne telefon, hvis du mister den, eller hvis den bliver stjålet.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">Funktionerne til enhedsbeskyttelse aktiveres ikke. Du vil ikke kunne forhindre andre i at bruge denne telefon, hvis du mister den, eller hvis den bliver stjålet eller nulstillet.</string>
@@ -6342,7 +6348,8 @@ En pinkode beskytter telefonen, hvis den bliver væk eller stjålet."</string>
     <string name="lock_screen_pin_skip_message">En pinkode beskytter telefonen, hvis den bliver væk eller stjålet</string>
     <string name="lock_screen_pin_skip_title">Vil du springe pinkodekonfiguration over?</string>
     <string name="lock_screen_settings_title">Lås skærm</string>
-    <string name="lock_screen_shortcuts_subtitle">Gælder kun, når du bruger temaet \"Klassisk\" eller \"Grænseløs\"</string>
+    <string name="lock_screen_shortcuts_subtitle">Virker kun med temaet \"Standard\" eller \"Grænseløs\"</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Virker kun med temaet \"Standard\"</string>
     <string name="lock_screen_shortcuts_title">Tilpas genveje</string>
     <string name="lock_screen_signature_summary">Denne besked vil blive vist på låseskærmen</string>
     <string name="lock_screen_signature_title">Ejeroplysninger på låseskærm</string>
@@ -6591,11 +6598,11 @@ Hvis denne tilladelse afvises, begrænser systemet, hvor lang tid appen kan brug
     <string name="low_light_display_behavior_summary_on">Til / %1$s</string>
     <string name="low_storage_summary">Begrænset lagerplads. %1$s anvendt – %2$s ledig</string>
     <string name="lyra_account_ap_summary">Tillad nærliggende tabletter og computere, der er logget ind på din Xiaomi-konto, at aktivere hotspottet på denne enhed og at tilslutte til den</string>
-    <string name="lyra_account_ap_summary_v2">Tablets og computere i nærheden, der er logget ind med samme konto, kan bruge din telefons netværk direkte</string>
+    <string name="lyra_account_ap_summary_v2">Telefoner, tablets og computere i nærheden, som er logget ind på den samme konto, kan bruge denne enheds netværk direkte</string>
     <string name="lyra_account_ap_title">Hjælp til netværk</string>
     <string name="lyra_account_ap_title_v2">Delt konnektivitet</string>
     <string name="lyra_auto_connect_summary">Aktivér hotspottet automatisk, og tilslut enheder, der befinder sig i nærheden, og som er logget ind på din Xiaomi-konto, til det, hvis de ikke er tilsluttet til netværket</string>
-    <string name="lyra_auto_connect_summary_v2">Tablets og computere i nærheden, der er logget ind med samme konto, bruger automatisk din telefons netværk, hvis der ikke er internet</string>
+    <string name="lyra_auto_connect_summary_v2">Telefoner, tablets og computere i nærheden, som er logget ind på den samme konto, bruger automatisk denne enheds netværk, når der ikke er nogen internetforbindelse</string>
     <string name="lyra_auto_connect_title">Tænd for hotspot automatisk</string>
     <string name="lyra_auto_connect_title_v2">Del automatisk</string>
     <string name="m3_loading_indicator_content_description">Indlæser</string>
@@ -8445,7 +8452,7 @@ Læs og acceptér %s, inden du bruger denne tjeneste."</string>
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">Vis ikoner for indkommende notifikationer</string>
     <string name="peep_protection_v2_banner_summary">Prøv funktioner til privatlivsvisning, der er eksklusive for denne enhedsmodel</string>
-    <string name="peep_protection_v2_main_tile_label">Smart privatlivsvisning</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi-privatlivsvisning</string>
     <string name="performance_category">Præstation</string>
     <string name="perm_toggle_description">For apps og tjenester</string>
     <string name="permission_action_prompt">Spørg</string>
@@ -9416,9 +9423,9 @@ Alle apps i dit område og de tilhørende data slettes permanent fra din telefon
     <string name="resetting_second_space_passwd">Nulstiller adgangskode til andet rum</string>
     <string name="resident_timezone_summary">Andet ur</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (sparer batteri)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (gør mere synlig)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (sparer på batteriet)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (giver et skarpere billede)</string>
     <string name="resolution_sub_title">Systemet lukker muligvis apps, der kører i baggrunden, mens der skiftes opløsning</string>
     <string name="resolver_settings_label">Sortér</string>
     <string name="restore">Gendan</string>
@@ -9643,7 +9650,7 @@ Alle apps i dit område og de tilhørende data slettes permanent fra din telefon
     <string name="saturday_short">Lør</string>
     <string name="saturday_shortest">Lør</string>
     <string name="save">Gem</string>
-    <string name="save_battery_mode">Spar batteri med WQHD+</string>
+    <string name="save_battery_mode">Intelligent strømbesparelse ved 2K-opløsning</string>
     <string name="save_battery_mode_summary">Skift automatisk opløsning for at spare strøm</string>
     <string name="save_device_name_progress_message">Gemmer…</string>
     <string name="saved_network">Gemt af %1$s</string>
@@ -10073,6 +10080,7 @@ Sådan bruger du appfastgørelse: \t
     <string name="search_status_bar_settings_toggle_position">Trykknap-positioner;Trykknapper;trykknap;skift trykknap</string>
     <string name="search_storage_settings">Opbevaring;Hukommelse</string>
     <string name="search_subscreen_aod">Vises altid;Vises altid på bagskærm</string>
+    <string name="search_subscreen_personality">Baggrund;baggrundsbillede;bagskærms baggrund</string>
     <string name="search_subscreen_title">Bagdisplay;bagskærm</string>
     <string name="search_sync_settings">Synk;Auto;Kun wi-fi</string>
     <string name="search_system_app_settings">System-apps</string>
@@ -12884,7 +12892,7 @@ Når du er i et opkald, kan du ikke bruge internettet, og nogle apps fungerer mu
     <string name="wait_for_debugger_summary">Fejlrettet app venter på tilknytning af fejlfinder før udførelse</string>
     <string name="wake_suppression_summary">Din enhed vil reagere mere på tilfældig berøring, men vil også reagere på de fleste bevægelseskontroller tæt på kanterne</string>
     <string name="wake_suppression_title">Lille område</string>
-    <string name="wakeup_and_sleep_settings_category_name">Låseskærmindstillinger</string>
+    <string name="wakeup_and_sleep_settings_category_name">Tænd eller sluk skærm</string>
     <string name="wakeup_for_keyguard_notification_title">Væk låseskærm for notifikationer</string>
     <string name="wallet_header_title">Tegnebog og betalinger</string>
     <string name="wallet_reset">Kun i Mi Wallet kan du fjerne dine Mi Pay-bankkort, transportkort og nøglekort. Åbn Mi Wallet nu?</string>

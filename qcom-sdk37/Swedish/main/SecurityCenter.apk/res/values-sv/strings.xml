@@ -217,7 +217,7 @@
     <string name="anti_peeping_notification_channel_name">Upptäck andra personers blick</string>
     <string name="anti_peeping_notification_got_it">Jag förstår</string>
     <string name="anti_peeping_notification_protect_content">Kommer inte att påminna igen</string>
-    <string name="anti_peeping_notification_title">Skydda din integritet</string>
+    <string name="anti_peeping_notification_title">Integritetsvarning</string>
     <string name="anti_peeping_privacy_auto_close_des">Den här funktionen kan öka strömförbrukningen något och stängs av när batterispararen är aktiverad.</string>
     <string name="anti_peeping_privacy_auto_close_title">Stängs av automatiskt när batterispararen är aktiverad</string>
     <string name="anti_peeping_privacy_statement_des">"Efter att du aktiverat den här funktionen kommer den här enheten att använda frontkameran för att kontrollera om någon annan än du ser på din skärm medan dina valda appar visas i helskärm. Om det upptäcks får du en påminnelse om integritet.
@@ -3206,7 +3206,7 @@ Din enhet är %s snabbare nu."</string>
     <string name="menu_item_virus_risky_app_detect_risky_app_default_msg">"%s medför okända säkerhetsrisker och kan leda till integritetsläckor, eller ekonomisk förlust. "</string>
     <string name="menu_item_virus_risky_app_detect_risky_app_feedback">Om du inte håller med om den här aviseringen trycker du här för att skicka feedback.</string>
     <string name="menu_item_virus_risky_app_detect_risky_app_feedback_name">Namn på app: %s</string>
-    <string name="menu_item_virus_risky_app_detect_risky_app_feedback_new">%s Om du inte håller med om den här varningen trycker du på (klicka)här(/klicka) för att skicka feedback.</string>
+    <string name="menu_item_virus_risky_app_detect_risky_app_feedback_new">%s Om du inte håller med om den här varningen trycker du på (click)här(/click) för att skicka feedback.</string>
     <string name="menu_item_virus_risky_app_detect_risky_app_feedback_packagename">Paketnamn: %s</string>
     <string name="menu_item_virus_risky_app_detect_risky_app_feedback_problem">Beskriv problemet mer i detalj: %s</string>
     <string name="menu_item_virus_risky_app_detect_risky_app_feedback_sign">Appsignatur: %s</string>
@@ -3463,7 +3463,7 @@ Du kan stänga av alternativet \"Justera statistik för dataanvändning automati
     <string name="net_free_booster_new_user_tip">Få en gratis spelförstärkare och gå med för att vinna en Xiaomi-telefon!</string>
     <string name="net_free_booster_new_user_title">Gåva till ny användare</string>
     <string name="net_overdue">Sessionen avslutades</string>
-    <string name="network_assistant_privacy">För att hålla koll på applikationers dataanvändning samlar vi in information som paketnamn, WLAN- och mobildataanvändning, högsta och lägsta dataanvändningsnivå och när WLAN eller mobildata är aktiverat. Denna information lagras lokalt på din enhet.</string>
+    <string name="network_assistant_privacy"><Data>Med dataanvändning kan du hantera din mobildataanvändning, korrigera din dataanvändning, inköpt data och visa dataanvändningsrankningar. Den här appen behöver ansluta till nätverket och kräver platsbehörigheter för att tillhandahålla tjänster så som mobildata, saldo, SIM-kort och medlemsköp.&lt;br/>Läs och gokänn &lt;a href=%1$s>Integritetspolicyn för säkerhet&lt;/a>.</Data></string>
     <string name="network_assistant_privacy_title">Skicka app och nätverksanvändning och diagnostikdata</string>
     <string name="network_blocked_connected_open_wifi">Ansluten till offentligt nätverk</string>
     <string name="network_blocked_notification_summary">Testa nätverk</string>
@@ -4165,6 +4165,7 @@ Ultra batterisparare"</string>
     <string name="peep_protection_v2_category_suggest">Rekommenderad</string>
     <string name="peep_protection_v2_category_tip_dismiss">Nej tack</string>
     <string name="peep_protection_v2_category_tip_message">Låt Xiaomi Hyper XiaoAi hjälpa dig att skapa anpassade appgrupper. Du kan till exempel lägga till Galleri, Lösenord och Anteckningar i en visningsgrupp för sekretess som heter ”Tunnelbana”. Du kan också tala om för Xiaomi Hyper Xiaai hur du vill att dina appar ska grupperas och lägga till andra regler för smart aktivering.</string>
+    <string name="peep_protection_v2_category_tip_message_v2">Låt Xiaomi Hyper XiaoAi hjälpa dig att skapa anpassade appgrupper. Du kan till exempel lägga till Galleri, Lösenord och Anteckningar i en visningsgrupp för sekretess som heter ”Arbete”. Du kan också tala om för Xiaomi Hyper Xiaai hur du vill att dina appar ska grupperas och lägga till andra regler för smart aktivering.</string>
     <string name="peep_protection_v2_category_tip_prompt">Skapa en appgrupp för integritetsskärm. Lägg till %1$s i gruppen, döp den till ”Privat” och aktivera integritetsskärm för dessa appar.</string>
     <string name="peep_protection_v2_category_tip_title">Skapa din egen grupp</string>
     <string name="peep_protection_v2_color_inversion_closed_msg">Den här funktionen fungerar inte med färginvertering. Xiaomi Privacy Display är inaktiverat.</string>
@@ -4280,6 +4281,7 @@ Som ett komplement till den begränsade betraktningsvinkeln kan systemet varna d
     <string name="peep_protection_v2_peep_island_action_dismiss_v2">Ignorera</string>
     <string name="peep_protection_v2_peep_island_subtitle_v2">Kommer inte att påminna igen</string>
     <string name="peep_protection_v2_privacy_statement">Den här funktionen använder ansiktsdata för att upptäcka blickar. Alla data behandlas på din enhet och kommer inte att delas.</string>
+    <string name="peep_protection_v2_recommend_skip">Inte nu</string>
     <string name="peep_protection_v2_recommend_title">Rekommenderade appar</string>
     <string name="peep_protection_v2_search_app">Sekretessvisning för appar;Sekretessvisning för appar;Valda appar</string>
     <string name="peep_protection_v2_search_empty_hint">Sökresultaten visas här</string>
@@ -4304,8 +4306,10 @@ Som ett komplement till den begränsade betraktningsvinkeln kan systemet varna d
     <string name="peep_protection_v2_smart_enable_no_strategy_hint_v2">Inga regler än. Du kan skapa platsbaserade regler för smart aktivering i (click)Xiaomi Hyper XiaoAi(/click).</string>
     <string name="peep_protection_v2_smart_enable_page_desc">I (click)Xiaomi Hyper XiaoAi(/click) kan du ställa in platsbaserade smarta regler, t.ex. att aktivera helskärmssekretess automatiskt när du är på tunnelbanan. När du anländer till den angivna platsen aktiveras sekretessvisning baserat på din regel.</string>
     <string name="peep_protection_v2_smart_enable_page_desc_v2">I (click)Xiaomi Hyper XiaoAi(/click) Pro-läge kan du ställa in platsbaserade regler för smart aktivering, t.ex. ”Slå på helskärmssekretess automatiskt när jag är på tunnelbanan”. När du anländer till en angiven plats slås sekretessvisning på automatiskt enligt dina regler.</string>
+    <string name="peep_protection_v2_smart_enable_page_desc_v4">I (click)Xiaomi Hyper XiaoAi(/click) Pro-läge kan du ställa in platsbaserade regler för smart aktivering, t.ex. ”Slå på helskärmssekretess automatiskt när jag kommer till jobbet”. När du anländer till en angiven plats slås sekretessvisning på automatiskt enligt dina regler.</string>
     <string name="peep_protection_v2_smart_enable_prompt">Hjälp mig att skapa en sekretessregel: Jag använder ofta min telefon på tunnelbanan och på kaféer. Skapa regler för dessa scenarier och aktivera automatiskt sekretessvisning för sociala nätverk och finansgrupper när jag anländer till dessa platser.</string>
     <string name="peep_protection_v2_smart_enable_prompt_copied">Kopierad</string>
+    <string name="peep_protection_v2_smart_enable_prompt_v2">Hjälp mig att skapa en sekretessvisningsregel: När jag är inom %d meter från jobbet ska integritetsskärmen för sociala nätverksgrupper vara aktiverad och stäng av den när jag lämnar. Skapa även en grupp kallad \"Kategoriskärm\" med Galler och Meddelanden på. När jag är på ett kafé vill jag att sekretessvisning för den här grupen ska aktiveras och sedan avaktiveras när jag lämnar.</string>
     <string name="peep_protection_v2_smart_enable_sio_unavailable">Tillåt åtkomst för att kunna använda den här funktionen</string>
     <string name="peep_protection_v2_smart_enable_switch_desc">Identifiera scenarier och aktivera eller inaktivera sekretessvisning automatiskt</string>
     <string name="peep_protection_v2_smart_enable_wifi_tip">Behåll wifi aktiverat för att utlösa smarta regler mer exakt. Vissa platser kan identifieras med en fördröjning eller inte när wifi är av.</string>
@@ -4500,6 +4504,7 @@ Som ett komplement till den begränsade betraktningsvinkeln kan systemet varna d
     <string name="permission_instruction_write_contacts">Den här behörigheten tillåter appar att lägga till, radera och redigera kontakter.</string>
     <string name="permission_instruction_write_settings">Den här behörigheten tillåter appar att ändra systeminställningarna. Maligna appar kanske använda den här behörigheten till att förändra dina systeminställningar och påverka den normala användningen av din enhet.</string>
     <string name="permission_legacy_storage">Få åtkomst till foton, videor, ljud och filer</string>
+    <string name="permission_modify_selected_media">Hantera tillåtet innehåll</string>
     <string name="permission_oaid_desc">Tillåt %1$s möjligheten att spåra dina aktiviteter på andra appar och hemsidor?</string>
     <string name="permission_only_opening_screen">Begränsa åtkomsten när appen startas</string>
     <string name="permission_permission_control_closed_desc_dialog_msg">Appar kommer inte fråga efter tillstånd att läsa dina kontakter, se samtalshistorik, ändra systeminställningar, eller tillgång till kameran och andra enhetsresurser. Du kan aktivera den här funktionen i Tillståndsinställningar.</string>
@@ -4725,8 +4730,8 @@ Som ett komplement till den begränsade betraktningsvinkeln kan systemet varna d
     <string name="power_dialog_performance_mode_checkbox">Växla till %d Hx uppdateringsintervall</string>
     <string name="power_dialog_super_save_msg">Ultra batterisparare begränsar de flesta kraftkrävande funktionerna och minskar enhetens prestanda. Detta ger telefonen en grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket). Slå på Ultra batterisparare?</string>
     <string name="power_dialog_super_save_msg_5g">Ultra batterisparare begränsar de flesta strömförbrukande funktionerna (t. ex. 5G-anslutning) som minskar din enhets prestanda. Endast samtal, meddelanden och nätverksanslutning kommer inte att påverkas. Slå på Ultra batterisparare?</string>
-    <string name="power_dialog_super_save_msg_fan_enable">Ultra batterisparare begränsar de flesta kraftkrävande funktionerna, stänger av kylfläkten, och minskar enhetens prestanda för att lämna grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket) så länge som möjligt. Slå på Ultra batterisparare?</string>
-    <string name="power_dialog_super_save_msg_p2">Ultra batterisparare stänger av främre skärmen och begränsar de flesta kraftkrävande funktionerna, minskar enhetens prestanda för att lämna grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket) så länge som möjligt. Slå på Ultra batterisparare?</string>
+    <string name="power_dialog_super_save_msg_fan_enable">Ultra batterisparare begränsar de flesta kraftkrävande funktionerna, stänger av kylfläkten, och minskar enhetens prestanda för att bibehålla grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket) så länge som möjligt. Slå på Ultra batterisparare?</string>
+    <string name="power_dialog_super_save_msg_p2">Ultra batterisparare stänger av bakre skärmen och begränsar de flesta kraftkrävande funktionerna, minskar enhetens prestanda för att bibehålla grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket) så länge som möjligt. Slå på Ultra batterisparare?</string>
     <string name="power_dialog_super_save_title">Ultra Batterisparare</string>
     <string name="power_idle">Telefon inaktiv</string>
     <string name="power_main_battery_last_day_hour">%1$s dag(ar): %2$s tim(mar) återstår</string>
@@ -6133,7 +6138,7 @@ Formateringen kommer att radera befintligt innehåll på ^2. För att undvika f�
     <string name="sunday_shortest">Sön</string>
     <string name="superpower_dialog_button_disable_dialog">Visa inte igen</string>
     <string name="superpower_dialog_button_ok">OK</string>
-    <string name="superpower_dialog_massage">Ultra batterisparare begränsar de flesta kraftkrävande funktionerna och minskar enhetens prestanda för att lämna grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket) så länge som möjligt. Slå på Ultra batterisparare?</string>
+    <string name="superpower_dialog_massage">Ultra batterisparare begränsar de flesta kraftkrävande funktionerna och minskar enhetens prestanda för att bibehålla grundläggande funktionalitet (t.ex. samtal, SMS och anslutning till nätverket) så länge som möjligt. Slå på Ultra batterisparare?</string>
     <string name="superpower_dialog_title">Ultra Batterisparare</string>
     <string name="superpower_notification_low_temp_btn_txt">Aktivera</string>
     <string name="superpower_notification_low_temp_summary">Läget för uthållighet vid kyla kan spara mer batteri när Ultra batterisparare är aktiv och omgivande temperatur är extremt låg</string>

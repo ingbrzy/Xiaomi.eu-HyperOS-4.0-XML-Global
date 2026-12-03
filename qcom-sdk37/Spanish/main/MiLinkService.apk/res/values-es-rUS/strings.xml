@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Interrumpir</string>
     <string name="appcirculate_alert_busy_text">Parece que el otro dispositivo está transfiriendo archivos ahora. ¿Interrumpir la transferencia para continuar?</string>
     <string name="appcirculate_alert_busy_title">Interrumpir transferencia</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Transfiriendo elementos. Espere un minuto o dos e intente de nuevo.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Vista previa: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Activar</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Ver Ayuda</string>
@@ -117,6 +117,7 @@ sus dispositivos?"</string>
     <string name="bottomsheet_action_expand_halfway">Expandir hasta la mitad</string>
     <string name="bottomsheet_drag_handle_clicked">El control de arrastre se presionó dos veces</string>
     <string name="bottomsheet_drag_handle_content_description">Controlador de arrastre</string>
+    <string name="btn_exit_send">Salir</string>
     <string name="button_cancel">Cancelar</string>
     <string name="button_confirm">Seleccionar</string>
     <string name="calendar_date_picker_a11y_next_month">Cambiar al mes siguiente</string>
@@ -197,7 +198,12 @@ sus dispositivos?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">AC</string>
     <string name="car_device_camera_name">Cámara frontal del %1$s</string>
+    <string name="car_seat_adjust_position">Mover hacia adelante/atrás</string>
+    <string name="car_seat_adjust_recline">Reclinar</string>
     <string name="car_seat_can_not_use">No disponible</string>
+    <string name="car_seat_control_unavailable">Los controles de asientos no están disponibles</string>
+    <string name="car_seat_tab_heating_vent">Clima</string>
+    <string name="car_seat_tab_massage">Masaje</string>
     <string name="cast_ad_label">Anuncio</string>
     <string name="cast_auth_count_down">Ingrese el código de \"%1$s\" para empezar a emitir (%2$ds)</string>
     <string name="cast_auth_title">Ingresar código</string>
@@ -272,6 +278,12 @@ sus dispositivos?"</string>
     <string name="circulate_card_audio_change_phone_title">Cambiar a audio del teléfono</string>
     <string name="circulate_card_audio_playing_pad_title">Usar audio de la tablet</string>
     <string name="circulate_card_audio_playing_phone_title">Usar audio del teléfono</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Pulse el área de control para confirmar</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Deslice para controlar hacia arriba, abajo, izquierda o derecha</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Pulse para confirmar</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Deslice el área de control para cambiar</string>
     <string name="circulate_card_disconnect">Desconectar</string>
     <string name="circulate_card_loading_title_audio_stereo">Sistema estéreo</string>
     <string name="circulate_card_loading_title_band">Pulsera</string>
@@ -309,6 +321,9 @@ para duplicar la pantalla de esta tablet"</string>
     <string name="circulate_card_sticker_control_contentDescription">Panel de control. Puede salir desde aquí.</string>
     <string name="circulate_card_sticker_dressing_equipment">Personalizar dispositivo</string>
     <string name="circulate_card_sticker_expend_contentDescription">Mostrar dispositivos personalizados</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Cancelar</string>
+    <string name="circulate_card_sticker_input_alert_confirm">Aceptar</string>
+    <string name="circulate_card_sticker_input_alert_title">Sincronizar entrada</string>
     <string name="circulate_card_sticker_no">Sin stickers</string>
     <string name="circulate_card_sticker_remote_control">Control remoto</string>
     <string name="circulate_card_sticker_remote_control_bottom">Abajo</string>
@@ -336,6 +351,10 @@ para duplicar la pantalla de esta tablet"</string>
     <string name="circulate_card_tv_gesture_return">Atrás</string>
     <string name="circulate_card_tv_gesture_slide">Deslice para mover el cursor</string>
     <string name="circulate_card_tv_gesture_slide_title">Deslizar para controlar</string>
+    <string name="circulate_card_tv_keyboard_no_focus">El televisor no ha entrado en el estado de búsqueda</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Abra el cuadro de búsqueda de la página principal del televisor e intente de nuevo.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Sincronizar entrada no está disponible ahora</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Intente de nuevo más tarde.</string>
     <string name="circulate_card_tv_my_app">Más aplicaciones</string>
     <string name="circulate_card_tv_notes_button_cancel">Cancelar</string>
     <string name="circulate_card_tv_notes_button_confirm">Enviar</string>
@@ -381,7 +400,6 @@ para duplicar la pantalla de esta tablet"</string>
     <string name="circulate_cta_premission_storage_title">Acceder y guardar elementos en el almacenamiento</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Para transferir datos entre dispositivos conectados</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Para transferir elementos y conectar dispositivos mediante WLAN</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Declaración de privacidad</string>
     <string name="circulate_cta_user_agreement">Lea y acepte nuestro &lt;txt href=\"%1$s\">Acuerdo de Usuario&lt;/txt> y &lt;txt href=\"%2$s\">Política de Privacidad&lt;/txt> antes de continuar.</string>
     <string name="circulate_device_control_button_description">Cambiar de Xiaomi Smart Hub a los Controles del dispositivo</string>
@@ -536,7 +554,7 @@ sus dispositivos?"</string>
     <string name="circulate_phone_card_using_camera">Usando la cámara del teléfono</string>
     <string name="circulate_phone_card_using_cellular">Usando datos móviles en el teléfono</string>
     <string name="circulate_phone_card_using_cellular_wifi">Usando señal Wi-Fi del teléfono</string>
-    <string name="circulate_phone_card_using_cellular_wifi_china">Usando señal WLAN del teléfono</string>
+    <string name="circulate_phone_card_using_cellular_wifi_china">Usando señal WLAN del celular</string>
     <string name="circulate_phone_card_using_desktop">Usando Pantalla de inicio+ del teléfono</string>
     <string name="circulate_phone_card_using_sink_desktop">Compartiendo Pantalla de inicio+ con el teléfono</string>
     <string name="circulate_public_device_title_format">%2$s de %1$s</string>
@@ -548,8 +566,7 @@ sus dispositivos?"</string>
     <string name="circulate_ringfind_title">Reproducir sonido</string>
     <string name="circulate_ringfind_title_stop">Dejar de reproducir sonido</string>
     <string name="circulate_sound_group_title">Grupo de altavoces</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">De %1$s</string>
     <string name="circulate_sport_device_find_band">Encontrar esta banda</string>
     <string name="circulate_sport_device_find_start">Buscando este dispositivo…</string>
     <string name="circulate_sport_device_find_start_failed">No se pudo encontrar este dispositivo. Vuelva a intentarlo.</string>
@@ -726,7 +743,7 @@ Funciona con aplicaciones de entrega de alimentos y viajes en televisores, así 
     <string name="connect_settings_share_notification_receive_tab_searching_title">Buscando su dispositivo…</string>
     <string name="connect_settings_share_notification_receive_tab_summary_china">Cuando este dispositivo esté conectado a la red, podrá recibir notificaciones de los dispositivos conectados a la misma cuenta. Si hay un dispositivo cerca con Bluetooth y WLAN activados, podrá replicar sus aplicaciones y responder mensajes.</string>
     <string name="connect_settings_share_notification_receive_tab_summary_global">Cuando este dispositivo esté conectado a la red, podrá recibir notificaciones de los dispositivos que hayan iniciado sesión en la misma cuenta. Si hay un dispositivo cerca con Bluetooth y Wi-Fi activados, podrá replicar sus aplicaciones y responder mensajes.</string>
-    <string name="connect_settings_share_notification_receive_tab_summary_v2_china">"• Cuando este dispositivo está conectado a la red, las notificaciones de otro teléfono Xiaomi bloqueado que haya iniciado sesión en la misma cuenta se pueden ver en este dispositivo.
+    <string name="connect_settings_share_notification_receive_tab_summary_v2_china">"• Cuando este dispositivo está conectado a la red, las notificaciones de otro celular Xiaomi bloqueado que haya iniciado sesión en la misma cuenta se pueden ver en este dispositivo.
 • Cuando los dispositivos que han iniciado sesión en la misma cuenta están cerca y tienen Bluetooth y WLAN activados, las notificaciones de otros dispositivos se pueden responder directamente en este dispositivo."</string>
     <string name="connect_settings_share_notification_receive_tab_summary_v2_global">"• Cuando este dispositivo está conectado a la red, las notificaciones de otro teléfono Xiaomi bloqueado que haya iniciado sesión en la misma cuenta se pueden ver en este dispositivo.
 • Cuando los dispositivos que han iniciado sesión en la misma cuenta están cerca y tienen Bluetooth y Wi-Fi activados, las notificaciones de otros dispositivos se pueden responder directamente en este dispositivo."</string>
@@ -1394,6 +1411,9 @@ Nota: recibirá una advertencia de rutina del sistema cuando active las funcione
     <string name="mtrl_picker_toggle_to_year_selection">Presiona para cambiar a la vista de año</string>
     <string name="mtrl_timepicker_cancel">Cancelar</string>
     <string name="mtrl_timepicker_confirm">Aceptar</string>
+    <string name="near_share_cta_dialog_message">Active Tocar para compartir en Configuración > Interconectividad > Xiaomi Share e intente nuevamente.</string>
+    <string name="near_share_cta_dialog_positive_button_text">Entendido</string>
+    <string name="near_share_cta_dialog_title">No se pudo conectar</string>
     <string name="nearby_device">Dispositivos disponibles</string>
     <string name="nfc_connect_failed_toast">No se pudo emitir. Inténtelo de nuevo.</string>
     <string name="night">Noche</string>
@@ -1452,6 +1472,9 @@ Nota: recibirá una advertencia de rutina del sistema cuando active las funcione
     <string name="notify_wifiap_dialog_negative">Entendido</string>
     <string name="notify_wifiap_dialog_title">Configurar red</string>
     <string name="ok_button">Entendido</string>
+    <string name="onehop_car_reject_tips">No ha aceptado los Términos de Servicio del Sistema de Red del Vehículo. Complete la autorización en la pantalla principal e inténtelo de nuevo.</string>
+    <string name="onehop_connected_fail">No se pudo conectar</string>
+    <string name="onehop_connecting_tips">Conectándose al punto de acceso del vehículo…</string>
     <string name="onehop_mirror_guide_message_button">Entendido</string>
     <string name="onehop_mirror_guide_message_text_1">Emita la pantalla de su teléfono a su computadora con un solo toque.</string>
     <string name="onehop_mirror_guide_message_text_2">Seleccione fotos, videos y otros archivos de la Galería o el Administrador de archivos para transferirlos a su computadora.</string>
@@ -1648,6 +1671,8 @@ Nota: recibirá una advertencia de rutina del sistema cuando active las funcione
     <string name="permission_allowed">Concedido</string>
     <string name="permission_label_access_app_meta">Acceda a la información de las aplicaciones al usarlas en distintos dispositivos</string>
     <string name="permission_uballowed">No concedido</string>
+    <string name="phone_car_upgrade_notification_content_system">Ya está disponible la versión %1$s</string>
+    <string name="phone_car_upgrade_notification_title">Actualizaciones disponibles para las aplicaciones de Interconectividad de Xiaomi EV</string>
     <string name="picker_view_description">Cámara multidispositivo. Puede tocar dentro de la tarjeta para seleccionar cámaras en dispositivos cercanos.</string>
     <string name="picker_view_outside_description">Toque para cerrar esta tarjeta.</string>
     <string name="pin_device_header">Dispositivos anclados</string>
@@ -1887,6 +1912,8 @@ Asegúrese de haber activado Game Turbo antes de emitir juegos."</string>
     <string name="talkback_stream_resume">Botón para reanudar</string>
     <string name="talkback_stream_stop">Botón para detener. Toque para detener la grabación.</string>
     <string name="talkback_stream_switch">Cambiar entre cámaras frontal y trasera</string>
+    <string name="taptop_toast_not_support">Desconéctese del vehículo e intente de nuevo</string>
+    <string name="taptop_toast_relayed">El audio se ha transferido al vehículo</string>
     <string name="temperature_warning_dialog_message">Este dispositivo se ha sobrecalentado. Espere a que se enfríe antes de compartir la señal de la cámara.</string>
     <string name="temperature_warning_dialog_positive_button">Entendido</string>
     <string name="temperature_warning_dialog_title">No se puede utilizar la cámara multidispositivo</string>
@@ -1998,7 +2025,7 @@ Asegúrese de haber activado Game Turbo antes de emitir juegos."</string>
     <string name="upgrade_error_no_enough_space_before_download">Almacenamiento insuficiente. Libere espacio de almacenamiento y vuelva a intentarlo.</string>
     <string name="upgrade_help_menu">Ayuda</string>
     <string name="upgrade_help_title">Ayuda en la subida</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Novedades</string>
     <string name="upgrade_login_dialog_message">Inicie sesión en su Cuenta Mi para poder ver sus dispositivos conectados.</string>
     <string name="upgrade_login_dialog_sure">Inicie sesión</string>
     <string name="upgrade_login_dialog_title">Iniciar sesión con Cuenta XMi</string>
@@ -2012,7 +2039,7 @@ Asegúrese de haber activado Game Turbo antes de emitir juegos."</string>
     <string name="upgrade_start">Actualizar</string>
     <string name="upgrade_start_all">Actualizar</string>
     <string name="upgrade_title">Actualizar dispositivos conectados</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">No se puede interrumpir la instalación</string>
     <string name="upgrade_toast_login_error">Active \"Establecer zona horaria automáticamente\" en Configuración y vuelva a intentarlo</string>
     <string name="upgrade_toast_no_wifi">No se pudo conectar</string>
     <string name="upgrade_tv_device_tip">*Las actualizaciones son proporcionadas por Xiaomi TV</string>

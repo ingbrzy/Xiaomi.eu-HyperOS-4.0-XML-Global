@@ -1775,7 +1775,7 @@ A Feloldás órával funkció a telefon zárolásának másik kényelmes módja,
     <string name="blocked_by_restricted_settings_title">Korlátozott beállítás</string>
     <string name="blue_light_filter">Kékfény-szűrő</string>
     <string name="blue_light_filter_tip">A kék fény nem iktatható ki teljesen. Látása védelme érdekében a %1$d-%2$d-%3$d szabályt is használhatja.</string>
-    <string name="blue_light_reduce">Csökkenti a kék fényt ≈%s</string>
+    <string name="blue_light_reduce">≈%s-kal csökkenti a kék fényt</string>
     <string name="blue_light_reduce_tip">A spektrumdiagram a képernyő fehérpont-spektrumának sematikus ábrázolása. A kék fény csökkentési értéke a képernyőtől függően változhat. A káros kék fény tartománya (a diagramon kék téglalap) a TÜV Rheinland alacsony kék fényű hardver szabványnak felel meg.</string>
     <string name="bluetooth">Bluetooth</string>
     <string name="bluetooth_a2dp_codec_ldac_playback_quality_titles_1">Hangminőségre optimalizálva (%1$dkbps/%2$dkbps)</string>
@@ -2960,6 +2960,7 @@ Chip teljesítmény műszerfalban"</string>
     <string name="color_led_summary">Ne zavarjanak (DND) módban nem működik</string>
     <string name="color_led_title">LED-fény</string>
     <string name="color_magenta">Magenta</string>
+    <string name="color_mixed">Keverés</string>
     <string name="color_mixed_light">Vegyes szín %d</string>
     <string name="color_mode_all_apps">Minden alkalmazás</string>
     <string name="color_mode_option_automatic">Adaptív</string>
@@ -3678,6 +3679,7 @@ Ez a beállítás a készülék összes felhasználójára hatással van."</stri
     <string name="device_display_layout_title">Speciális funkciók</string>
     <string name="device_edit_title">Készülék átnevezése</string>
     <string name="device_feedback">Visszajelzés küldése az eszközről</string>
+    <string name="device_finders_subpage_title">Elveszett eszköz védelme</string>
     <string name="device_id">Készülékazonosító a személyre szabott ajánlásokhoz</string>
     <string name="device_ime_keyboard_fold">Billentyűzetek összehajtható készülékekhez</string>
     <string name="device_ime_keyboard_pad">Billentyűzetek tabletekhez</string>
@@ -4347,6 +4349,7 @@ Indítsa újra az eszközt, és próbálkozzon újra."</string>
     <string name="evening">Délután</string>
     <string name="every_day">Minden nap</string>
     <string name="ex_func_find_device">Biztonság – Készülékkeresés</string>
+    <string name="ex_func_light_app_title">Alkalmazáskártyák a hátsó kijelzőre</string>
     <string name="exceeded_times_hotspot_name_modification_notification">Ma már nem lehet többet szerkeszteni</string>
     <string name="exceptional_case">Kivételek</string>
     <string name="expand_button_title">Speciális</string>
@@ -4763,6 +4766,7 @@ További információért forduljon a hitelezőhöz."</string>
     <string name="floating_window_switch_label_disable">Felugró ablak tiltása</string>
     <string name="fluency_mode">Rendszeranimációk</string>
     <string name="fluency_mode_confirm_and_reboot">Újraindítás most</string>
+    <string name="fmt_calendar_date_picker_header_date">yyyy. MM. dd.</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -5050,6 +5054,8 @@ Ha bekapcsolja az automatikus biztonsági mentést, akkor a rendszer szabályos 
     <string name="gesture_button_next">Következő</string>
     <string name="gesture_button_restart">Újraindítás</string>
     <string name="gesture_button_skip">Kihagyás</string>
+    <string name="gesture_double_tap_desktop_sleep_summary">Csak akkor működik, ha a Kezdőképernyő beállítása „Klasszikus” vagy „Alkalmazáslistával”</string>
+    <string name="gesture_double_tap_desktop_sleep_title">A képernyő kikapcsolásához érintsen kétszer egy üres helyre a Kezdőképernyőn</string>
     <string name="gesture_function_dialog_message">%1$s van használatban \"%2$s\" számára. Lecseréli a következővel: \"%3$s\"?</string>
     <string name="gesture_lockcreen_doubletap_wakeup_title">Felébresztés dupla koppintással a Képernyőzárra</string>
     <string name="gesture_lockcreen_sleep_title">Az alváshoz koppintson duplán a Képernyőzárra</string>
@@ -5080,8 +5086,8 @@ Ha bekapcsolja az automatikus biztonsági mentést, akkor a rendszer szabályos 
     <string name="gesture_title_recent_apps">Legutóbbi alkalmazások</string>
     <string name="gesture_title_switch_apps">Váltás az alkalmazások között</string>
     <string name="gesture_to_split_screen">Kézmozdulatok</string>
-    <string name="gesture_wakeup_summary">Csak a \"Klasszikus\" vagy a \"Limitless\" téma használatakor kapcsolhatja ki a képernyőt dupla koppintással</string>
-    <string name="gesture_wakeup_summary_2">Csak a \"Klasszikus\" téma használatakor kapcsolhatja ki a képernyőt dupla koppintással</string>
+    <string name="gesture_wakeup_summary">Csak az „Alapértelmezett” vagy a „Korlátlan” téma használata esetén lép életbe</string>
+    <string name="gesture_wakeup_summary_2">Csak az „Alapértelmezett” téma használata esetén lép életbe</string>
     <string name="gesture_wakeup_title">Koppintson duplán a képernyő felébresztéséhez vagy kikapcsolásához, ha a készülék zárolva van.</string>
     <string name="giga_hertz">GHz</string>
     <string name="gigabyteShort">GB</string>
@@ -6263,7 +6269,7 @@ Ha elveszíti a készülékét, ez a további ellenőrzés még akkor is segíth
     <string name="lock_screen_after_fold_screen_title">Fold to lock</string>
     <string name="lock_screen_auto_pin_confirm_summary">Automatikusan feloldja a zárolást, ha helyesen ad meg egy hat vagy annál több jegyű PIN-kódot. Ez a megoldás valamelyest kevésbé biztonságos, mint az Enterre koppintással történő megerősítés.</string>
     <string name="lock_screen_auto_pin_confirm_title">Feloldás automatikus megerősítéssel</string>
-    <string name="lock_screen_display_category_name">Képernyőzár</string>
+    <string name="lock_screen_display_category_name">Képernyőzár testreszabása</string>
     <string name="lock_screen_fingerprint_style">Képernyőzár opciók</string>
     <string name="lock_screen_intro_skip_dialog_text">Az eszköz védelmi funkcióit nem lehet bekapcsolni. Nem fogja tudni megakadályozni, hogy mások használják a telefont, ha elveszett vagy ellopták.</string>
     <string name="lock_screen_intro_skip_dialog_text_frp">Az eszköz védelmi funkcióit nem lehet bekapcsolni. Nem fogja tudni megakadályozni, hogy mások használják a telefont ha elveszett, ellopták vagy visszaállították.</string>
@@ -6342,7 +6348,8 @@ PIN-kód védi a telefont, ha elvész vagy ellopják."</string>
     <string name="lock_screen_pin_skip_message">PIN-kód védi a telefont, ha elvész vagy ellopják</string>
     <string name="lock_screen_pin_skip_title">Kihagyja a PIN-kód beállítását?</string>
     <string name="lock_screen_settings_title">Képernyőzár</string>
-    <string name="lock_screen_shortcuts_subtitle">Csak a \"Klasszikus\" vagy a \"Korlátlan\" téma használata esetén lép életbe</string>
+    <string name="lock_screen_shortcuts_subtitle">Csak az „Alapértelmezett” vagy a „Korlátlan” téma használata esetén lép életbe</string>
+    <string name="lock_screen_shortcuts_subtitle_2">Csak az „Alapértelmezett” téma használata esetén lép életbe</string>
     <string name="lock_screen_shortcuts_title">Parancsikonok testreszabása</string>
     <string name="lock_screen_signature_summary">Ez az üzenet meg fog jelenni a képernyőzáron</string>
     <string name="lock_screen_signature_title">Tulajdonosadatok a képernyőzáron</string>
@@ -6591,11 +6598,11 @@ Az engedély elutasításával a rendszer korlátozza majd annak időtartamát, 
     <string name="low_light_display_behavior_summary_on">Be / %1$s</string>
     <string name="low_storage_summary">Kevés a tárhely. Felhasznált: %1$s – Szabad: %2$s</string>
     <string name="lyra_account_ap_summary">Engedélyezze a Xiaomi fiókjába bejelentkezett közelben lévő tabletek és számítógépek számára, hogy bekapcsolják a a készüléken a hotspotot, és csatlakozzanak hozzá</string>
-    <string name="lyra_account_ap_summary_v2">Az azonos fiókba bejelentkezett, közeli tabletek és számítógépek közvetlenül használhatják a telefon hálózatát.</string>
+    <string name="lyra_account_ap_summary_v2">Az azonos fiókba bejelentkezett, közeli telefonok, tabletek és számítógépek közvetlenül használhatják a készülék telefon hálózatát</string>
     <string name="lyra_account_ap_title">Hálózati segítség</string>
     <string name="lyra_account_ap_title_v2">Megosztott kapcsolódás</string>
     <string name="lyra_auto_connect_summary">Automatikusan bekapcsolja a hotspotot és csatlakozik a közelen lévő, a Xiaomi fiókba bejelentkezett eszközökhöz, ha azok nem kapcsolódnak hálózathoz</string>
-    <string name="lyra_auto_connect_summary_v2">Az azonos fiókhoz bejelentkezett, közeli tabletek és számítógépek automatikusan a telefon hálózatát használják, ha nincs internet</string>
+    <string name="lyra_auto_connect_summary_v2">Az azonos fiókhoz bejelentkezett, közeli telefonok, tabletek és számítógépek automatikusan a készülék hálózatát használják, ha nincs internet</string>
     <string name="lyra_auto_connect_title">Hotspot automatikus bekapcsolása</string>
     <string name="lyra_auto_connect_title_v2">Automatikus megosztás</string>
     <string name="m3_loading_indicator_content_description">Betöltés</string>
@@ -8445,7 +8452,7 @@ A szolgáltatás használata előtt olvassa el és fogadja el a következőt: %s
     <string name="peak_refresh_rate_title">Smooth Display</string>
     <string name="peek_notification_icon_title">A bejövő értesítések ikonjainak megjelenítése</string>
     <string name="peep_protection_v2_banner_summary">Próbálja ki a kizárólag ehhez a készülékmodellhez tartozó adatvédelmi kijelzőfunkciókat</string>
-    <string name="peep_protection_v2_main_tile_label">Intelligens adatvédelmi kijelző</string>
+    <string name="peep_protection_v2_main_tile_label">Xiaomi adatvédelmi kijelző</string>
     <string name="performance_category">Teljesítmény mód</string>
     <string name="perm_toggle_description">Alkalmazásoknál és szolgáltatásoknál</string>
     <string name="permission_action_prompt">Rákerdez</string>
@@ -9416,9 +9423,9 @@ A területen lévő összes alkalmazás és azok adatai is véglegesen törlődn
     <string name="resetting_second_space_passwd">A Második asztal jelszavának visszaállítása</string>
     <string name="resident_timezone_summary">A második óra</string>
     <string name="resolution_fhd">FHD+</string>
-    <string name="resolution_fhd_summary" formatted="false">%d×%d (kíméli az akkumulátort)</string>
-    <string name="resolution_qhd">WQHD+</string>
-    <string name="resolution_qhd_summary" formatted="false">%d×%d (tisztább megjelenés)</string>
+    <string name="resolution_fhd_summary">%1$d × %2$d (kíméli az akkumulátort)</string>
+    <string name="resolution_qhd">2K WQHD+</string>
+    <string name="resolution_qhd_summary">%1$d × %2$d (tisztább megjelenés)</string>
     <string name="resolution_sub_title">A rendszer bezárhatja a háttérben futó alkalmazásokat a felbontás váltása közben</string>
     <string name="resolver_settings_label">Rendezés</string>
     <string name="restore">Visszaállítás</string>
@@ -9643,7 +9650,7 @@ A területen lévő összes alkalmazás és azok adatai is véglegesen törlődn
     <string name="saturday_short">Szo</string>
     <string name="saturday_shortest">Szo</string>
     <string name="save">Mentés</string>
-    <string name="save_battery_mode">Takarítson meg energiát a WQHD+ segítségével</string>
+    <string name="save_battery_mode">2K intelligens energiatakarékosság</string>
     <string name="save_battery_mode_summary">Az energiatakarékosság érdekében automatikusan kapcsolja át a felbontást</string>
     <string name="save_device_name_progress_message">Mentés…</string>
     <string name="saved_network">Mentette: %1$s</string>
@@ -10073,7 +10080,8 @@ Az alkalmazásokat a következőképpen tűzheti ki: \t
     <string name="search_status_bar_settings_toggle_position">Kapcsolók helyzete;Kapcsoló;kapcsoló;kapcsolók cseréje</string>
     <string name="search_storage_settings">Tárhely;Memória;Tárterület;Háttértár;Tároló</string>
     <string name="search_subscreen_aod">Always-on display funkció,AOD;hátsó kijelző AOD</string>
-    <string name="search_subscreen_title">Hátsó kijelző;hátsó képernyő;hátoldali képernyő</string>
+    <string name="search_subscreen_personality">Háttérkép;hátsó kijelző háttérképe</string>
+    <string name="search_subscreen_title">Hátsó kijelző;hátoldali képernyő;hátsó képernyő</string>
     <string name="search_sync_settings">Szinkronizálás;Automata;Csak Wi-Fi</string>
     <string name="search_system_app_settings">Rendszeralkalmazások</string>
     <string name="search_system_personalize_title">háttérkép diavetítés;reggeli üdvözlet;Váltakozó háttérképek;témastílus;témák;téma beállítások;Képernyőzár-háttérkép;Kezdőképernyő-háttérkép;átlátszó háttérképek;Kezdőképernyő és háttérképek;Xiaomi háttérképek;átlátszó háttérkép;háttérképeim;online háttérképek;csengőhangok;telefon csengőhang; szöveges csengőhang;hívás csengőhang;csengőhang beállításai;ébresztő csengőhang;görgetős háttérkép;háttérkép diavetítése;fotós diavetítős háttérkép;Váltakozó háttérképek diavetítés;online témák;töltési hang;töltési animációk;ujjlenyomat effektek;ujjlenyomatstílus;feloldási animáció;téma;személyre szabás;személyre szabás; háttérkép;ikon;dinamikus háttérkép;Képernyőzár effektek;kis ikonok;olvasási mód;anime;hivatalos témák;kiválasztott témák;kiválasztott háttérképek;szépítés;kedvenc háttérképek;videoháttérkép;egyéni csengőhang;csengőhang;riasztási hangok;értesítési hangok;szöveges figyelmeztetés;szivárványos akkumulátor;népszerű háttérképek; egyszínű háttérképek;dinamikus Képernyőzár;töltési effektek;többfunkciós Képernyőzár;giroszkóp;lekerekített ikonok;lineáris ikonok;zenés Képernyőzár;Kezdőképernyő effektek;dinamikus ikonok;kézzel rajzolt ikonok;szabad stílusú Kezdőképernyő;Képernyőzár animáció;animáció indítása;átlátszó téma;Képernyőzár diavetítése</string>
@@ -12879,7 +12887,7 @@ Hanghívás során nem használhatja az internetet, és előfordulhat, hogy nem 
     <string name="wait_for_debugger_summary">A javított alkalmazás a hibakeresőre vár.</string>
     <string name="wake_suppression_summary">Készüléke sokkal jobban fog reagálni a véletlenszerű érintésekre és a szélek környékén is reagál majd a legtöbb érintésre</string>
     <string name="wake_suppression_title">Kis terület</string>
-    <string name="wakeup_and_sleep_settings_category_name">Képernyőzár-beállítások</string>
+    <string name="wakeup_and_sleep_settings_category_name">Képernyő felébresztése vagy kikapcsolása</string>
     <string name="wakeup_for_keyguard_notification_title">Az értesítések ébresszék fel a képernyőt</string>
     <string name="wallet_header_title">Pénztárca és kifizetések</string>
     <string name="wallet_reset">Mi Pay bankkártyáit, közlekedési kártyáit és kulcskártyáit csak a Mi Pénztárca alkalmazásban távolíthatja el. Mi Pénztárca megnyitása most?</string>

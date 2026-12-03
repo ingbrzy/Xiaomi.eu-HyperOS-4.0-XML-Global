@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">중단</string>
     <string name="appcirculate_alert_busy_text">다른 기기의 파일 전송이 진행 중인 것 같습니다. 계속하기 위해 전송을 중단하시겠습니까?</string>
     <string name="appcirculate_alert_busy_title">전송 중단</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">항목을 전송하는 중입니다. 잠시 후 다시 시도하세요.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">프리뷰: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">켜기</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">도움말 보기</string>
@@ -117,6 +117,7 @@
     <string name="bottomsheet_action_expand_halfway">반만 펼치기</string>
     <string name="bottomsheet_drag_handle_clicked">두 번 탭한 드래그 핸들</string>
     <string name="bottomsheet_drag_handle_content_description">드래그 핸들</string>
+    <string name="btn_exit_send">나가기</string>
     <string name="button_cancel">취소</string>
     <string name="button_confirm">선택</string>
     <string name="calendar_date_picker_a11y_next_month">다음 달로 변경</string>
@@ -197,7 +198,12 @@
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">에어컨</string>
     <string name="car_device_camera_name">%1$s 전면 카메라</string>
+    <string name="car_seat_adjust_position">앞/뒤 이동</string>
+    <string name="car_seat_adjust_recline">등받이</string>
     <string name="car_seat_can_not_use">사용할 수 없음</string>
+    <string name="car_seat_control_unavailable">시트 조절 기능을 사용할 수 없습니다.</string>
+    <string name="car_seat_tab_heating_vent">공조</string>
+    <string name="car_seat_tab_massage">마사지</string>
     <string name="cast_ad_label">광고</string>
     <string name="cast_auth_count_down">캐스트 시작을 위해 \"%1$s\"의 코드 입력 (%2$d초)</string>
     <string name="cast_auth_title">코드 입력</string>
@@ -272,6 +278,12 @@
     <string name="circulate_card_audio_change_phone_title">휴대전화 오디오로 전환</string>
     <string name="circulate_card_audio_playing_pad_title">태블릿 오디오 사용</string>
     <string name="circulate_card_audio_playing_phone_title">휴대전화 오디오 사용</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">제어 영역을 탭하여 확인하세요</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">상하좌우로 스와이프하여 제어하세요</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">탭하여 확인</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">제어 영역을 스와이프하여 전환하세요</string>
     <string name="circulate_card_disconnect">연결 해제</string>
     <string name="circulate_card_loading_title_audio_stereo">스테레오 시스템</string>
     <string name="circulate_card_loading_title_band">밴드</string>
@@ -309,6 +321,9 @@
     <string name="circulate_card_sticker_control_contentDescription">제어판. 여기서 종료할 수 있습니다.</string>
     <string name="circulate_card_sticker_dressing_equipment">기기 사용자지정</string>
     <string name="circulate_card_sticker_expend_contentDescription">사용자지정 기기 표시</string>
+    <string name="circulate_card_sticker_input_alert_cancel">취소</string>
+    <string name="circulate_card_sticker_input_alert_confirm">확인</string>
+    <string name="circulate_card_sticker_input_alert_title">입력 동기화</string>
     <string name="circulate_card_sticker_no">스티커 없음</string>
     <string name="circulate_card_sticker_remote_control">TV 리모컨</string>
     <string name="circulate_card_sticker_remote_control_bottom">아래</string>
@@ -336,6 +351,10 @@
     <string name="circulate_card_tv_gesture_return">뒤로</string>
     <string name="circulate_card_tv_gesture_slide">슬라이드하여 커서 이동</string>
     <string name="circulate_card_tv_gesture_slide_title">슬라이드하여 제어</string>
+    <string name="circulate_card_tv_keyboard_no_focus">TV가 검색 상태가 아닙니다</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">TV 홈 화면에서 검색창을 연 후 다시 시도해 주세요.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">현재 입력 동기화를 사용할 수 없습니다</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">나중에 다시 시도해 주세요.</string>
     <string name="circulate_card_tv_my_app">더 많은 앱</string>
     <string name="circulate_card_tv_notes_button_cancel">취소</string>
     <string name="circulate_card_tv_notes_button_confirm">전송</string>
@@ -381,7 +400,6 @@
     <string name="circulate_cta_premission_storage_title">저장소 항목 접근 및 저장</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">연결된 기기 간 데이터 전송을 위해</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">WLAN을 통한 항목 전송 및 기기 연결을 위해</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">개인정보 보호성명</string>
     <string name="circulate_cta_user_agreement">계속하시기 전, 저희의 &lt;txt href=\"%1$s\">이용자 약관&lt;/txt> 및 &lt;txt href=\"%2$s\">개인 정보 보호 정책&lt;/txt>을 읽고 동의해 주세요.</string>
     <string name="circulate_device_control_button_description">Xiaomi Smart Hub에서 기기 제어로 전환</string>
@@ -548,8 +566,7 @@ Xiaomi 계정에 로그인하세요"</string>
     <string name="circulate_ringfind_title">소리 재생</string>
     <string name="circulate_ringfind_title_stop">소리 재생 중지</string>
     <string name="circulate_sound_group_title">스피커 그룹</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">보낸 기기: %1$s</string>
     <string name="circulate_sport_device_find_band">이 밴드 찾기</string>
     <string name="circulate_sport_device_find_start">이 기기 검색 중…</string>
     <string name="circulate_sport_device_find_start_failed">이 기기를 찾을 수 없음, 다시 시도하세요.</string>
@@ -1396,6 +1413,9 @@ Miracast의 실행을 원하시는 경우, [MENU] 버튼을 누르고 내 앱 > 
     <string name="mtrl_picker_toggle_to_year_selection">탭하여 연도 뷰로 전환</string>
     <string name="mtrl_timepicker_cancel">취소</string>
     <string name="mtrl_timepicker_confirm">확인</string>
+    <string name="near_share_cta_dialog_message">설정 > 상호 연결 > Xiaomi Share에서 터치하여 공유를 켠 후 다시 시도해 보세요.</string>
+    <string name="near_share_cta_dialog_positive_button_text">알겠습니다</string>
+    <string name="near_share_cta_dialog_title">연결할 수 없습니다</string>
     <string name="nearby_device">사용 가능한 기기</string>
     <string name="nfc_connect_failed_toast">캐스트 실패, 다시 시도.</string>
     <string name="night">저녁</string>
@@ -1454,6 +1474,9 @@ Miracast의 실행을 원하시는 경우, [MENU] 버튼을 누르고 내 앱 > 
     <string name="notify_wifiap_dialog_negative">알겠습니다</string>
     <string name="notify_wifiap_dialog_title">네트워크 구성</string>
     <string name="ok_button">알겠습니다</string>
+    <string name="onehop_car_reject_tips">차량 네트워크 시스템 서비스 약관에 동의하지 않으셨습니다. 메인 디스플레이에서 인증을 완료한 후 다시 시도해 주세요.</string>
+    <string name="onehop_connected_fail">연결할 수 없습니다</string>
+    <string name="onehop_connecting_tips">차량 핫스팟에 연결 중…</string>
     <string name="onehop_mirror_guide_message_button">알겠습니다</string>
     <string name="onehop_mirror_guide_message_text_1">한 번의 탭으로 휴대전화 디스플레이를 컴퓨터에 캐스팅합니다.</string>
     <string name="onehop_mirror_guide_message_text_2">갤러리 또는 파일탐색기에서 사진, 동영상 및 기타 파일을 선택하여 컴퓨터에 전송하세요.</string>
@@ -1650,6 +1673,8 @@ Miracast의 실행을 원하시는 경우, [MENU] 버튼을 누르고 내 앱 > 
     <string name="permission_allowed">권한 부여됨</string>
     <string name="permission_label_access_app_meta">여러 기기에서 앱 사용 시 앱 정보에 접근</string>
     <string name="permission_uballowed">권한 부여되지 않음</string>
+    <string name="phone_car_upgrade_notification_content_system">%1$s 버전 사용 가능</string>
+    <string name="phone_car_upgrade_notification_title">Xiaomi EV 상호 연결 앱에 대한 업데이트가 있습니다.</string>
     <string name="picker_view_description">기기 간 카메라. 카드의 내부를 탭하여 주변 기기의 카메라를 선택할 수 있습니다.</string>
     <string name="picker_view_outside_description">이 카드를 닫으려면 탭하세요.</string>
     <string name="pin_device_header">고정된 기기</string>
@@ -1889,6 +1914,8 @@ Miracast의 실행을 원하시는 경우, [MENU] 버튼을 누르고 내 앱 > 
     <string name="talkback_stream_resume">재개 버튼</string>
     <string name="talkback_stream_stop">중지 버튼. 탭하면 촬영이 중지됩니다.</string>
     <string name="talkback_stream_switch">전면 및 후면 카메라 간 전환</string>
+    <string name="taptop_toast_not_support">차량과의 연결을 해제한 후 다시 시도하세요</string>
+    <string name="taptop_toast_relayed">오디오가 차량으로 전환되었습니다</string>
     <string name="temperature_warning_dialog_message">기기가 과열되었습니다. 카메라 피드를 공유하기 전 온도가 내려갈 때까지 기다리세요.</string>
     <string name="temperature_warning_dialog_positive_button">알겠습니다</string>
     <string name="temperature_warning_dialog_title">기기 간 카메라를 사용할 수 없음</string>
@@ -2000,7 +2027,7 @@ Miracast의 실행을 원하시는 경우, [MENU] 버튼을 누르고 내 앱 > 
     <string name="upgrade_error_no_enough_space_before_download">공간이 부족합니다. 공간을 확보하시고 다시 시도하세요.</string>
     <string name="upgrade_help_menu">도움말</string>
     <string name="upgrade_help_title">업데이트 도움말</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">새 소식</string>
     <string name="upgrade_login_dialog_message">연결된 기기를 확인하시려면 Xiaomi 계정에 로그인하세요.</string>
     <string name="upgrade_login_dialog_sure">로그인</string>
     <string name="upgrade_login_dialog_title">Xiaomi 계정에 로그인</string>
@@ -2014,7 +2041,7 @@ Miracast의 실행을 원하시는 경우, [MENU] 버튼을 누르고 내 앱 > 
     <string name="upgrade_start">업데이트</string>
     <string name="upgrade_start_all">업데이트</string>
     <string name="upgrade_title">연결된 기기 업데이트</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">설치를 중단할 수 없음</string>
     <string name="upgrade_toast_login_error">설정에서 \"시간대를 자동으로 설정\"을 켜고 다시 시도하세요</string>
     <string name="upgrade_toast_no_wifi">연결 실패</string>
     <string name="upgrade_tv_device_tip">*업데이트 제공: Xiaomi TV</string>

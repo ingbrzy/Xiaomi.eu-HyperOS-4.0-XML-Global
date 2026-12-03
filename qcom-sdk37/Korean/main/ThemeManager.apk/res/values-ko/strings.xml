@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="UVI_level_0">약함</string>
+    <string name="UVI_level_0">낮음</string>
     <string name="UVI_level_1">보통</string>
-    <string name="UVI_level_2">강함</string>
-    <string name="UVI_level_3">매우 강함</string>
-    <string name="UVI_level_4">심각함</string>
+    <string name="UVI_level_2">높음</string>
+    <string name="UVI_level_3">매우 높음</string>
+    <string name="UVI_level_4">극도로 높음</string>
     <string name="abandon">변경 취소</string>
     <string name="abc_action_bar_home_description">홈으로 이동</string>
     <string name="abc_action_bar_up_description">위로 이동</string>
@@ -61,6 +61,16 @@
     <string name="ai_app_unsupported_type_generation">이 앱을 생성할 수 없습니다</string>
     <string name="ai_apply_wallpaper">적용</string>
     <string name="ai_cannot_scrolling_with_the_screen">이 배경화화면은 스크롤링을 켤 수 없음</string>
+    <string name="ai_consent_agree">同意并继续</string>
+    <string name="ai_consent_content">"为在主题壁纸应用中提供AI壁纸功能，当您使用这些功能时，我们需要收集并处理以下信息：
+输入数据：您选择提供的文字提示词和图片。
+输出数据：AI生成的文字、图片或视频，视您使用的功能而定。
+其他数据：您的用户ID、请求ID、任务状态、时间戳及相关服务日志。我们使用您的用户ID处理并记录您的请求；不会将其发送给AI模型提供方。
+我们可能会将生成和审核壁纸所需的内容，共享给第三方AI模型及内容审核提供方。
+轻触“同意并继续”，即表示您同意上述收集、处理和共享。如您不同意，请轻触“退出”以离开本页面。
+详情请参阅&lt;a href=\"https://privacy.mi.com/all/en_US\">小米隐私政策&lt;/a>。"</string>
+    <string name="ai_consent_disagree">退出</string>
+    <string name="ai_consent_title">AI壁纸功能</string>
     <string name="ai_creativity_all_album_images">전체 앨범</string>
     <string name="ai_creativity_local_album_pictures">갤러리의 이미지</string>
     <string name="ai_creativity_my_doppelganger">내 아바타</string>
@@ -81,7 +91,7 @@
     <string name="ai_generate_fail">생성 실패</string>
     <string name="ai_generate_forbid">해당 기능을 업그레이드하고 있습니다. 계속 지켜봐주십시오!</string>
     <string name="ai_generate_latter">1-2분 정도 기다린 후 다시 시도하십시오.</string>
-    <string name="ai_generate_loading">다이내믹 배경화면 생성 중…</string>
+    <string name="ai_generate_loading">AI로 배경화면 생성 중…</string>
     <string name="ai_generate_message">다이내믹 배경화면을 생성하는 경우 스태틱 배경화면에 대한 변경 사항은 저장되지 않습니다. 지금 생성하시겠습니까?</string>
     <string name="ai_generate_text">다이내믹 배경화면 생성</string>
     <string name="ai_generate_title">다이내믹 배경화면을 생성하시겠습니까?</string>
@@ -101,6 +111,10 @@
     <string name="ai_inquire_apply_wallpaper">배경화면 적용?</string>
     <string name="ai_is_calculating_segment">AI로 심도 효과 생성 중…</string>
     <string name="ai_moving_your_wallpaper">AI가 배경화면에 주는 생동감을 확인하십시오</string>
+    <string name="ai_phone_case_aspect_ratio_message">가로 세로 비율이 1:2.5에서 2.5:1 사이인 이미지를 선택해 주세요.</string>
+    <string name="ai_phone_case_generate_error">생성 실패</string>
+    <string name="ai_phone_case_notify_complete">생성 완료﻿</string>
+    <string name="ai_phone_case_notify_title">AI 폰 케이스</string>
     <string name="ai_select_again">선택</string>
     <string name="ai_select_images_in_the_following_formats">다음 지원되는 파일 형식 중 하나를 선택하십시오: JPG, JPEG, PNG, BMP, WEBP, HEIC 또는 HEIF.</string>
     <string name="ai_select_message">선택한 사진에 대한 다이내믹 배경 화면을 생성할 수 없습니다. 최상의 결과를 위해 풍경, 도시, 식물 또는 자동차의 선명한 사진을 선택하십시오.</string>
@@ -110,7 +124,7 @@
     <string name="ai_service_unavailable">서비스 불가능</string>
     <string name="ai_service_unavailable_content">당사의 지침을 위반하여 귀하의 계정은 정지되었습니다. 나중에 다시 시도하십시오.</string>
     <string name="ai_waiting_in_line_please_wait">서버가 과부화 상태입니다. 몇 분 정도 소요될 것입니다.</string>
-    <string name="ai_wallpaper">AI 다이내믹 배경화면</string>
+    <string name="ai_wallpaper">AI로 다이내믹 배경화면 생성</string>
     <string name="ai_wallpaper_account_exception">계정에 문제가 있는 것 같습니다. 나중에 다시 시도하시거나 다른 계정으로 전환하십시오.</string>
     <string name="ai_wallpaper_cancel">취소</string>
     <string name="ai_wallpaper_click_to">탭하여 보기</string>
@@ -136,6 +150,7 @@
     <string name="ai_wallpaper_not_conform_to_generation_condition">이 이미지에 대한 배경화면을 생성할 수 없음</string>
     <string name="ai_wallpaper_notification_title">테마</string>
     <string name="ai_wallpaper_retry">다시 시도</string>
+    <string name="ai_wallpaper_select_generation_type">이미지 유형</string>
     <string name="ai_wallpaper_select_picture">사진 선택</string>
     <string name="ai_wallpaper_selection_prompt">사진 선택</string>
     <string name="ai_wallpaper_selection_prompt_message">최상의 결과를 얻으려면 다음의 카테고리에 맞는 선명한 사진을 선택하십시오.</string>
@@ -616,10 +631,25 @@
     <string name="friday_shortest">금</string>
     <string name="function_introduction">소개</string>
     <string name="gallery">갤러리</string>
+    <string name="generation_time">이 작업은 약 %d초 정도 걸립니다.</string>
     <string name="get_more_times">더 얻기</string>
     <string name="get_points">%1$s포인트 얻기</string>
     <string name="go_login">로그인</string>
     <string name="go_upgrade_push">업데이트</string>
+    <string name="group_photo_all_images_invalid">선택한 인물 사진과 배경 이미지는 요건을 충족하지 못합니다. 다른 사진을 선택해 보세요.</string>
+    <string name="group_photo_bg_image_invalid">이 사진은 가이드라인을 위반했습니다. 다른 사진으로 시도해 보세요.</string>
+    <string name="group_photo_generation">AI로 생성</string>
+    <string name="group_photo_history_entry">그룹 사진 기록</string>
+    <string name="group_photo_image_invalid">이 사진은 가이드라인을 위반했습니다. 다른 사진으로 시도해 보세요.</string>
+    <string name="group_photo_image_review_failed">이미지 심사를 통과하지 못했습니다.</string>
+    <string name="group_photo_image_verify_failed">이미지 인증을 통과하지 못했습니다.</string>
+    <string name="group_photo_network_error">네트워크 설정을 확인하세요</string>
+    <string name="group_photo_optional">(선택)</string>
+    <string name="group_photo_required">(필수)</string>
+    <string name="group_photo_result_description">AI로 맞춤 단체 사진을 생성하려면 사진을 업로드하세요</string>
+    <string name="group_photo_sensitive_content_detected">이미지에서 민감한 내용이 감지되었습니다. 다른 사진을 선택해 보세요.</string>
+    <string name="group_photo_template_section">그룹 사진 템플릿</string>
+    <string name="group_photo_title">AI 단체 사진</string>
     <string name="have_no_pay_method_toast">결제 방식을 찾을 수 없음</string>
     <string name="health_chart_calories_schedule_format_desc">%1$s, %2$s</string>
     <string name="health_chart_calories_unit">칼로리</string>
@@ -1249,6 +1279,10 @@ mm"</string>
     <string name="pet_waive_payment">지금 나가면 결제가 완료되지 않습니다. 그래도 나가시겠습니까?</string>
     <string name="peyment_pay_now_btn">결제</string>
     <string name="peyment_theme_detail_buy_btn">%1s 구매</string>
+    <string name="phone_case_ensure_clear_case">선택한 이미지에서 휴대전화 케이스가 선명하게 보이는지 확인하세요.</string>
+    <string name="phone_case_select_from_album">갤러리</string>
+    <string name="phone_case_select_photo">사진 선택</string>
+    <string name="phone_case_take_photo">카메라</string>
     <string name="phone_ringtone">벨소리</string>
     <string name="picker_more_theme">잠금화면의 잠금을 해제하여 테마 열기</string>
     <string name="please_input_signature">서명 입력</string>
@@ -1258,6 +1292,10 @@ mm"</string>
     <string name="points_detail_feedback_label">포인트에 관한 질문이 있으신가요?</string>
     <string name="points_detail_reward_download_desc">앱 다운로드 보상</string>
     <string name="points_detail_reward_video_desc">동영상 시청 보상</string>
+    <string name="points_exchange_current_points_label">현재 포인트: %1$s %2$d</string>
+    <string name="points_exchange_daily_limit_status">오늘의 할 일을 모두 완료했습니다. 내일 다시 확인해 보세요!</string>
+    <string name="points_exchange_permanent_desc">영구적</string>
+    <string name="points_exchange_shortage_desc">%1$s %2$d 더 필요함</string>
     <string name="points_insufficient">포인트 부족</string>
     <string name="points_mall_activity_rules">상세 정보</string>
     <string name="points_mall_my_points_label">내 포인트</string>
@@ -1323,9 +1361,9 @@ mm"</string>
     <string name="read_write_file">기기의 파일 접근 및 저장</string>
     <string name="read_write_file_a">기기에 저장된 파일 및 사진 접근 및 저장 (다운로드한 콘텐츠를 저장하기 위해)</string>
     <string name="rear_ai_app_pic_count_limit_toast">최대 %d개 이미지 선택 가능</string>
-    <string name="rear_ai_app_upper_limit_toast">앱을 더 추가할 수 없습니다. 일부를 삭제하고 다시 시도하세요.</string>
+    <string name="rear_ai_app_upper_limit_toast">앱 카드를 더 이상 추가할 수 없습니다. 일부를 삭제한 후 다시 시도해 주세요.</string>
     <string name="rear_edit_abandon">변경 사항을 취소하시겠습니까?</string>
-    <string name="rear_screen_ai_app">AI로 라이트 앱 생성</string>
+    <string name="rear_screen_ai_app">GenAI 앱</string>
     <string name="rear_screen_ai_app_add_image">이미지 추가</string>
     <string name="rear_screen_ai_app_added_list_title">후면 디스플레이에 추가됨</string>
     <string name="rear_screen_ai_app_added_to_screen">후면 디스플레이에 추가됨</string>
@@ -1334,25 +1372,25 @@ mm"</string>
     <string name="rear_screen_ai_app_delete_confirm_title">선택한 앱을 삭제할까요?</string>
     <string name="rear_screen_ai_app_delete_failed">삭제할 수 없습니다. 다시 시도하세요.</string>
     <string name="rear_screen_ai_app_deleted">삭제 성공</string>
-    <string name="rear_screen_ai_app_edit_prompt_hint">아이디어를 입력하세요.</string>
-    <string name="rear_screen_ai_app_edit_subtitle">키워드를 입력하거나 이미지로 아이디어를 설명해 앱을 빠르게 만들 수 있습니다.</string>
+    <string name="rear_screen_ai_app_edit_prompt_hint">아이디어를 입력하고 AI로 다듬어 더 나은 결과를 얻어보세요</string>
+    <string name="rear_screen_ai_app_edit_subtitle">앱을 빠르게 만들려면 키워드로 아이디어를 설명해 주세요</string>
     <string name="rear_screen_ai_app_featured_title">추천</string>
     <string name="rear_screen_ai_app_generate">생성</string>
     <string name="rear_screen_ai_app_generate_failed">생성 실패</string>
-    <string name="rear_screen_ai_app_generate_failed_content">생성할 수 없습니다. 다시 시도하세요.</string>
+    <string name="rear_screen_ai_app_generate_failed_content">앱 카드를 생성할 수 없습니다. 1-2분 후 다시 시도하세요.</string>
     <string name="rear_screen_ai_app_generating">"생성 중…
 예상 소요 시간: %1$d–%2$d분"</string>
     <string name="rear_screen_ai_app_item_not_deletable">진행 중인 작업은 삭제할 수 없습니다.</string>
     <string name="rear_screen_ai_app_my_gen_title">내가 만든 앱</string>
-    <string name="rear_screen_ai_app_notification_completed">라이트 앱이 준비되었습니다.</string>
-    <string name="rear_screen_ai_app_notification_generate_content">후면 디스플레이용 라이트 앱</string>
-    <string name="rear_screen_ai_app_notification_generate_title">라이트 앱 생성 중(%1$d-%2$d분)</string>
+    <string name="rear_screen_ai_app_notification_completed">앱 카드가 준비되었습니다.</string>
+    <string name="rear_screen_ai_app_notification_generate_content">후면 디스플레이용 앱 카드</string>
+    <string name="rear_screen_ai_app_notification_generate_title">앱 카드 생성 중(%1$d-%2$d분)</string>
     <string name="rear_screen_ai_app_polish">다듬기</string>
     <string name="rear_screen_ai_app_polishing">다듬는 중…</string>
     <string name="rear_screen_ai_app_re_edit">다시 수정</string>
     <string name="rear_screen_ai_app_remove_confirm_title">선택한 앱을 후면 디스플레이에서 제거할까요?</string>
     <string name="rear_screen_ai_app_remove_from_screen">제거</string>
-    <string name="rear_screen_ai_app_remove_limit_alert">모든 라이트 앱을 한 번에 삭제할 수 없습니다.</string>
+    <string name="rear_screen_ai_app_remove_limit_alert">모든 앱 카드를 한 번에 삭제할 수 없습니다.</string>
     <string name="rear_screen_ai_app_review_failed">검토를 통과하지 못했습니다.</string>
     <string name="rear_screen_ai_app_review_failed_alert">수정 후 다시 시도하세요.</string>
     <string name="rear_screen_ai_app_review_pending">검토 중</string>
@@ -1367,6 +1405,11 @@ mm"</string>
     <string name="rear_screen_aod_setting_title">후면 디스플레이 AOD</string>
     <string name="rear_screen_apply_fail">적용 실패</string>
     <string name="rear_screen_brightness_adjustment">후면 디스플레이 밝기</string>
+    <string name="rear_screen_delete_confirm_free_usage_message">무료 혜택을 %d회 사용했습니다. 이 항목을 삭제하면 혜택이 복원되지 않습니다.</string>
+    <string name="rear_screen_delete_confirm_message">삭제된 항목은 모든 기기 및 클라우드에서 제거됩니다.</string>
+    <string name="rear_screen_delete_confirm_title">선택한 앱을 삭제할까요?</string>
+    <string name="rear_screen_demo_device_unsupported">데모 기기에서는 지원되지 않는 기능입니다.</string>
+    <string name="rear_screen_device_untrusted">이 기능을 사용하려면 기기 인증을 완료하세요</string>
     <string name="rear_screen_edit_color_hsl_title">사용자지정 색상</string>
     <string name="rear_screen_edit_color_hue">색조</string>
     <string name="rear_screen_edit_color_lightness">명도</string>
@@ -1374,21 +1417,27 @@ mm"</string>
     <string name="rear_screen_edit_title_color">색상</string>
     <string name="rear_screen_edit_title_font_size">글꼴 크기</string>
     <string name="rear_screen_edit_title_font_thickness">글꼴 두께</string>
+    <string name="rear_screen_free_usage_limit_title">더 이상 생성할 수 없습니다</string>
+    <string name="rear_screen_free_usage_refresh_tip_first_sale">%1$d월 %2$d일에 무료로 생성할 수 있습니다.</string>
+    <string name="rear_screen_free_usage_refresh_tip_normal_sale">다음 달 %d일에 무료로 생성할 수 있습니다.</string>
     <string name="rear_screen_list_title">후면 디스플레이</string>
     <string name="rear_screen_more_suggestion">더 보기</string>
     <string name="rear_screen_notice">후면 디스플레이 알림</string>
     <string name="rear_screen_pocket_musician">포켓 스트러머</string>
     <string name="rear_screen_screenshot">후면 디스플레이 스크린샷</string>
     <string name="rear_screen_service_assistant">후면 디스플레이 관리</string>
-    <string name="rear_screen_settings_entry_widget">라이트 앱</string>
-    <string name="rear_screen_settings_entry_widget_ai_gen">AI로 생성</string>
-    <string name="rear_screen_settings_entry_widget_mine">내 라이트 앱</string>
-    <string name="rear_screen_settings_entry_widget_store">라이트 앱 스토어</string>
+    <string name="rear_screen_settings_entry_widget">앱 카드</string>
+    <string name="rear_screen_settings_entry_widget_ai_gen">GenAI 앱</string>
+    <string name="rear_screen_settings_entry_widget_mine">내 앱 카드</string>
+    <string name="rear_screen_settings_entry_widget_store">앱 카드 스토어</string>
     <string name="rear_screen_smart_display_description">전면 디스플레이가 사용 중인 경우 후면 디스플레이는 잠시 후 자동으로 꺼져 배터리를 절약합니다.</string>
     <string name="rear_screen_smart_display_title">스마트 디스플레이</string>
+    <string name="rear_screen_stop_generate_confirm_message">무료로 %d개를 생성했습니다. 지금 중단하면 복원되지 않습니다.</string>
+    <string name="rear_screen_stop_generate_confirm_title">생성을 중단할까요?</string>
     <string name="rear_screen_sunlight_mode">일광 모드</string>
     <string name="rear_screen_sunlight_mode_automatic_brightness_adjustment">주변이 너무 밝을 때 화면이 너무 어두워지지 않도록 밝기를 조정합니다.</string>
     <string name="rear_screen_template_upper_limit">더 추가할 수 없습니다. \"설정 > 후면 디스플레이\"에서 하나를 삭제하고 다시 시도하세요.</string>
+    <string name="rear_screen_unsupported_tip">이 기능을 사용할 수 없습니다</string>
     <string name="rear_screen_wallpaper_ai">AI</string>
     <string name="rear_screen_wallpaper_album">갤러리</string>
     <string name="rear_screen_wallpaper_empty">없음</string>
@@ -1698,6 +1747,8 @@ mm"</string>
     <string name="status_purchased">구매 완료</string>
     <string name="status_redeemed">교환 완료</string>
     <string name="still_apply">적용</string>
+    <string name="stop">중지</string>
+    <string name="stop_generation">중지</string>
     <string name="storage_file">다운로드된 항목 저장을 위해</string>
     <string name="submission_successfully">제출 성공</string>
     <string name="subscription_service_shutdown_tip">다른 서비스의 사용으로 인해 구독된 배경화면을 표시하지 않습니다. 나중에 다시 구독된 배경화면을 적용하실 수 있습니다.</string>
@@ -1733,6 +1784,7 @@ mm"</string>
     <string name="tab">탭</string>
     <string name="talkback_contact_preview_image">연락처 미리보기</string>
     <string name="talkback_font_detail_font_preview">%1$s%2$s</string>
+    <string name="talkback_image">이미지</string>
     <string name="talkback_launcher_preview_image">홈 화면 미리보기</string>
     <string name="talkback_live_preview_image">라이브 프리뷰</string>
     <string name="talkback_lockscreen_preview_image">잠금화면 미리보기</string>

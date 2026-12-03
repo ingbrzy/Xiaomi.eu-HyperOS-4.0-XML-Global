@@ -63,7 +63,7 @@
     <string name="appcirculate_alert_busy_positive">Prekini</string>
     <string name="appcirculate_alert_busy_text">Čini se da drugi uređaj sada prenosi datoteke. Prekinuti prijenos za nastavak?</string>
     <string name="appcirculate_alert_busy_title">Prekini prijenos</string>
-    <string name="appcirculate_alert_transfer_busy_text">设备文件传输中，请稍后重试</string>
+    <string name="appcirculate_alert_transfer_busy_text">Prijenos stavki. Pričekajte minutu ili dvije i pokušajte ponovo.</string>
     <string name="appcirculate_fragment_circulate_app_content_description">Pregled: %1$s</string>
     <string name="appcirculate_fragment_circulate_device_card_button">Uključi</string>
     <string name="appcirculate_fragment_circulate_device_card_subtitle">Pregledaj pomoć</string>
@@ -117,6 +117,7 @@ svoj uređaj?"</string>
     <string name="bottomsheet_action_expand_halfway">Proširi donju polovicu</string>
     <string name="bottomsheet_drag_handle_clicked">Dvaput dodirnut marker za povlačenje</string>
     <string name="bottomsheet_drag_handle_content_description">Marker za povlačenje</string>
+    <string name="btn_exit_send">Izađi</string>
     <string name="button_cancel">Otkaži</string>
     <string name="button_confirm">Odaberi</string>
     <string name="calendar_date_picker_a11y_next_month">Prijelaz na sljedeći mjesec</string>
@@ -191,7 +192,12 @@ svoj uređaj?"</string>
     <string name="car_card_warm_default_none">-</string>
     <string name="car_crad_air_control_text">Klima uređaj</string>
     <string name="car_device_camera_name">%1$s prednji fotoaparat</string>
+    <string name="car_seat_adjust_position">Pomicanje naprijed/natrag</string>
+    <string name="car_seat_adjust_recline">Spuštanje</string>
     <string name="car_seat_can_not_use">Nije dostupno</string>
+    <string name="car_seat_control_unavailable">Kontrole sjedala nisu dostupne</string>
+    <string name="car_seat_tab_heating_vent">Klima</string>
+    <string name="car_seat_tab_massage">Masaža</string>
     <string name="cast_ad_label">Oglas</string>
     <string name="cast_auth_count_down">Unesite kod sa \"%1$s\" za početak emitiranja (%2$ds)</string>
     <string name="cast_auth_title">Unesite kod</string>
@@ -266,6 +272,12 @@ svoj uređaj?"</string>
     <string name="circulate_card_audio_change_phone_title">Prebacite se na zvuk telefona</string>
     <string name="circulate_card_audio_playing_pad_title">Korištenje zvuka tableta</string>
     <string name="circulate_card_audio_playing_phone_title">Korištenje zvuka telefona</string>
+    <string name="circulate_card_car_tv_gesture_click_subtitle">2/2</string>
+    <string name="circulate_card_car_tv_gesture_ok_title">Dodirnite upravljačko područje za potvrdu</string>
+    <string name="circulate_card_car_tv_gesture_panel_line1">Prevucite za kontrolu gore, dolje, lijevo ili desno</string>
+    <string name="circulate_card_car_tv_gesture_panel_line2">Dodirni za potvrdu</string>
+    <string name="circulate_card_car_tv_gesture_slide_subtitle">1/2</string>
+    <string name="circulate_card_car_tv_gesture_slide_title">Povucite prstom po upravljačkom području za prebacivanje</string>
     <string name="circulate_card_disconnect">Prekini vezu</string>
     <string name="circulate_card_loading_title_audio_stereo">Stereo sistem</string>
     <string name="circulate_card_loading_title_band">Bend</string>
@@ -303,6 +315,9 @@ da biste zrcalili zaslon ovog tableta"</string>
     <string name="circulate_card_sticker_control_contentDescription">Upravljačka ploča. Možete izaći odavde.</string>
     <string name="circulate_card_sticker_dressing_equipment">Prilagodite uređaj</string>
     <string name="circulate_card_sticker_expend_contentDescription">Prikaži prilagođene uređaje</string>
+    <string name="circulate_card_sticker_input_alert_cancel">Odustani</string>
+    <string name="circulate_card_sticker_input_alert_confirm">U redu</string>
+    <string name="circulate_card_sticker_input_alert_title">Unos sinkronizacije</string>
     <string name="circulate_card_sticker_no">Nema naljepnica</string>
     <string name="circulate_card_sticker_remote_control">TV daljinski</string>
     <string name="circulate_card_sticker_remote_control_bottom">Dolje</string>
@@ -330,6 +345,10 @@ da biste zrcalili zaslon ovog tableta"</string>
     <string name="circulate_card_tv_gesture_return">Nazad</string>
     <string name="circulate_card_tv_gesture_slide">Prevuci za pomicanje kursora</string>
     <string name="circulate_card_tv_gesture_slide_title">Prevuci za kontrolu</string>
+    <string name="circulate_card_tv_keyboard_no_focus">TV nije ušao u stanje pretraživanja</string>
+    <string name="circulate_card_tv_keyboard_no_focus_tip">Molimo vas da otvorite okvir za pretraživanje na početnom zaslonu televizora, a zatim pokušate ponovno.</string>
+    <string name="circulate_card_tv_keyboard_unavailable">Ulaz za sinkronizaciju trenutačno nije dostupan</string>
+    <string name="circulate_card_tv_keyboard_unavailable_tip">Molimo vas pokušajte ponovo kasnije.</string>
     <string name="circulate_card_tv_my_app">Više aplikacija</string>
     <string name="circulate_card_tv_notes_button_cancel">Otkaži</string>
     <string name="circulate_card_tv_notes_button_confirm">Pošalji</string>
@@ -375,7 +394,6 @@ da biste zrcalili zaslon ovog tableta"</string>
     <string name="circulate_cta_premission_storage_title">Pristupite i spremajte stavke u pohranu</string>
     <string name="circulate_cta_premission_transferring_data_subtitle">Za prijenos podataka između povezanih uređaja</string>
     <string name="circulate_cta_premission_wlan_subtitle_china">Za prijenos stavki i povezivanje uređaja putem WLAN-a</string>
-    <string name="circulate_cta_premission_wlan_title">开启或关闭WLAN</string>
     <string name="circulate_cta_title_global">Izjava o privatnosti</string>
     <string name="circulate_cta_user_agreement">Pročitajte i potvrdite naš &lt;txt href=\"%1$s\">Korisnički ugovor&lt;/txt> i &lt;txt href=\"%2$s\">Pravila o privatnosti&lt;/txt> proje nastavka.</string>
     <string name="circulate_device_control_button_description">Prebacite se s Xiaomi Smart Huba na kontrole uređaja</string>
@@ -542,8 +560,7 @@ svoj uređaj?"</string>
     <string name="circulate_ringfind_title">Reproduciraj zvuk</string>
     <string name="circulate_ringfind_title_stop">Prekini reprodukciju zvuka</string>
     <string name="circulate_sound_group_title">Skupina govornika</string>
-    <string name="circulate_speaker_control_header_title">音箱播控</string>
-    <string name="circulate_speaker_control_view">来自%1$s</string>
+    <string name="circulate_speaker_control_view">Od %1$s</string>
     <string name="circulate_sport_device_find_band">Pronađi ovaj bend</string>
     <string name="circulate_sport_device_find_start">Traženje ovog uređaja…</string>
     <string name="circulate_sport_device_find_start_failed">Ovaj uređaj nije pronađen. Pokušajte ponovo.</string>
@@ -1374,6 +1391,9 @@ Napomena: primit ćete rutinsko upozorenje sustava kada uključite značajke pri
     <string name="mtrl_picker_toggle_to_year_selection">Dodirnite da biste se prebacili na prikaz godine</string>
     <string name="mtrl_timepicker_cancel">Odustani</string>
     <string name="mtrl_timepicker_confirm">U redu</string>
+    <string name="near_share_cta_dialog_message">Uključite opciju „Dodirni za dijeljenje” u Postavke > Međusobno povezivanje > Xiaomi Share i pokušajte ponovno</string>
+    <string name="near_share_cta_dialog_positive_button_text">Razumijem</string>
+    <string name="near_share_cta_dialog_title">Povezivanje nije uspjelo</string>
     <string name="nearby_device">Dostupni uređaji</string>
     <string name="nfc_connect_failed_toast">Nije moguće emitirati. Pokušajte ponovno.</string>
     <string name="night">Večer</string>
@@ -1430,6 +1450,9 @@ Napomena: primit ćete rutinsko upozorenje sustava kada uključite značajke pri
     <string name="notify_wifiap_dialog_negative">Razumijem</string>
     <string name="notify_wifiap_dialog_title">Konfigurirajte mrežu</string>
     <string name="ok_button">Razumijem</string>
+    <string name="onehop_car_reject_tips">Niste prihvatili Uvjete pružanja usluge sustava za umrežavanje vozila. Dovršite postupak autorizacije na glavnom zaslonu i pokušajte ponovno.</string>
+    <string name="onehop_connected_fail">Povezivanje nije uspjelo</string>
+    <string name="onehop_connecting_tips">Povezivanje s hotspotom vozila…</string>
     <string name="onehop_mirror_guide_message_button">Razumijem</string>
     <string name="onehop_mirror_guide_message_text_1">Prebacite zaslon telefona na računalo jednim dodirom.</string>
     <string name="onehop_mirror_guide_message_text_2">Odaberite fotografije, videozapise i druge datoteke iz Galerije ili Upravitelja datoteka za prijenos na svoje računalo.</string>
@@ -1625,6 +1648,8 @@ Napomena: primit ćete rutinsko upozorenje sustava kada uključite značajke pri
     <string name="permission_allowed">Odobreno</string>
     <string name="permission_label_access_app_meta">Pristup podacima aplikacija pri korištenju aplikacije preko uređaja</string>
     <string name="permission_uballowed">Nije odobreno</string>
+    <string name="phone_car_upgrade_notification_content_system">Sada je dostupna verzija %1$s</string>
+    <string name="phone_car_upgrade_notification_title">Dostupna ažuriranja za aplikacije Xiaomi EV Međusobno povezivanje</string>
     <string name="picker_view_description">Fotoaparat preko uređaja. Možete dodirnuti u kartici za odabiranje fotoaparata na uređajima u blizini.</string>
     <string name="picker_view_outside_description">Dodirnite za zatvaranje ove kartice.</string>
     <string name="pin_device_header">Pričvršćeni uređaji</string>
@@ -1864,6 +1889,8 @@ Provjerite jeste li uključili Game Turbo prije emitiranja igara."</string>
     <string name="talkback_stream_resume">Gumb za nastavak</string>
     <string name="talkback_stream_stop">Gumb za zaustavljanje. Dodirnite za zaustavljanje snimanja.</string>
     <string name="talkback_stream_switch">Mijenjaj između prednjih i zadnjih fotoaparata</string>
+    <string name="taptop_toast_not_support">Odspojite se od vozila i pokušajte ponovno</string>
+    <string name="taptop_toast_relayed">Zvuk je prenesen na vozilo</string>
     <string name="temperature_warning_dialog_message">Ovaj uređaj je pregrijan. Pričekajte da se ohladi prije dijeljenja feeda fotoaparata.</string>
     <string name="temperature_warning_dialog_positive_button">Razumijem</string>
     <string name="temperature_warning_dialog_title">Nije moguće koristiti fotoaparat na različitim uređajima</string>
@@ -1975,7 +2002,7 @@ Provjerite jeste li uključili Game Turbo prije emitiranja igara."</string>
     <string name="upgrade_error_no_enough_space_before_download">Nedovoljno pohrane. Oslobodite pohranu i pokušajte ponovo.</string>
     <string name="upgrade_help_menu">Pomoć</string>
     <string name="upgrade_help_title">Pomoć pri ažuriranju</string>
-    <string name="upgrade_log_title">更新日志</string>
+    <string name="upgrade_log_title">Što je novo</string>
     <string name="upgrade_login_dialog_message">Prijavite se na svoj Xiaomi račun kako biste mogli vidjeti svoje povezane uređaje.</string>
     <string name="upgrade_login_dialog_sure">Prijavite se</string>
     <string name="upgrade_login_dialog_title">Prijavite se na Xiaomi Račun</string>
@@ -1989,7 +2016,7 @@ Provjerite jeste li uključili Game Turbo prije emitiranja igara."</string>
     <string name="upgrade_start">Ažuriraj</string>
     <string name="upgrade_start_all">Ažuriraj</string>
     <string name="upgrade_title">Ažurirajte povezane uređaje</string>
-    <string name="upgrade_toast_cannot_cancel_while_installing">正在安装中，不可中断</string>
+    <string name="upgrade_toast_cannot_cancel_while_installing">Instalacija se ne može prekinuti</string>
     <string name="upgrade_toast_login_error">Uključite \"Automatski postavi vremensku zonu\" u postavkama i pokušajte ponovno</string>
     <string name="upgrade_toast_no_wifi">Povezivanje nije uspjelo</string>
     <string name="upgrade_tv_device_tip">*Ažuriranja osigurava Xiaomi TV</string>

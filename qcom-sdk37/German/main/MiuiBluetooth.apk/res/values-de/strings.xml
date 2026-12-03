@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="HIPS_Action_Accept">Erlauben</string>
+    <string name="HIPS_Action_Reject">Verweigern</string>
     <string name="abc_action_bar_home_description">Zur Startseite</string>
     <string name="abc_action_bar_up_description">Nach oben</string>
     <string name="abc_action_menu_overflow_description">Weitere Optionen</string>
@@ -32,7 +34,7 @@
     <string name="accessibility_tab_state_description_unselect">Nicht ausgewählt</string>
     <string name="actionbar_button_up_description">Zurück</string>
     <string name="afternoon">Nachmittag</string>
-    <string name="am">morgens</string>
+    <string name="am">AM</string>
     <string name="app_name">Bluetooth-Erweiterung</string>
     <string name="audio_relay_default_device_name">Mi AI Speaker</string>
     <string name="ble_device_address">Bluetooth Smart-Geräte-MAC</string>
@@ -44,7 +46,7 @@
     <string name="bluetooth_active_battery_level">Aktiv, %1$s Akku</string>
     <string name="bluetooth_connected">Verbunden</string>
     <string name="bluetooth_connecting">Koppeln…</string>
-    <string name="bluetooth_device_context_unpair">Trennen</string>
+    <string name="bluetooth_device_context_unpair">Entkoppeln</string>
     <string name="bluetooth_disconnected">Getrennt</string>
     <string name="bluetooth_disconnecting">Trennen…</string>
     <string name="bluetooth_hearing_aid_profile_summary_connected">Verbunden mit Hörgerät</string>
@@ -99,7 +101,7 @@
     <string name="config_net_device_find">Gerät verbinden</string>
     <string name="config_net_device_ignore">Abbrechen</string>
     <string name="config_net_device_title_find_headset">„%1$s“ gefunden</string>
-    <string name="config_net_download_tips">Installiere Mi Fitness und melde dich an, um dein tragbares Gerät verbinden zu können.</string>
+    <string name="config_net_download_tips">Installiere Mi Fitness und melde dich an, um dein tragbares Gerät zu verbinden.</string>
     <string name="config_net_not_my_device">Abbrechen</string>
     <string name="confignet_app_download">Installieren</string>
     <string name="confignet_cancel">Abbrechen</string>
@@ -108,12 +110,12 @@
     <string name="date_picker_label_day" />
     <string name="date_picker_label_month" />
     <string name="date_picker_label_year" />
-    <string name="date_picker_lunar">Traditioneller chinesischer Kalender</string>
+    <string name="date_picker_lunar">Chinesischer Kalender (trad.)</string>
     <string name="date_time_picker_dialog_title">Datum und Uhrzeit festlegen</string>
     <string name="device_busy_notify">Gerät ist ausgelastet. Nach ein paar Minuten erneut versuchen.</string>
     <string name="device_picker">Bluetooth Geräteeinstellungen</string>
     <string name="device_update_plugin">Nach Aktualisierungen suchen</string>
-    <string name="disconnect">Trennen</string>
+    <string name="disconnect">Entkoppeln</string>
     <string name="early_morning">Morgen</string>
     <string name="easy_tether_auto_connect_summary">Du kannst den Hotspot einschalten und dafür sorgen, dass sich Geräte in der Nähe, die dein Konto nutzen, automatisch verbinden, wenn sie nicht über andere Methoden auf das Netzwerk zugreifen können.</string>
     <string name="easy_tether_auto_connect_summary_v2">Wenn sich ein Gerät in der Nähe befindet, das bei deinem Konto angemeldet, aber nicht mit dem Internet verbunden ist, kannst du ihm erlauben, die mobilen Daten oder den Hotspot dieses Geräts zu nutzen. Diese Aktion erlauben?</string>
@@ -154,8 +156,8 @@
     <string name="easy_tether_wlan_signal_is_being_used">WLAN-Netzwerk wird geteilt</string>
     <string name="easy_tether_wlan_signal_is_being_used_china">WLAN-Netzwerk wird geteilt</string>
     <string name="empty" />
-    <string name="eras_ad">n. Chr.</string>
-    <string name="eras_bc">v. Chr.</string>
+    <string name="eras_ad">u. Z.</string>
+    <string name="eras_bc">v. u. Z.</string>
     <string name="evening">Nachmittag</string>
     <string name="expand_button_title">Erweitert</string>
     <string name="fast_connect_anti_lost_content">"Stelle einen Alarm ein, der angezeigt wird, wenn einer deiner Kopfhörer fehlt.
@@ -207,6 +209,7 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="finddevice_download_title">Gerätesuche installieren</string>
     <string name="finddevice_update_tips">Deine Version der Gerätesuche ist veraltet. Aktualisiere sie und bringe dein Telefon dann wieder in die Nähe des Geräts.</string>
     <string name="finddevice_update_title">Gerätesuche aktualisieren</string>
+    <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
     <string name="fmt_chinese_date">N月e</string>
     <string name="fmt_date">D</string>
     <string name="fmt_date_day">d</string>
@@ -218,8 +221,8 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="fmt_date_numeric_month">M</string>
     <string name="fmt_date_numeric_month_day">d.M.</string>
     <string name="fmt_date_numeric_year">yyyy</string>
-    <string name="fmt_date_numeric_year_month">M-yyyy</string>
-    <string name="fmt_date_numeric_year_month_day">d-M-yyyy</string>
+    <string name="fmt_date_numeric_year_month">M.yyyy</string>
+    <string name="fmt_date_numeric_year_month_day">d.M.yyyy</string>
     <string name="fmt_date_short_month">MMM</string>
     <string name="fmt_date_short_month_day">d. MMM</string>
     <string name="fmt_date_short_year_month">MMM yyyy</string>
@@ -229,7 +232,7 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="fmt_date_timezone">D z</string>
     <string name="fmt_date_year">yyyy</string>
     <string name="fmt_time">T</string>
-    <string name="fmt_time_12hour">"h 'o''clock'"</string>
+    <string name="fmt_time_12hour">"h 'o''Uhr'"</string>
     <string name="fmt_time_12hour_minute">h:mm</string>
     <string name="fmt_time_12hour_minute_pm">h:mm a</string>
     <string name="fmt_time_12hour_minute_second">h:mm:ms</string>
@@ -237,7 +240,7 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="fmt_time_12hour_minute_second_millis_pm">h:mm:ss.S a</string>
     <string name="fmt_time_12hour_minute_second_pm">h:mm:ss a</string>
     <string name="fmt_time_12hour_pm">ha</string>
-    <string name="fmt_time_24hour">"H 'o''clock'"</string>
+    <string name="fmt_time_24hour">"H 'o''Uhr'"</string>
     <string name="fmt_time_24hour_minute">H:mm</string>
     <string name="fmt_time_24hour_minute_second">H:mm:ss</string>
     <string name="fmt_time_24hour_minute_second_millis">H:mm:ss.S</string>
@@ -260,8 +263,8 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="fmt_weekday_time_timezone">W T z</string>
     <string name="fmt_weekday_timezone">W z</string>
     <string name="friday">Freitag</string>
-    <string name="friday_short">Fr</string>
-    <string name="friday_shortest">Fr</string>
+    <string name="friday_short">Fr.</string>
+    <string name="friday_shortest">Fr.</string>
     <string name="game_center_app_download">Installieren</string>
     <string name="game_center_download_tips">Installiere Spiele, um deinen Spiel-Controller einrichten zu können.</string>
     <string name="game_center_download_title">Spiel zuerst installieren</string>
@@ -410,8 +413,8 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="miuix_stretchablewidget_collapsed">Eingeklappt</string>
     <string name="miuix_stretchablewidget_expanded">Erweitert</string>
     <string name="monday">Montag</string>
-    <string name="monday_short">Mo</string>
-    <string name="monday_shortest">Mo</string>
+    <string name="monday_short">Mo.</string>
+    <string name="monday_shortest">Mo.</string>
     <string name="month_april">April</string>
     <string name="month_april_short">Apr</string>
     <string name="month_april_shortest">Apr</string>
@@ -717,14 +720,14 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="plugin_update_failed">"Konnte nicht aktualisiert werden. "</string>
     <string name="plugin_update_notification_summary">Bluetooth ein- und ausschalten, um das Update der Bluetooth-Plugins abzuschließen.</string>
     <string name="plugin_update_notification_title">Bluetooth neu starten</string>
-    <string name="pm">abends</string>
+    <string name="pm">PM</string>
     <string name="preference_copied">\"%1$s\" in Zwischenablage kopiert.</string>
     <string name="progress_scanning">Suchen…</string>
     <string name="request_open_bluetooth_title">Xiaomi-Offline-Kommunikation erlauben, Bluetooth einzuschalten?</string>
     <string name="reset_function_msg">Das zurücksetzen dieser Funktion könnte %1$s am weiterarbeiten hindern.</string>
     <string name="saturday">Samstag</string>
-    <string name="saturday_short">Sa</string>
-    <string name="saturday_shortest">Sa</string>
+    <string name="saturday_short">Sa.</string>
+    <string name="saturday_shortest">Sa.</string>
     <string name="search_menu_title">Suche</string>
     <string name="send">Senden</string>
     <string name="sim_identify_failed">Öffnen fehlgeschlagen. SIM-Karte konnte nicht erkannt werden.</string>
@@ -746,8 +749,8 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="stylus_ota_check_update">Aktualisierung</string>
     <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
     <string name="sunday">Sonntag</string>
-    <string name="sunday_short">So</string>
-    <string name="sunday_shortest">So</string>
+    <string name="sunday_short">So.</string>
+    <string name="sunday_shortest">So.</string>
     <string name="the_anniversary_of_lifting_martial_law">Jahrestag der Aufhebung des Kriegsrechts</string>
     <string name="the_anti_aggression_day">Anti-Aggressionstag</string>
     <string name="the_arbor_day">Tag des Baumes</string>
@@ -789,16 +792,16 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="the_valentines_day">Valentinstag</string>
     <string name="the_water_lantern_festival">Wasserlaternenfest</string>
     <string name="thursday">Donnerstag</string>
-    <string name="thursday_short">Do</string>
-    <string name="thursday_shortest">Do</string>
+    <string name="thursday_short">Do.</string>
+    <string name="thursday_shortest">Do.</string>
     <string name="time_picker_dialog_title">Zeit einstellen</string>
-    <string name="time_picker_label_hour">Std</string>
-    <string name="time_picker_label_minute">Min.</string>
+    <string name="time_picker_label_hour">H</string>
+    <string name="time_picker_label_minute">M</string>
     <string name="today">Heute</string>
     <string name="tomorrow">Morgen</string>
     <string name="tuesday">Dienstag</string>
-    <string name="tuesday_short">Di</string>
-    <string name="tuesday_shortest">Di</string>
+    <string name="tuesday_short">Di.</string>
+    <string name="tuesday_shortest">Di.</string>
     <string name="tv_calibration_doing">Kalibrieren…</string>
     <string name="tv_calibration_doing_text">Halte die Rückseite deines Telefons gegen die Mitte des Fernsehbildschirms</string>
     <string name="tv_calibration_done">Kalibrierung abgeschlossen</string>
@@ -809,7 +812,7 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="tv_calibration_start_button">Starten</string>
     <string name="unbind_device_alert_cancel">Abbrechen</string>
     <string name="unbind_device_alert_content">Verbindung mit %1$s verloren. Um Akku zu sparen, trenne die Geräteverbindung jetzt.</string>
-    <string name="unbind_device_alert_ok">Trennen</string>
+    <string name="unbind_device_alert_ok">Entkoppeln</string>
     <string name="unbind_device_alert_title">Gerät trennen</string>
     <string name="user_agreement_cancel">Abbrechen</string>
     <string name="user_agreement_confirm">Zustimmen</string>
@@ -819,8 +822,8 @@ Schnelleres Verbindungsprotokoll"</string>
     <string name="v7_preference_off">AUS</string>
     <string name="v7_preference_on">AN</string>
     <string name="wednesday">Mittwoch</string>
-    <string name="wednesday_short">Mi</string>
-    <string name="wednesday_shortest">Mi</string>
+    <string name="wednesday_short">Mi.</string>
+    <string name="wednesday_shortest">Mi.</string>
     <string name="xiaomi_account_bt_sync_name">Bluetooth</string>
     <string name="yesterday">Gestern</string>
 </resources>
